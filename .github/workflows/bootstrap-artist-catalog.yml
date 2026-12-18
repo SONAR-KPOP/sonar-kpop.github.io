@@ -25,7 +25,7 @@ jobs:
           python -m json.tool artists/catalog.json >/dev/null
       - name: Commit only when content changed
         run: |
-          if git diff --quiet -- artists/catalog.json; then exit 0; fi
+          if [ -z "$(git status --porcelain -- artists/catalog.json)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add artists/catalog.json
