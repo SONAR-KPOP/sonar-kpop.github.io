@@ -1,0 +1,19 @@
+name: SONAR storage guard
+on:
+  pull_request:
+  push:
+    branches: [main, 'recovery/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p 'test_storage_budget.py'
+      - run: python3 scripts/check-storage-budget.py
