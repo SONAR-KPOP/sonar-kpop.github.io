@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';
+test('public page reads only the Cloudflare catalog and keeps local fallback',async()=>{const source=await readFile(new URL('../artists/app.mjs',import.meta.url),'utf8');assert.match(source,/sonar-recovery-preview\.sonar-websub-receiver\.workers\.dev\/data\/catalog\.json/);assert.match(source,/file\.addEventListener/);assert.doesNotMatch(source,/youtube|api\.google/i)});

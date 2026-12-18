@@ -1,10 +1,10 @@
 name: Artist analysis
 on:
   pull_request:
-    paths: ['artists/**','tests/artist-analysis.test.mjs','.github/workflows/artist-analysis.yml']
+    paths: ['artists/**','tests/artist-*.test.mjs','.github/workflows/artist-analysis.yml']
   push:
     branches: [main]
-    paths: ['artists/**','tests/artist-analysis.test.mjs','.github/workflows/artist-analysis.yml']
+    paths: ['artists/**','tests/artist-*.test.mjs','.github/workflows/artist-analysis.yml']
 permissions:
   contents: read
 jobs:
@@ -14,5 +14,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: node --test tests/artist-analysis.test.mjs
+      - run: node --test tests/artist-*.test.mjs
       - run: node --check artists/app.mjs
