@@ -1,0 +1,33 @@
+name: Bootstrap GitHub artist catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bootstrap-artist-catalog.yml','scripts/slim-artist-catalog.py']
+permissions:
+  contents: write
+concurrency:
+  group: bootstrap-artist-catalog
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download existing public snapshot
+        run: curl --fail --location --retry 3 --max-time 120 -o /tmp/sonar-catalog.json https://sonar-recovery-preview.sonar-websub-receiver.workers.dev/data/catalog.json
+      - name: Keep artist analysis fields only
+        run: python scripts/slim-artist-catalog.py /tmp/sonar-catalog.json artists/catalog.json
+      - name: Validate compact catalog
+        run: |
+          test $(stat -c%s artists/catalog.json) -lt 5000000
+          python -m json.tool artists/catalog.json >/dev/null
+      - name: Commit only when content changed
+        run: |
+          if git diff --quiet -- artists/catalog.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists/catalog.json
+          git commit -m "Update compact public artist catalog"
+          git push
