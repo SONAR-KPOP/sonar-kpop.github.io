@@ -1,0 +1,35 @@
+name: Import SONAR source
+on:
+  push:
+    branches: [migration/sonar-recovery]
+    paths: [.github/workflows/import-sonar.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch private source snapshot
+        env:
+          GITLAB_READ_TOKEN: ${{ secrets.GITLAB_READ_TOKEN }}
+        run: |
+          set -euo pipefail
+          export GIT_TERMINAL_PROMPT=0
+          git -c http.extraHeader="Authorization: Basic $(printf 'oauth2:%s' "$GITLAB_READ_TOKEN" | base64 -w0)" clone --depth 1 --branch feature/artist-incremental-foundation https://gitlab.com/sonar-kpop/sonar.git "$RUNNER_TEMP/sonar-source"
+          git -C "$RUNNER_TEMP/sonar-source" rev-parse HEAD
+      - name: Prepare source snapshot for review
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/snapshot"
+          git -C "$RUNNER_TEMP/sonar-source" archive HEAD | tar -x -C "$RUNNER_TEMP/snapshot"
+          rm -rf "$RUNNER_TEMP/snapshot/.github"
+          rsync -a --exclude='.gitignore' --exclude='.env' --exclude='public/data/' --exclude='data/' --exclude='database/' --exclude='raw-data/' --exclude='cache/' --exclude='exports/' --exclude='backups/' --exclude='*.db' --exclude='*.sqlite*' --exclude='*.pem' --exclude='*.key' "$RUNNER_TEMP/snapshot/" ./
+          git add -A
+          git diff --cached --stat
+          git config user.name 'sonar-migration[bot]'
+          git config user.email 'sonar-migration[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m "Import SONAR source snapshot without runtime data or legacy workflows"
+            git push origin HEAD:migration/sonar-recovery
+          fi
