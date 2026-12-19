@@ -1,0 +1,3 @@
+# Artist incremental storage
+
+Use the existing private SONAR Google Drive folder as durable storage. A runner must authenticate separately; ChatGPT connector access does not grant CI access. Download the last successful manifest to a local working directory, then run `python -m scripts.plan_artist_updates --previous /work/manifest.json --output /work/plan.json`. Use `--bootstrap` only for a verified empty store. The plan is not a committed manifest. Persist the manifest only after all affected artist processing succeeds, retaining missing IDs for review. Do not commit manifests or credentials to Git. Shared-channel and relationship invalidation and authenticated upload are pending; do not enable production execution yet.
