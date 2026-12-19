@@ -1,0 +1,44 @@
+name: SONAR Drive connection test
+on:
+  push:
+    branches: [migration/sonar-recovery]
+    paths: ['.github/workflows/drive-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  drive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify OAuth and upload round trip
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error, uuid
+          def request(url, data=None, headers=None, method=None):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers or {}, method=method), timeout=30) as r:
+                      return r.read()
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f"HTTP {e.code}: request failed") from None
+          keys = ['GDRIVE_CLIENT_ID','GDRIVE_CLIENT_SECRET','GDRIVE_REFRESH_TOKEN','GDRIVE_FOLDER_ID']
+          if not all(os.environ.get(k) for k in keys):
+              raise SystemExit("Missing required secrets")
+          token = json.loads(request('https://oauth2.googleapis.com/token', urllib.parse.urlencode(dict(client_id=os.environ[keys[0]],client_secret=os.environ[keys[1]],refresh_token=os.environ[keys[2]],grant_type='refresh_token')).encode()))['access_token']
+          h = {'Authorization':'Bearer '+token}
+          folder = urllib.parse.quote(os.environ[keys[3]],safe='')
+          base = 'https://www.googleapis.com/drive/v3/files/'
+          meta = json.loads(request(base+folder+'?fields=mimeType,capabilities(canAddChildren)&supportsAllDrives=true',headers=h))
+          assert meta['mimeType']=='application/vnd.google-apps.folder' and meta['capabilities']['canAddChildren']
+          payload = json.dumps({'test':'SONAR Drive round trip','run':os.environ['GITHUB_RUN_ID']}).encode()
+          boundary = uuid.uuid4().hex
+          metadata = json.dumps({'name':'sonar-drive-connection-test-'+os.environ['GITHUB_RUN_ID']+'.json','parents':[os.environ[keys[3]]],'mimeType':'application/json'}).encode()
+          body = b'--'+boundary.encode()+b'\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'+metadata+b'\r\n--'+boundary.encode()+b'\r\nContent-Type: application/json\r\n\r\n'+payload+b'\r\n--'+boundary.encode()+b'--\r\n'
+          result = json.loads(request('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&supportsAllDrives=true&fields=id',body,{**h,'Content-Type':'multipart/related; boundary='+boundary}))
+          assert request(base+urllib.parse.quote(result['id'],safe='')+'?alt=media&supportsAllDrives=true',headers=h)==payload
+          print('Drive OAuth, folder access, upload and download verified.')
+          PY
