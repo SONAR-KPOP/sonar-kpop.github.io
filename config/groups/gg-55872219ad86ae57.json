@@ -1,0 +1,120 @@
+{
+  "id": "gg-55872219ad86ae57",
+  "name": "트랜디",
+  "nameKo": "트랜디",
+  "nameEn": null,
+  "aliases": [
+    "트랜디"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2013,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2013,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2013-10-02",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2013-10-02",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-55872219ad86ae57",
+      "channelUrl": "https://www.youtube.com/@103ent1004",
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "백상엔터테인먼트",
+      "channelId": "UCEdWiBTN1hGSsXYnVVJAxag",
+      "lastCheckedAt": "2026-11-15T17:11:39.194294Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-82f38d6767db9b7f",
+      "name": "백상엔터테인먼트",
+      "sourceDocumentTitle": "백상엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EB%94%94",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

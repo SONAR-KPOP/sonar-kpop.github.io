@@ -1,0 +1,53 @@
+{
+  "id": "joy",
+  "name": "조이",
+  "aliases": [
+    "조이",
+    "JOY"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "sourceReview": "needs-review",
+  "directorySource": "Artist solo-release and publisher profiles, 2026-11-06",
+  "relatedGroupIds": [
+    "red-velvet"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "red-velvet-joy"
+  ],
+  "ambiguousName": true,
+  "personProfile": {
+    "nationalities": [
+      "KR"
+    ],
+    "profileSources": {
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%EC%9D%B4%28Red%20Velvet%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%EC%9D%B4%28Red%20Velvet%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthPlace": "제주도 (現 제주특별자치도 )"
+  }
+}

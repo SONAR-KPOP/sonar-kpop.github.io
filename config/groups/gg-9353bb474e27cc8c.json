@@ -1,0 +1,730 @@
+{
+  "id": "gg-9353bb474e27cc8c",
+  "name": "cosmosy",
+  "nameKo": null,
+  "nameEn": "cosmosy",
+  "aliases": [
+    "cosmosy"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-19942784efb927b4",
+      "groupId": "gg-9353bb474e27cc8c",
+      "name": "히메샤",
+      "aliases": [
+        "히메샤"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-9353bb474e27cc8c",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/cosmosy",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2006-01-23",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "青 柳 妃 華 (아오야기 히메카, Aoyagi Himeka)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "아이치현 나고야시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2006-01-23",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9E%88%EB%A9%94%EC%83%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "青 柳 妃 華 (아오야기 히메카, Aoyagi Himeka)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "아이치현 나고야시"
+    },
+    {
+      "id": "person-f8cf165e3f796c85",
+      "groupId": "gg-9353bb474e27cc8c",
+      "name": "디하나",
+      "aliases": [
+        "디하나"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-9353bb474e27cc8c",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/cosmosy",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2006-05-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "吉 田 花 夏 (요시다 하나, Yoshida Hana)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "나라현",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2006-05-10",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%94%94%ED%95%98%EB%82%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "吉 田 花 夏 (요시다 하나, Yoshida Hana)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "나라현"
+    },
+    {
+      "id": "person-ad789d405256fadf",
+      "groupId": "gg-9353bb474e27cc8c",
+      "name": "카미온",
+      "aliases": [
+        "카미온"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-9353bb474e27cc8c",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/cosmosy",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2006-07-18",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "神 尾 彩 乃 (카미오 아야노, Kamio Ayano)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "오사카부",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2006-07-18",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%AF%B8%EC%98%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "神 尾 彩 乃 (카미오 아야노, Kamio Ayano)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "오사카부"
+    },
+    {
+      "id": "person-ba8ea226023be91b",
+      "groupId": "gg-9353bb474e27cc8c",
+      "name": "에이메이",
+      "aliases": [
+        "에이메이"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-9353bb474e27cc8c",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/cosmosy",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2007-10-30",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "中 村 萌 (나카무라 메이, Nakamura Mei)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "도쿄도",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2007-10-30",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A9%94%EC%9D%B4%28cosmosy%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "中 村 萌 (나카무라 메이, Nakamura Mei)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "도쿄도"
+    }
+  ],
+  "channels": [
+    {
+      "id": "gg-9353bb474e27cc8c-dump-youtube-ce7b8191",
+      "platform": "youtube",
+      "name": "cosmosy_yt",
+      "official": true,
+      "groupIds": [
+        "gg-9353bb474e27cc8c"
+      ],
+      "platformId": "UCFpb1KZtdQgjdbJJL4bvc7Q",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/cosmosy",
+        "sources": [
+          "https://namu.wiki/w/cosmosy",
+          "https://www.youtube.com/channel/UCFpb1KZtdQgjdbJJL4bvc7Q"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "cosmosy_yt"
+      ]
+    }
+  ],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2025,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2025-04-11",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/cosmosy",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/cosmosy",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/cosmosy",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2025-04-11",
+  "sourceDocuments": [
+    "https://namu.wiki/w/cosmosy"
+  ],
+  "memberRoster": {
+    "current": [
+      "히메샤",
+      "디하나",
+      "카미온",
+      "에이메이"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/cosmosy",
+    "formerEvidenceUrl": "https://namu.wiki/w/cosmosy",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-19942784efb927b4",
+        "name": "히메샤",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-f8cf165e3f796c85",
+        "name": "디하나",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-ad789d405256fadf",
+        "name": "카미온",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-ba8ea226023be91b",
+        "name": "에이메이",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/cosmosy",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-829c70443cbeb2a2",
+      "name": "NTT 도코모 스튜디오 & 라이브",
+      "sourceDocumentTitle": "NTT 도코모",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/cosmosy",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

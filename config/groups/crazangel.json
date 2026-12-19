@@ -1,0 +1,737 @@
+{
+  "id": "crazangel",
+  "name": "CrazAngel",
+  "aliases": [
+    "CrazAngel",
+    "크레이즈엔젤"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-8369a6c98c581dd9",
+      "groupId": "crazangel",
+      "name": "솔미",
+      "aliases": [
+        "솔미"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "crazangel",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CrazAngel",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-05-18",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "배솔미 (裵솔미, Bae Sol-mi)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "대한민국",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2002-05-18",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%86%94%EB%AF%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "배솔미 (裵솔미, Bae Sol-mi)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "대한민국",
+      "educationHistory": [
+        {
+          "schoolName": "국제대학교",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "KPOP학과 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%86%94%EB%AF%B8%28CrazAngel%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-c293cef70a54779e",
+      "groupId": "crazangel",
+      "name": "데이즈",
+      "aliases": [
+        "데이즈"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "crazangel",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CrazAngel",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-05-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "정서현 (鄭瑞賢, Jeong Seo-hyeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2003-05-09",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "정서현 (鄭瑞賢, Jeong Seo-hyeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "동아방송예술대학교",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "KPOP학과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%8D%B0%EC%9D%B4%EC%A6%88%28CrazAngel%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-c59c1e39027a351a",
+      "groupId": "crazangel",
+      "name": "섀니",
+      "aliases": [
+        "섀니"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "crazangel",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CrazAngel",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-12-26",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "CHUN EN SHANNON HOO"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "홍콩",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2003-12-26",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%80%EB%8B%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "CHUN EN SHANNON HOO"
+      },
+      "birthPlace": "홍콩",
+      "educationHistory": [
+        {
+          "schoolName": "Creative Secondary School",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%80%EB%8B%88"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동아방송예술대학교",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "KPOP학과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%80%EB%8B%88"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-afd344d26d4e9de4",
+      "groupId": "crazangel",
+      "name": "아언",
+      "aliases": [
+        "아언"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "crazangel",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CrazAngel",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2005-09-04",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이가은 (李佳垠, Lee Ga-eun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "대한민국",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2005-09-04",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%96%B8%28CrazAngel%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "이가은 (李佳垠, Lee Ga-eun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "대한민국"
+    }
+  ],
+  "channels": [
+    {
+      "id": "crazangel-official",
+      "platform": "youtube",
+      "name": "CrazAngel (크레이즈엔젤)",
+      "official": true,
+      "groupIds": [
+        "crazangel"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "expectedChannelNames": [
+        "CrazAngel",
+        "CrazAngel (크레이즈엔젤)"
+      ],
+      "verificationStatus": "VERIFIED",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UC2ooQeVNljCwK5hJ6FRTeyg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UC2ooQeVNljCwK5hJ6FRTeyg",
+          "https://kprofiles.com/crazangel-members-profile/",
+          "https://kpop.fandom.com/wiki/CrazAngel"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-08",
+          "evidenceUrl": "https://www.youtube.com/channel/UC2ooQeVNljCwK5hJ6FRTeyg",
+          "supportingEvidenceUrl": "https://kprofiles.com/crazangel-members-profile/",
+          "basis": "Dedicated artist channel reviewed against artist or independent sources."
+        }
+      },
+      "platformId": "UC2ooQeVNljCwK5hJ6FRTeyg",
+      "handle": "@CRAZANGEL_official",
+      "expectedHandles": [
+        "@CRAZANGEL_official"
+      ],
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2025,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2025-07-10",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2025-07-10",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/CrazAngel",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/CrazAngel",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/CrazAngel"
+  ],
+  "memberRoster": {
+    "current": [
+      "솔미",
+      "데이즈",
+      "섀니",
+      "아언"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/CrazAngel",
+    "formerEvidenceUrl": "https://namu.wiki/w/CrazAngel",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-8369a6c98c581dd9",
+        "name": "솔미",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-c293cef70a54779e",
+        "name": "데이즈",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-c59c1e39027a351a",
+        "name": "섀니",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-afd344d26d4e9de4",
+        "name": "아언",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CrazAngel",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-d35b59da55bbc1b4",
+      "name": "포베스트엔터테인먼트",
+      "sourceDocumentTitle": "포베스트엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/CrazAngel",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

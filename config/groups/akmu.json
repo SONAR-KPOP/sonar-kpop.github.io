@@ -1,0 +1,44 @@
+{
+  "id": "akmu",
+  "name": "AKMU",
+  "aliases": [
+    "AKMU",
+    "악뮤",
+    "악동뮤지션"
+  ],
+  "gender": "mixed",
+  "artistType": "duo",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "akmu-official",
+      "platform": "youtube",
+      "name": "AKMU",
+      "official": true,
+      "groupIds": [
+        "akmu"
+      ],
+      "collectionEnabled": true,
+      "platformId": "UCIcXK1CI8URMIqNO_1cehiQ",
+      "expectedChannelNames": [
+        "AKMU",
+        "AKMU",
+        "악뮤",
+        "악동뮤지션"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCIcXK1CI8URMIqNO_1cehiQ",
+        "basis": "Legacy username replaced by verified stable channel ID."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1193 @@
+{
+  "id": "clc",
+  "name": "CLC",
+  "aliases": [
+    "CLC",
+    "씨엘씨"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2015,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "clc-elkie",
+      "groupId": "clc",
+      "name": "ELKIE",
+      "aliases": [
+        "ELKIE",
+        "엘키"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1998-11-02",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "莊錠欣 (쫑딩얀, Chong¹ Ting³ Yan¹)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "구룡반도",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1998-11-02",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "莊錠欣 (쫑딩얀, Chong¹ Ting³ Yan¹)"
+      },
+      "birthPlace": "구룡반도",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-3337798e6eadb19f",
+          "name": "Avex China Inc.",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "cube-entertainment",
+          "name": "CUBE Entertainment",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%97%98%ED%82%A4",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "Carmel Pak U Secondary School",
+          "schoolType": "단계 미확인",
+          "educationStatus": null,
+          "details": "휴학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%97%98%ED%82%A4"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "clc-sorn",
+      "groupId": "clc",
+      "name": "SORN",
+      "aliases": [
+        "SORN",
+        "손"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/SORN",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-11-18",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/SORN",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/SORN",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "ชลนสร สัจจกุล (촌나손 사짜꾼, Chonnasorn Sajakul)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/SORN",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "TH"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/SORN",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "방콕",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1996-11-18",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "ชลนสร สัจจกุล (촌나손 사짜꾼, Chonnasorn Sajakul)"
+      },
+      "nationalities": [
+        "TH"
+      ],
+      "birthPlace": "방콕",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-a1673bc0203a81e5",
+          "name": "Wild ent",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/SORN",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "한국켄트외국인학교",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": "고등부",
+          "evidenceUrls": [
+            "https://namu.moe/w/SORN"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "clc-ye-eun",
+      "groupId": "clc",
+      "name": "장예은",
+      "aliases": [
+        "장예은",
+        "JANG YEEUN",
+        "YEEUN"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "el7z-up",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/EL7Z%20UP",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1998-08-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "장예은 (張睿恩, Jang Yeeun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 동두천시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1998-08-10",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%9D%80%281998%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "장예은 (張睿恩, Jang Yeeun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 동두천시",
+      "educationHistory": [
+        {
+          "schoolName": "동두천고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%98%88%EC%9D%80%281998%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%98%88%EC%9D%80%281998%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동두천여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%98%88%EC%9D%80%281998%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동보초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%98%88%EC%9D%80%281998%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-8cb09b60662b0566",
+      "groupId": "clc",
+      "name": "오승희",
+      "aliases": [
+        "오승희"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1995-10-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "광주광역시 서구 (現 전남광주통합특별시 서구 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1995-10-10",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%A4%EC%8A%B9%ED%9D%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "광주광역시 서구 (現 전남광주통합특별시 서구 )"
+    },
+    {
+      "id": "person-30ec6615e2398468",
+      "groupId": "clc",
+      "name": "최유진",
+      "aliases": [
+        "최유진"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "kep1er",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/Kep1er",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-08-12",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "전라북도 전주시 완산구 서신동 (現 전북특별자치도 전주시 완산구 서신동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1996-08-12",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B5%9C%EC%9C%A0%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "전라북도 전주시 완산구 서신동 (現 전북특별자치도 전주시 완산구 서신동 )",
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "연예과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울종합예술실용학교",
+          "schoolType": "단계 미확인",
+          "educationStatus": null,
+          "details": "연기예술계열 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주기전중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "신사중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주서문초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B5%9C%EC%9C%A0%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-7ded3bc1d69989e5",
+      "groupId": "clc",
+      "name": "장승연",
+      "aliases": [
+        "장승연"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-11-06",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 송파구 송파동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1996-11-06",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%A5%EC%8A%B9%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 송파구 송파동",
+      "educationHistory": [
+        {
+          "schoolName": "늘푸른고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%A5%EC%8A%B9%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용무용과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%A5%EC%8A%B9%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "퍼듀 대학교",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%A5%EC%8A%B9%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "도촌중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%A5%EC%8A%B9%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성남청솔초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%A5%EC%8A%B9%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-3dfb9668b51723f7",
+      "groupId": "clc",
+      "name": "권은빈",
+      "aliases": [
+        "권은빈"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "clc",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/CLC",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "clc-official",
+      "platform": "youtube",
+      "name": "CLC 씨엘씨 (Official YouTube Channel)",
+      "official": true,
+      "groupIds": [
+        "clc"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "CLC",
+        "씨엘씨",
+        "CLC 씨엘씨 (Official YouTube Channel)"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCnOTemIK0FqCe2FHbr9mWFw",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCnOTemIK0FqCe2FHbr9mWFw",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q19626731",
+          "https://kprofiles.com/clc-members-profile/",
+          "https://kpop.fandom.com/wiki/CLC",
+          "https://www.youtube.com/watch?v=Qv5JSMpBHf4"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/watch?v=Qv5JSMpBHf4",
+          "basis": "Dedicated artist channel / official release credits reviewed; runtime API channel title must match."
+        }
+      },
+      "platformId": "UCnOTemIK0FqCe2FHbr9mWFw",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@officialCLC",
+      "expectedHandles": [
+        "@officialCLC"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "dedicated-reference",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2015,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-03-19",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2015-03-19",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/CLC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/CLC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/CLC"
+  ],
+  "memberRoster": {
+    "current": [
+      "오승희",
+      "최유진",
+      "장승연",
+      "손",
+      "장예은",
+      "엘키",
+      "권은빈"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/CLC",
+    "formerEvidenceUrl": "https://namu.wiki/w/CLC",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-8cb09b60662b0566",
+        "name": "오승희",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-30ec6615e2398468",
+        "name": "최유진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-7ded3bc1d69989e5",
+        "name": "장승연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "clc-sorn",
+        "name": "손",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "clc-ye-eun",
+        "name": "장예은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "clc-elkie",
+        "name": "엘키",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-3dfb9668b51723f7",
+        "name": "권은빈",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/CLC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "cube-entertainment",
+      "name": "CUBE Entertainment",
+      "sourceDocumentTitle": "큐브엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2015-03-19",
+      "endDate": "2022-06-06",
+      "sourceUrl": "https://namu.wiki/w/CLC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

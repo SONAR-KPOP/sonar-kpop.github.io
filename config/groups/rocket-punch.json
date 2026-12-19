@@ -1,0 +1,72 @@
+{
+  "id": "rocket-punch",
+  "name": "Rocket Punch",
+  "aliases": [
+    "Rocket Punch",
+    "로켓펀치"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2019,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "rocket-punch-official",
+      "platform": "youtube",
+      "name": "Rocket Punch - 로켓펀치",
+      "official": true,
+      "groupIds": [
+        "rocket-punch"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "Rocket Punch",
+        "로켓펀치",
+        "Rocket Punch - 로켓펀치"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@RocketPunch",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@RocketPunch",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q65771078",
+          "https://kprofiles.com/rocket-punch-members-profile/",
+          "https://kpop.fandom.com/wiki/Rocket_Punch",
+          "https://weverse.io/rocketpunch/highlight"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://weverse.io/rocketpunch/highlight",
+          "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+        }
+      },
+      "handle": "@RocketPunch",
+      "platformId": "UCDbLcCDRjmKrNtuq6O62lng",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@RocketPunch"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/rocketpunch",
+      "evidenceUrl": "https://weverse.io/rocketpunch/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}

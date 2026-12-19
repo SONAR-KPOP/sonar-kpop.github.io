@@ -1,0 +1,347 @@
+{
+  "id": "girls-world",
+  "name": "소녀세상",
+  "aliases": [
+    "소녀세상",
+    "Girl's World"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-61b1c629322acc0d",
+      "groupId": "girls-world",
+      "name": "아라",
+      "aliases": [
+        "아라"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "girls-world",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-07-25",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "최은지 (Choi Eunji)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2003-07-25",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%9D%BC%282003%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "최은지 (Choi Eunji)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시"
+    }
+  ],
+  "channels": [
+    {
+      "id": "girls-world-official",
+      "platform": "youtube",
+      "name": "Girl'sWorld 소녀세상",
+      "official": true,
+      "groupIds": [
+        "girls-world"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "소녀세상",
+        "Girl's World",
+        "Girl'sWorld 소녀세상"
+      ],
+      "platformId": "UCPhfrW2f5BB1BYVhN8xl41Q",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/girls-world-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCPhfrW2f5BB1BYVhN8xl41Q",
+          "https://kprofiles.com/girls-world-members-profile/"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCPhfrW2f5BB1BYVhN8xl41Q",
+          "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "handle": "@Official_GirlsWorld",
+      "expectedHandles": [
+        "@Official_GirlsWorld"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "ambiguousName": true,
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2022,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2022-06-20",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2022-06-20",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81"
+  ],
+  "memberRoster": {
+    "current": [
+      "윈디",
+      "카이린",
+      "아라",
+      "하리"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+    "formerEvidenceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-56fa6bc838d0258f",
+        "name": "윈디",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-628b9691ba4ed43c",
+        "name": "카이린",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-61b1c629322acc0d",
+        "name": "아라",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-0e143e4132592a86",
+        "name": "하리",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-dc8b03a79616120d",
+      "name": "리즈엔터테인먼트",
+      "sourceDocumentTitle": "리즈엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-a1d30d8f1f49f039",
+      "name": "GU Music",
+      "sourceDocumentTitle": "GU Music",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%84%B8%EC%83%81",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kard",
+  "name": "KARD",
+  "aliases": [
+    "KARD",
+    "카드"
+  ],
+  "gender": "mixed",
+  "artistType": "group",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "kard-official",
+      "platform": "youtube",
+      "name": "KARD",
+      "handle": "@KARD",
+      "official": true,
+      "groupIds": [
+        "kard"
+      ],
+      "collectionEnabled": true
+    }
+  ]
+}

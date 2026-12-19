@@ -1,0 +1,227 @@
+{
+  "id": "hanroro",
+  "name": "한로로",
+  "aliases": [
+    "한로로",
+    "HANRORO"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "hanroro-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "hanroro"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCrDa_5OU-rhvXqWlPx5hgKQ",
+      "name": "한로로 HANRORO",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCrDa_5OU-rhvXqWlPx5hgKQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCrDa_5OU-rhvXqWlPx5hgKQ",
+          "https://www.wikidata.org/wiki/Q134958723",
+          "https://kprofiles.com/hanroro-profile-facts/"
+        ]
+      },
+      "handle": "@hanroro6055",
+      "expectedHandles": [
+        "@hanroro6055"
+      ],
+      "expectedChannelNames": [
+        "한로로 HANRORO"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "2000-11-11",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "2000-11-11",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-a5b47beab9872e10",
+        "name": "authentic",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "경남외국어고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%95%9C%EB%A1%9C%EB%A1%9C"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "건국대학교 문과대학",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "국어국문학·문화콘텐츠학 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%95%9C%EB%A1%9C%EB%A1%9C"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "마산여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%95%9C%EB%A1%9C%EB%A1%9C"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2022-03-14",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2022-03-14",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2022-03-14",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2022-03-14",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-a5b47beab9872e10",
+      "name": "authentic",
+      "sourceDocumentTitle": "authentic(레이블)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%95%9C%EB%A1%9C%EB%A1%9C"
+  ]
+}

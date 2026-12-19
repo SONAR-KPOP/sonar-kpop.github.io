@@ -1,0 +1,44 @@
+{
+  "id": "prisma",
+  "name": "프리즈마",
+  "aliases": [
+    "프리즈마",
+    "PRISMA"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "prisma-official",
+      "platform": "youtube",
+      "name": "프리즈마",
+      "official": true,
+      "groupIds": [
+        "prisma"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "프리즈마",
+        "PRISMA"
+      ],
+      "platformId": "UCktNjyMDqmJr7Eo1Tt5O00g",
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCktNjyMDqmJr7Eo1Tt5O00g",
+        "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+      }
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "ambiguousName": true
+}

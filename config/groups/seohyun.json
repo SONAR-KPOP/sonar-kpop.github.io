@@ -1,0 +1,341 @@
+{
+  "id": "seohyun",
+  "name": "서현",
+  "aliases": [
+    "서현",
+    "SEOHYUN"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "seohyun-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "seohyun"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCcbVxBwXT6MATv14d9dfjVA",
+      "name": "서현 SeoHyun Official",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "member_personal",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpop.fandom.com/wiki/Seohyun_%28Girls%27_Generation%29",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@SEOHYUN_OFFICIAL",
+          "https://kpop.fandom.com/wiki/Seohyun_%28Girls%27_Generation%29"
+        ]
+      },
+      "handle": "@SEOHYUN_OFFICIAL",
+      "expectedHandles": [
+        "@SEOHYUN_OFFICIAL"
+      ],
+      "expectedChannelNames": [
+        "서현 SeoHyun Official"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "girls-generation"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "girls-generation-seohyun"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1991-06-28",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1991-06-28",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "서울특별시 구로구 독산동 (現 서울특별시 금천구 독산동 )",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-c47749402edfb5b0",
+        "name": "매니지먼트꿈",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "sm-entertainment",
+        "name": "SM Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-90331c185c516d6a",
+        "name": "써브라임",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-dfee3d6058f6fde6",
+        "name": "나무엑터스",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "대영고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%84%9C%ED%98%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "전주예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "방송문화예술과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%84%9C%ED%98%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "동국대학교 예술대학",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "연극학 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%84%9C%ED%98%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "영서중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%84%9C%ED%98%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울가산초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%84%9C%ED%98%84"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2007-08-05",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-01-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2007-08-05",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2017-01-17",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-c47749402edfb5b0",
+      "name": "매니지먼트꿈",
+      "sourceDocumentTitle": "https://www.instagram.com/management_kkum",
+      "role": "agency",
+      "status": "current",
+      "startDate": "2025-12-09",
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "sm-entertainment",
+      "name": "SM Entertainment",
+      "sourceDocumentTitle": "SM엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-90331c185c516d6a",
+      "name": "써브라임",
+      "sourceDocumentTitle": "써브라임",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-dfee3d6058f6fde6",
+      "name": "나무엑터스",
+      "sourceDocumentTitle": "나무엑터스",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%84%9C%ED%98%84"
+  ]
+}

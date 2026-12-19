@@ -1,0 +1,91 @@
+{
+  "id": "hwasa",
+  "name": "화사",
+  "aliases": [
+    "화사",
+    "HWASA"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2019,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "hwasa-official",
+      "platform": "youtube",
+      "name": "HWASA",
+      "official": true,
+      "groupIds": [
+        "hwasa"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "화사",
+        "HWASA"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCiM8arBZ-GyuBFG3wy6fEgw",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCiM8arBZ-GyuBFG3wy6fEgw",
+          "https://www.wikidata.org/wiki/Q19603912",
+          "https://kprofiles.com/hwasa-profile-facts/",
+          "https://www.youtube.com/watch?v=YEMBk076jGM"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/watch?v=YEMBk076jGM",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "platformId": "UCiM8arBZ-GyuBFG3wy6fEgw",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@HWASA_maria",
+      "expectedHandles": [
+        "@HWASA_maria"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "publisher-reference",
+  "relatedGroupIds": [
+    "mamamoo"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "mamamoo-hwasa"
+  ],
+  "personProfile": {
+    "nationalities": [
+      "KR"
+    ],
+    "profileSources": {
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%ED%99%94%EC%82%AC%28%EB%A7%88%EB%A7%88%EB%AC%B4%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%ED%99%94%EC%82%AC%28%EB%A7%88%EB%A7%88%EB%AC%B4%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthPlace": "전라북도 전주시 완산구 중앙동  (現 전북특별자치도 전주시 완산구 중앙동 )"
+  }
+}

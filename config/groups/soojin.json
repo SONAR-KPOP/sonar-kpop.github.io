@@ -1,0 +1,259 @@
+{
+  "id": "soojin",
+  "name": "수진",
+  "aliases": [
+    "수진",
+    "SOOJIN"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "soojin-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "soojin"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCKdG852wkTilD2Qyd74kgqg",
+      "name": "SOOJIN",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@SOOJIN.OFFICIAL",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@SOOJIN.OFFICIAL",
+          "https://kpop.fandom.com/wiki/Soojin_%28singer%29"
+        ]
+      },
+      "handle": "@SOOJIN.OFFICIAL",
+      "expectedHandles": [
+        "@SOOJIN.OFFICIAL"
+      ],
+      "expectedChannelNames": [
+        "SOOJIN"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "gidle"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "gidle-soojin"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1998-03-09",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1998-03-09",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-b9d0eb6857b15a69",
+        "name": "BRD엔터테인먼트",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "cube-entertainment",
+        "name": "CUBE Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "한국예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "음악과 무용계열",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%88%98%EC%A7%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "와우중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%88%98%EC%A7%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "와우초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%88%98%EC%A7%84"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2018-05-02",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2023-11-08",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2018-05-02",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2023-11-08",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-b9d0eb6857b15a69",
+      "name": "BRD엔터테인먼트",
+      "sourceDocumentTitle": "BRD엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "cube-entertainment",
+      "name": "CUBE Entertainment",
+      "sourceDocumentTitle": "큐브엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2018-05-02",
+      "endDate": "2022-03-05",
+      "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%A7%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%88%98%EC%A7%84"
+  ]
+}

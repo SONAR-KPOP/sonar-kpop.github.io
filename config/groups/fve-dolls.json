@@ -1,0 +1,98 @@
+{
+  "id": "fve-dolls",
+  "name": "F-ve Dolls",
+  "aliases": [
+    "F-ve Dolls",
+    "파이브돌스",
+    "5Dolls"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2011,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "needs-review",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2011,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2011-02-11",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2011-02-11",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-975969176abd3e07",
+      "name": "코어콘텐츠미디어",
+      "sourceDocumentTitle": "MBK엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2011-02-11",
+      "endDate": "2015-03-10",
+      "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EC%9D%B4%EB%B8%8C%EB%8F%8C%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

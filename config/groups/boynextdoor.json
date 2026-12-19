@@ -1,0 +1,36 @@
+{
+  "id": "boynextdoor",
+  "name": "BOYNEXTDOOR",
+  "aliases": [
+    "BOYNEXTDOOR",
+    "보이넥스트도어"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "boynextdoor-official",
+      "platform": "youtube",
+      "name": "BOYNEXTDOOR",
+      "handle": "@boynextdoor_official",
+      "official": true,
+      "groupIds": [
+        "boynextdoor"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "BOYNEXTDOOR",
+        "보이넥스트도어"
+      ]
+    }
+  ]
+}

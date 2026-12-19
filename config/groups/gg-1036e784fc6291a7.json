@@ -1,0 +1,100 @@
+{
+  "id": "gg-1036e784fc6291a7",
+  "name": "비밥(밴드)",
+  "nameKo": "비밥(밴드)",
+  "nameEn": null,
+  "aliases": [
+    "비밥(밴드)"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2014,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-02-18",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2014-02-18",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-1036e784fc6291a7",
+      "channelUrl": "https://www.youtube.com/user/bebopofficial",
+      "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "비밥 Bebop",
+      "channelId": "UCEz9CPsF-A9VGXi9ELDX7Jg",
+      "lastCheckedAt": "2026-11-15T17:12:05.157062Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-c26d4acac2d7dc7b",
+      "name": "에이치엠아이",
+      "sourceDocumentTitle": "에이치엠아이",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%B9%84%EB%B0%A5%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

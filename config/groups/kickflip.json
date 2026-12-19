@@ -1,0 +1,44 @@
+{
+  "id": "kickflip",
+  "name": "KickFlip",
+  "aliases": [
+    "KickFlip",
+    "킥플립"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "kickflip-official",
+      "platform": "youtube",
+      "name": "KickFlip",
+      "official": true,
+      "groupIds": [
+        "kickflip"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "KickFlip",
+        "KickFlip",
+        "킥플립"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=458772&id=&lang=j&menu_cate=artist&page=1",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@kickflip_jype"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}

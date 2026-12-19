@@ -1,0 +1,87 @@
+{
+  "id": "gg-f81424bafdd24dd8",
+  "name": "퍼퓸",
+  "nameKo": "퍼퓸",
+  "nameEn": null,
+  "aliases": [
+    "퍼퓸"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2005,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2005,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2005-04-12",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2005-04-12",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29"
+  ],
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-9d407ad7485bad70",
+      "name": "TTM엔터테인먼트",
+      "sourceDocumentTitle": "TTM엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8D%BC%ED%93%B8%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "mijoo",
+  "name": "이미주",
+  "aliases": [
+    "이미주",
+    "MIJOO",
+    "미주"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "mijoo-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "mijoo"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCwT5rfMZil2BCpez473dbrA",
+      "name": "미주 MIJOO",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@MIJOO_official",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@MIJOO_official",
+          "https://kpop.fandom.com/wiki/Lee_Mi_Joo"
+        ]
+      },
+      "handle": "@MIJOO_official",
+      "expectedHandles": [
+        "@MIJOO_official"
+      ],
+      "expectedChannelNames": [
+        "미주 MIJOO"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "lovelyz"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "lovelyz-mijoo"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1994-09-23",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1994-09-23",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "충청북도 옥천군 옥천읍 문정리",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-3c2a9fc378db7fcc",
+        "name": "AOMG",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-89f124f98ea98c3e",
+        "name": "안테나",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "woollim-entertainment",
+        "name": "Woollim Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "옥천상업고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "인터넷상거래과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "옥천여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "죽향초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-11-12",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2023-05-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-11-12",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2023-05-17",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-3c2a9fc378db7fcc",
+      "name": "AOMG",
+      "sourceDocumentTitle": "AOMG",
+      "role": "agency",
+      "status": "current",
+      "startDate": "2025-11-24",
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-89f124f98ea98c3e",
+      "name": "안테나",
+      "sourceDocumentTitle": "안테나(기업)",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "woollim-entertainment",
+      "name": "Woollim Entertainment",
+      "sourceDocumentTitle": "울림엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9D%B4%EB%AF%B8%EC%A3%BC"
+  ]
+}

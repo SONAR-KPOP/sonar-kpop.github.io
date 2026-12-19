@@ -1,0 +1,44 @@
+{
+  "id": "andteam",
+  "name": "&TEAM",
+  "aliases": [
+    "&TEAM",
+    "앤팀"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "andteam-official",
+      "platform": "youtube",
+      "name": "&TEAM",
+      "official": true,
+      "groupIds": [
+        "andteam"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "&TEAM",
+        "&TEAM",
+        "앤팀"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/watch?v=RiF2il0mWVs",
+        "basis": "Dedicated artist channel reference; runtime API identity validation required. Agency-only sources are excluded."
+      },
+      "handle": "@andTEAM_official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "dedicated-reference"
+}

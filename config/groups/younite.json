@@ -1,0 +1,70 @@
+{
+  "id": "younite",
+  "name": "YOUNITE",
+  "aliases": [
+    "YOUNITE",
+    "유나이트"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "younite-official",
+      "platform": "youtube",
+      "platformId": "UCJxiqlG8f1XCAQvgITzkK7A",
+      "name": "YOUNITE",
+      "official": true,
+      "groupIds": [
+        "younite"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "YOUNITE"
+      ],
+      "expectedHandles": [
+        "@YOUNITEOFFICIAL"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCJxiqlG8f1XCAQvgITzkK7A",
+        "basis": "YOUNITE(유나이트) OFFICIAL YOUTUBE CHANNEL",
+        "sources": [
+          "https://www.youtube.com/channel/UCJxiqlG8f1XCAQvgITzkK7A",
+          "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8A%B8%20%EC%9D%B8%EB%AC%BC%EC%A0%95%EB%B3%B4"
+        ],
+        "reviewMethod": "organized-profile-links-and-direct-youtube-review"
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "berriz",
+      "url": "https://berriz.in/younite",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJxiqlG8f1XCAQvgITzkK7A"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/younite_offcl",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJxiqlG8f1XCAQvgITzkK7A"
+    },
+    {
+      "platform": "x",
+      "url": "https://twitter.com/YOUNITE_offcl",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCJxiqlG8f1XCAQvgITzkK7A"
+    }
+  ]
+}

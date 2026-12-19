@@ -1,0 +1,110 @@
+{
+  "id": "solia",
+  "name": "쏠리아",
+  "aliases": [
+    "쏠리아",
+    "SOLIA"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "solia-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "solia"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCDZ_7zcHWu5O1p7vs2pr1kw",
+      "name": "쏠리아solia_official",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.wikidata.org/wiki/Q115771990",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCDZ_7zcHWu5O1p7vs2pr1kw",
+          "https://www.wikidata.org/wiki/Q115771990",
+          "https://kpop.fandom.com/wiki/SOLIA"
+        ]
+      },
+      "handle": "@solia_official5332",
+      "expectedHandles": [
+        "@solia_official5332"
+      ],
+      "expectedChannelNames": [
+        "쏠리아solia_official"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%8F%A0%EB%A6%AC%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2021,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%8F%A0%EB%A6%AC%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2021-08-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2021-08-17",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%8F%A0%EB%A6%AC%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%8F%A0%EB%A6%AC%EC%95%84"
+  ],
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-be5708685aaa9115",
+      "name": "스페이스엔터테인먼트",
+      "sourceDocumentTitle": "http://www.spacemusic.co.kr/",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%8F%A0%EB%A6%AC%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "gg-40e82940f14b6a56",
+  "name": "마르멜로(밴드)",
+  "nameKo": "마르멜로(밴드)",
+  "nameEn": null,
+  "aliases": [
+    "마르멜로(밴드)"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2017,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-05-24",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2017-05-24",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-40e82940f14b6a56",
+      "channelUrl": "https://www.youtube.com/channel/UCNamsZS_BRk6jC7ClopaBtQ",
+      "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "ROLLING CULTUREONE",
+      "channelId": "UCNamsZS_BRk6jC7ClopaBtQ",
+      "lastCheckedAt": "2026-11-15T17:12:00.725108Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-a0d1b4725d8808a6",
+      "name": "롤링홀",
+      "sourceDocumentTitle": "롤링홀",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%A7%88%EB%A5%B4%EB%A9%9C%EB%A1%9C%28%EB%B0%B4%EB%93%9C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

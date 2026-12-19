@@ -1,0 +1,81 @@
+{
+  "id": "clearly",
+  "name": "클리어리",
+  "aliases": [
+    "클리어리",
+    "CLEARLY"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "ambiguousName": true,
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2024,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-07-31",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2024-07-31",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29"
+  ],
+  "debutDatePrecision": "day"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "savvvy",
+  "name": "SAVVVY",
+  "aliases": [
+    "SAVVVY",
+    "새비"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "savvvy-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "savvvy"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCNQwIgEG8lhCIL77ffA0JSg",
+      "name": "SAVVVY",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@savvvy_midway",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@savvvy_midway",
+          "https://kpop.fandom.com/wiki/SAVVVY"
+        ]
+      },
+      "handle": "@SAVVVY_MIDWAY",
+      "expectedHandles": [
+        "@SAVVVY_MIDWAY"
+      ],
+      "expectedChannelNames": [
+        "SAVVVY"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending"
+}

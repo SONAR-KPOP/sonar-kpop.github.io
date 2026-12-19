@@ -1,0 +1,133 @@
+{
+  "id": "4l",
+  "name": "4L",
+  "aliases": [
+    "4L",
+    "포엘"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "4l-official",
+      "platform": "youtube",
+      "name": "4L",
+      "official": true,
+      "groupIds": [
+        "4l"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "4L",
+        "Four Ladies",
+        "official4Ladies",
+        "포엘"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://kprofiles.com/4l-members-profile/",
+        "basis": "Dedicated artist channel reference; runtime API identity validation required. Agency-only sources are excluded."
+      },
+      "handle": "@official4Ladies"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "dedicated-reference",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2014,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-08-04",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-08-04",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8F%AC%EC%97%98"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "4l",
+      "channelUrl": "https://www.youtube.com/user/official4Ladies",
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "Four Ladies",
+      "channelId": "UCsN1jD8ENkcbpVeaFgSdwlQ",
+      "lastCheckedAt": "2026-11-15T17:12:05.825557Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-85424d7c6e77593a",
+      "name": "제이드콘텐츠미디어",
+      "sourceDocumentTitle": "제이드콘텐츠미디어",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

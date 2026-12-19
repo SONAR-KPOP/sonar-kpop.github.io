@@ -1,0 +1,1293 @@
+{
+  "id": "stayc",
+  "name": "STAYC",
+  "aliases": [
+    "STAYC",
+    "스테이씨"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "stayc-member-225ce3eee6ba",
+      "groupId": "stayc",
+      "name": "수민",
+      "aliases": [
+        "수민"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-03-13",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "배수민 (裵秀珉, Bae Sumin)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경상북도 포항시 남구 이동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2001-03-13",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EB%AF%BC%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "배수민 (裵秀珉, Bae Sumin)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경상북도 포항시 남구 이동",
+      "educationHistory": [
+        {
+          "schoolName": "경일고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EB%AF%BC%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "포항이동중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EB%AF%BC%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "이동초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EB%AF%BC%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "stayc-member-3f52535f31d5",
+      "groupId": "stayc",
+      "name": "시은",
+      "aliases": [
+        "시은"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-08-01",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "박시은 (朴蒔恩, Park Sieun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강남구 신사동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2001-08-01",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "박시은 (朴蒔恩, Park Sieun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 강남구 신사동",
+      "educationHistory": [
+        {
+          "schoolName": "고양예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "연기과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%9C%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "공연영상창작학부 연극전공",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%9C%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "상명중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%9C%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울신용산초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%9C%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "상명초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%9C%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "stayc-member-ffefe1cc94d5",
+      "groupId": "stayc",
+      "name": "아이사",
+      "aliases": [
+        "아이사"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-01-23",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이채영 (李采映, Lee Chaeyoung)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "부산광역시 수영구 민락동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2002-01-23",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%82%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "이채영 (李采映, Lee Chaeyoung)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "부산광역시 수영구 민락동",
+      "educationHistory": [
+        {
+          "schoolName": "신도고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EC%9D%B4%EC%82%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "가재울고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EC%9D%B4%EC%82%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동아중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EC%9D%B4%EC%82%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "영화초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EC%9D%B4%EC%82%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "민안초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EC%9D%B4%EC%82%AC"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "stayc-member-c5adbcd89db8",
+      "groupId": "stayc",
+      "name": "세은",
+      "aliases": [
+        "세은"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-06-14",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "윤세은 (尹勢銀, Yoon Se-eun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 평택시 비전동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2003-06-14",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%B8%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "윤세은 (尹勢銀, Yoon Se-eun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 평택시 비전동",
+      "educationHistory": [
+        {
+          "schoolName": "진위고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%B8%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "경일고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%B8%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한광여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%B8%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "평택성동초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%B8%EC%9D%80"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "stayc-member-cb8052aa0320",
+      "groupId": "stayc",
+      "name": "윤",
+      "aliases": [
+        "윤"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2004-04-14",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "심자윤 (沈姿潤, Sim Jayun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "광주광역시 광산구 도산동 (現 전남광주통합특별시 광산구 도산동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2004-04-14",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%28STAYC%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "심자윤 (沈姿潤, Sim Jayun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "광주광역시 광산구 도산동 (現 전남광주통합특별시 광산구 도산동 )",
+      "educationHistory": [
+        {
+          "schoolName": "가재울고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "송광중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "창천중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "도산초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%28STAYC%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "stayc-member-12057d65cf91",
+      "groupId": "stayc",
+      "name": "재이",
+      "aliases": [
+        "재이"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "stayc",
+          "status": "current",
+          "sourceUrl": "https://www.highup-ent.com/stayc/",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2004-12-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "장예은 (張叡恩, Jang Yeeun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "대전광역시 동구 삼성동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2004-12-09",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9E%AC%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "장예은 (張叡恩, Jang Yeeun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "대전광역시 동구 삼성동",
+      "educationHistory": [
+        {
+          "schoolName": "대전여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%AC%EC%9D%B4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "홍익대학교사범대학부속여자고등학교",
+          "schoolType": "대학",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%AC%EC%9D%B4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동신중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%AC%EC%9D%B4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "대전대암초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9E%AC%EC%9D%B4"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "stayc-official",
+      "platform": "youtube",
+      "name": "STAYC",
+      "official": true,
+      "groupIds": [
+        "stayc"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "STAYC",
+        "스테이씨"
+      ],
+      "platformId": "UCod5V2dpnpJLklGvVOv5FcQ",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCod5V2dpnpJLklGvVOv5FcQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCod5V2dpnpJLklGvVOv5FcQ",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q101541493",
+          "https://kprofiles.com/stayc-members-profile/",
+          "https://kpop.fandom.com/wiki/STAYC",
+          "https://www.reddit.com/r/kpop/comments/1b7y099"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.reddit.com/r/kpop/comments/1b7y099",
+          "basis": "Artist AMA links STAYC official YouTube; matching channel title verified"
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@STAYC",
+      "expectedHandles": [
+        "@STAYC"
+      ]
+    },
+    {
+      "id": "stayc-dump-youtube-1db8deea",
+      "platform": "youtube",
+      "name": "STAYC Japan Official",
+      "official": true,
+      "groupIds": [
+        "stayc"
+      ],
+      "platformId": "UCPuXEvuQxa9Sj_9J1LaUB6g",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/STAYC",
+        "sources": [
+          "https://namu.wiki/w/STAYC",
+          "https://www.youtube.com/channel/UCPuXEvuQxa9Sj_9J1LaUB6g"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "STAYC Japan Official"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "memberRoster": {
+    "current": [
+      "수민",
+      "시은",
+      "아이사",
+      "세은",
+      "윤",
+      "재이"
+    ],
+    "former": [],
+    "evidenceUrl": "https://www.highup-ent.com/stayc/",
+    "checkedAt": "2026-11-08",
+    "entrySources": [
+      {
+        "memberId": "stayc-member-225ce3eee6ba",
+        "name": "수민",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "stayc-member-3f52535f31d5",
+        "name": "시은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "stayc-member-ffefe1cc94d5",
+        "name": "아이사",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "stayc-member-c5adbcd89db8",
+        "name": "세은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "stayc-member-cb8052aa0320",
+        "name": "윤",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "stayc-member-12057d65cf91",
+        "name": "재이",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2020,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-11-12",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/STAYC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-11-12",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/STAYC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/STAYC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/STAYC"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "high-up-entertainment",
+      "name": "HIGH UP Entertainment",
+      "sourceDocumentTitle": "하이업엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/STAYC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

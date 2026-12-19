@@ -1,0 +1,222 @@
+{
+  "id": "izykite",
+  "name": "이지카이트",
+  "aliases": [
+    "이지카이트",
+    "Izykite"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "izykite-official",
+      "platform": "youtube",
+      "name": "이지카이트 Izykite",
+      "official": true,
+      "groupIds": [
+        "izykite"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "이지카이트",
+        "Izykite",
+        "이지카이트 Izykite"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCkiY5F4jBF6Z0YaEF9WZVCw",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCkiY5F4jBF6Z0YaEF9WZVCw",
+          "https://kprofiles.com/izykite-profile-facts/"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCkiY5F4jBF6Z0YaEF9WZVCw",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "platformId": "UCkiY5F4jBF6Z0YaEF9WZVCw",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@Izykite",
+      "expectedHandles": [
+        "@Izykite"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "publisher-reference",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1997-05-09",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1997-05-09",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-e9bd5e142fa9bd67",
+        "name": "뉴런뮤직",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "경북여자고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "백석예술대학교",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "실용음악학 · 전문학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2021-02-03",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2021-02-03",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2021-02-03",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2021-02-03",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-e9bd5e142fa9bd67",
+      "name": "뉴런뮤직",
+      "sourceDocumentTitle": "뉴런뮤직",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9D%B4%EC%A7%80%EC%B9%B4%EC%9D%B4%ED%8A%B8"
+  ]
+}

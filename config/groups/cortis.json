@@ -1,0 +1,44 @@
+{
+  "id": "cortis",
+  "name": "CORTIS",
+  "aliases": [
+    "CORTIS",
+    "코르티스"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "cortis-official",
+      "platform": "youtube",
+      "name": "CORTIS",
+      "official": true,
+      "groupIds": [
+        "cortis"
+      ],
+      "collectionEnabled": true,
+      "handle": "@cortis_bighit",
+      "expectedChannelNames": [
+        "CORTIS",
+        "CORTIS"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://magazine.weverse.io/article/view/1619?lang=en",
+        "basis": "Dedicated artist channel; primary publisher identity reviewed, API title check required."
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}
+

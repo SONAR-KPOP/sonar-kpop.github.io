@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {validateRecentFeed,mergeRecentRows,newestContentTime,fetchRecentFeed,prioritizeRecentRows} from '../src/recent-feed.js';
+const at='2026-12-06T06:00:00Z',clock=Date.parse(at),channel='UC'+'a'.repeat(22);
+const catalog={groups:[{id:'a'}],members:[],channels:[{id:'c',platform:'youtube',platformId:channel}],taxonomy:{categories:['own'],formats:['video']}};
+const video={id:'youtube__abcdefghijk',platform:'youtube',platformId:'abcdefghijk',sourceChannelId:channel,channelId:'c',channelName:'C',groupIds:['a'],memberIds:[],title:'V',tags:[],subtypes:[],format:'video',category:'own',publishedAt:at,observedAt:at};
+const feed={schemaVersion:1,version:'v1',updatedAt:at,items:[video]};
+test('valid feed respects existing registry, identity, expiry and archive precedence',()=>{assert.equal(validateRecentFeed(feed,catalog,clock).items.length,1);assert.equal(validateRecentFeed({...feed,items:[{...video,sourceChannelId:'bad'}]},catalog,clock).items.length,0);assert.equal(validateRecentFeed(feed,catalog,clock+49*3600000).items.length,0);const archive={...video,title:'reviewed'};assert.deepEqual(mergeRecentRows([archive],[video]),[archive]);assert.equal(newestContentTime('2026-12-06T05:00:00Z',[video]),at);});
+test('poll version only when unchanged and reject inconsistent snapshot',async()=>{let calls=[];const fetcher=async url=>{calls.push(url);return new Response(JSON.stringify(url.endsWith('/version')?{schemaVersion:1,version:'v1'}:feed));};assert.equal((await fetchRecentFeed('https://receiver.example',catalog,null,{fetcher,now:clock})).items.length,1);assert.equal(calls.length,2);await fetchRecentFeed('https://receiver.example',catalog,feed,{fetcher,now:clock});assert.equal(calls.length,3);});
+
+test('new overlay item is visible before pinned archive rows without duplicates',()=>{const a={id:'a'},b={id:'b'},c={id:'c'};assert.deepEqual(prioritizeRecentRows([c,b,a],[a,b],[c,b],3),[c,a,b]);assert.deepEqual(prioritizeRecentRows([c,b,a],[a,b],[],3),[a,b,c]);});

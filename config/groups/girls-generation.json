@@ -1,0 +1,1947 @@
+{
+  "id": "girls-generation",
+  "name": "Girls' Generation",
+  "aliases": [
+    "Girls' Generation",
+    "소녀시대",
+    "SNSD"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2007,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "girls-generation-hyo",
+      "groupId": "girls-generation",
+      "name": "효연",
+      "aliases": [
+        "효연",
+        "HYO",
+        "HYOYEON"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "got-the-beat",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/GOT%20the%20beat",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-09-22",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김효연 (金孝淵, Kim Hyo-yeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "인천직할시 남구 용현동 (現 인천광역시 미추홀구 용현동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-09-22",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "김효연 (金孝淵, Kim Hyo-yeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "인천직할시 남구 용현동 (現 인천광역시 미추홀구 용현동 )",
+      "agencyHistory": [
+        {
+          "agencyId": "sm-entertainment",
+          "name": "SM Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%9A%A8%EC%97%B0",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "세한대학교",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "실용음악학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%9A%A8%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "상인천여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%9A%A8%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "베이징사범대학 제2부속중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%9A%A8%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "인천구월서초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%9A%A8%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-jessica",
+      "groupId": "girls-generation",
+      "name": "제시카",
+      "aliases": [
+        "제시카",
+        "JESSICA"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-04-18",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "Jessica Jung (제시카 정)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "US"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "미국 캘리포니아 주 샌프란시스코",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-04-18",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "Jessica Jung (제시카 정)"
+      },
+      "nationalities": [
+        "US"
+      ],
+      "birthPlace": "미국 캘리포니아 주 샌프란시스코",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-e9a2f9683030cb64",
+          "name": "코리델 엔터테인먼트",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EC%8B%9C%EC%B9%B4%28%EA%B0%80%EC%88%98%29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-seohyun",
+      "groupId": "girls-generation",
+      "name": "서현",
+      "aliases": [
+        "서현",
+        "SEOHYUN"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1991-06-28",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "서주현 (徐朱玄, Seo Ju-hyun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 구로구 독산동 (現 서울특별시 금천구 독산동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1991-06-28",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "서주현 (徐朱玄, Seo Ju-hyun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 구로구 독산동 (現 서울특별시 금천구 독산동 )",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-c47749402edfb5b0",
+          "name": "매니지먼트꿈",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "sm-entertainment",
+          "name": "SM Entertainment",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-90331c185c516d6a",
+          "name": "써브라임",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-dfee3d6058f6fde6",
+          "name": "나무엑터스",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%84%9C%ED%98%84",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "대영고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%9C%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "방송문화예술과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%9C%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동국대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "연극학 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%9C%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "영서중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%9C%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울가산초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%84%9C%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-taeyeon",
+      "groupId": "girls-generation",
+      "name": "태연",
+      "aliases": [
+        "태연",
+        "TAEYEON"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "got-the-beat",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/GOT%20the%20beat",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-03-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김태연 (金太軟, Kim Tae-yeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "전라북도 전주시 완산출장소 평화동 (現 전북특별자치도 전주시 완산구 평화동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-03-09",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "김태연 (金太軟, Kim Tae-yeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "전라북도 전주시 완산출장소 평화동 (現 전북특별자치도 전주시 완산구 평화동 )",
+      "agencyHistory": [
+        {
+          "agencyId": "sm-entertainment",
+          "name": "SM Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%83%9C%EC%97%B0",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%83%9C%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "방송문화예술과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%83%9C%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주양지중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%83%9C%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "전주양지초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%83%9C%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-tiffany-young",
+      "groupId": "girls-generation",
+      "name": "티파니 영",
+      "aliases": [
+        "티파니 영",
+        "Tiffany Young",
+        "티파니"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "gg-8abb39c3ffbbe8b2",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%96%B8%EB%8B%88%EC%93%B0",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-08-01",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "Stephanie Young Hwang (스테파니 영 황)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "US"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "미국 캘리포니아 주 샌프란시스코",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-08-01",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "Stephanie Young Hwang (스테파니 영 황)"
+      },
+      "nationalities": [
+        "US"
+      ],
+      "birthPlace": "미국 캘리포니아 주 샌프란시스코",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-dc65fec91e5c9078",
+          "name": "PMG 코리아",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "sm-entertainment",
+          "name": "SM Entertainment",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-90331c185c516d6a",
+          "name": "써브라임",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "한국켄트외국인학교",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": "고등부",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%8B%B0%ED%8C%8C%EB%8B%88%20%EC%98%81"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-yoona",
+      "groupId": "girls-generation",
+      "name": "윤아",
+      "aliases": [
+        "윤아",
+        "YOONA",
+        "임윤아"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1990-05-30",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "임윤아 (林潤妸, Lim Yoona)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 영등포구 대림동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1990-05-30",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "임윤아 (林潤妸, Lim Yoona)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 영등포구 대림동",
+      "agencyHistory": [
+        {
+          "agencyId": "sm-entertainment",
+          "name": "SM Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%EC%95%84",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "대영고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%EC%95%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동국대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "연극학 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%EC%95%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "영남중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%EC%95%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울신영초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A4%EC%95%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "girls-generation-yuri",
+      "groupId": "girls-generation",
+      "name": "유리",
+      "aliases": [
+        "유리",
+        "YURI",
+        "권유리"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-12-05",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "권유리 (權兪利, Kwon Yuri)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 고양군 (現 경기도 고양시 덕양구 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-12-05",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "권유리 (權兪利, Kwon Yuri)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 고양군 (現 경기도 고양시 덕양구 )",
+      "educationHistory": [
+        {
+          "schoolName": "능곡고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙대학교",
+          "schoolType": "대학",
+          "educationStatus": "졸업",
+          "details": "연극 전공 · 학사",
+          "evidenceUrls": [
+            "https://www.chosun.com/site/data/html_dir/2016/02/15/2016021502381.html"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "연극학 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "지도중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "지도초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9C%A0%EB%A6%AC%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-ba3f15df843a104b",
+      "groupId": "girls-generation",
+      "name": "써니",
+      "aliases": [
+        "써니"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1989-05-15",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이순규 (李純揆, Lee Soon-kyu)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR",
+              "US"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "미국 캘리포니아주 오렌지 카운티",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1989-05-15",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "이순규 (李純揆, Lee Soon-kyu)"
+      },
+      "nationalities": [
+        "KR",
+        "US"
+      ],
+      "birthPlace": "미국 캘리포니아주 오렌지 카운티",
+      "educationHistory": [
+        {
+          "schoolName": "배화여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "배화여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울청운초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8D%A8%EB%8B%88%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-4e0eb1c05db2937b",
+      "groupId": "girls-generation",
+      "name": "수영",
+      "aliases": [
+        "수영"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "girls-generation",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1990-02-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "최수영 (崔秀榮, Choi Soo Young)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강남구 청담동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1990-02-10",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "최수영 (崔秀榮, Choi Soo Young)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 강남구 청담동",
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "정신여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙대학교",
+          "schoolType": "대학",
+          "educationStatus": "졸업",
+          "details": "연극 전공 · 학사",
+          "evidenceUrls": [
+            "https://www.chosun.com/site/data/html_dir/2016/02/15/2016021502381.html"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "공연영상창작학부 연극전공 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "청담중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울청담초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%88%98%EC%98%81%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "girls-generation-official",
+      "platform": "youtube",
+      "name": "GIRLS' GENERATION",
+      "official": true,
+      "groupIds": [
+        "girls-generation"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "Girls' Generation",
+        "소녀시대",
+        "SNSD",
+        "GIRLS' GENERATION"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@GIRLSGENERATION",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@GIRLSGENERATION",
+          "https://www.wikidata.org/wiki/Q20153",
+          "https://kpop.fandom.com/wiki/Girls%27_Generation"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/@GIRLSGENERATION",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "handle": "@GIRLSGENERATION",
+      "platformId": "UCPENYtHg4Xhmm6oX8zaQA7Q",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@GIRLSGENERATION"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "publisher-reference",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2007,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2007-08-05",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2007-08-05",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80"
+  ],
+  "memberRoster": {
+    "current": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "former": [
+      "제시카"
+    ],
+    "evidenceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+    "formerEvidenceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "girls-generation-taeyeon",
+        "name": "태연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-ba3f15df843a104b",
+        "name": "써니",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-tiffany-young",
+        "name": "티파니",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-hyo",
+        "name": "효연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-yuri",
+        "name": "유리",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-4e0eb1c05db2937b",
+        "name": "수영",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-yoona",
+        "name": "윤아",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-seohyun",
+        "name": "서현",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "girls-generation-jessica",
+        "name": "제시카",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "sm-entertainment",
+      "name": "SM Entertainment",
+      "sourceDocumentTitle": "SM엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-6faddf6db6eddf3d",
+      "name": "EMI Records",
+      "sourceDocumentTitle": "유니버설 뮤직 재팬",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

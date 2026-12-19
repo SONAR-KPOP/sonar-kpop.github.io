@@ -1,0 +1,297 @@
+{
+  "id": "lee-hi",
+  "name": "이하이",
+  "aliases": [
+    "이하이",
+    "Lee Hi",
+    "LEEHI"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2012,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "lee-hi-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "lee-hi"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCT86dWwZWeJWGQCDzbipU-A",
+      "name": "OfficialLEEHI",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCT86dWwZWeJWGQCDzbipU-A",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCT86dWwZWeJWGQCDzbipU-A",
+          "https://www.wikidata.org/wiki/Q24945",
+          "https://kpop.fandom.com/wiki/Lee_Hi"
+        ]
+      },
+      "handle": "@OfficialLEEHI",
+      "expectedHandles": [
+        "@OfficialLEEHI"
+      ],
+      "expectedChannelNames": [
+        "OfficialLEEHI"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1996-09-23",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1996-09-23",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-7524939711eb62e3",
+        "name": "808 HI RECORDINGS",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "yg-entertainment",
+        "name": "YG Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-3c2a9fc378db7fcc",
+        "name": "AOMG",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-4daf14504c9c9635",
+        "name": "duover",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "서울공연예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "실용음악과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%ED%95%98%EC%9D%B4"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "상일중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%ED%95%98%EC%9D%B4"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "석천초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%ED%95%98%EC%9D%B4"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2012-10-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2012-10-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2012-10-29",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2012-10-29",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-7524939711eb62e3",
+      "name": "808 HI RECORDINGS",
+      "sourceDocumentTitle": "808 HI RECORDINGS",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "yg-entertainment",
+      "name": "YG Entertainment",
+      "sourceDocumentTitle": "YG엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-3c2a9fc378db7fcc",
+      "name": "AOMG",
+      "sourceDocumentTitle": "AOMG",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-4daf14504c9c9635",
+      "name": "duover",
+      "sourceDocumentTitle": "duover",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9D%B4%ED%95%98%EC%9D%B4"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "kassy",
+  "name": "케이시",
+  "aliases": [
+    "케이시",
+    "Kassy"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2015,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "kassy-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "kassy"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCfxrNQQDxLhBoOeOZeUolbQ",
+      "name": "케이시 Kassy Official",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@Kassy",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@Kassy",
+          "https://kpop.fandom.com/wiki/Kassy"
+        ]
+      },
+      "handle": "@Kassy",
+      "expectedHandles": [
+        "@Kassy"
+      ],
+      "expectedChannelNames": [
+        "케이시 Kassy Official"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1995-10-06",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1995-10-06",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-f1543c73621fda57",
+        "name": "프리보 레이블",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-1d5f359761985a90",
+        "name": "넥스타엔터테인먼트",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "충북여자고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%BC%80%EC%9D%B4%EC%8B%9C"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울시립대학교 예술체육대학",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "음악학과 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%BC%80%EC%9D%B4%EC%8B%9C"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "청주여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%BC%80%EC%9D%B4%EC%8B%9C"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "모충초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%BC%80%EC%9D%B4%EC%8B%9C"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-08-25",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-08-25",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2015-08-25",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2015-08-25",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-f1543c73621fda57",
+      "name": "프리보 레이블",
+      "sourceDocumentTitle": "https://www.freevo.co.kr/",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-b64e841d1587ca5c",
+      "name": "(주)리얼케이시",
+      "sourceDocumentTitle": "https://www.koreport.co.kr/mobile/ss/ReportList",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-1d5f359761985a90",
+      "name": "넥스타엔터테인먼트",
+      "sourceDocumentTitle": "넥스타엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2025-08-31",
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EC%8B%9C"
+  ]
+}

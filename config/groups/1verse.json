@@ -1,0 +1,44 @@
+{
+  "id": "1verse",
+  "name": "1VERSE",
+  "aliases": [
+    "1VERSE",
+    "유니버스"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "1verse-official",
+      "platform": "youtube",
+      "name": "1VERSE",
+      "official": true,
+      "groupIds": [
+        "1verse"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "1VERSE",
+        "1VERSE",
+        "유니버스"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/@1VERSE_official",
+        "basis": "Dedicated artist channel reference; runtime API identity validation required. Agency-only sources are excluded."
+      },
+      "handle": "@1VERSE_official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "dedicated-reference"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "plave",
+  "name": "PLAVE",
+  "aliases": [
+    "PLAVE",
+    "플레이브"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "plave-official",
+      "platform": "youtube",
+      "name": "PLAVE",
+      "official": true,
+      "groupIds": [
+        "plave"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "PLAVE",
+        "PLAVE",
+        "플레이브"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/@plave_official",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@plave_official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}

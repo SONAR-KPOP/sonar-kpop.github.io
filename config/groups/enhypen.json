@@ -1,0 +1,52 @@
+{
+  "id": "enhypen",
+  "name": "ENHYPEN",
+  "aliases": [
+    "ENHYPEN",
+    "엔하이픈"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "enhypen-official",
+      "platform": "youtube",
+      "name": "ENHYPEN",
+      "official": true,
+      "groupIds": [
+        "enhypen"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "ENHYPEN",
+        "엔하이픈"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://weverse.io/enhypen/highlight",
+        "basis": "Publisher/artist official link; stable channel ID replaces an obsolete or unrelated handle."
+      },
+      "platformId": "UCArLZtok93cO5R9RI4_Y5Jw"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "publisher-reference",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/enhypen",
+      "evidenceUrl": "https://weverse.io/enhypen/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}
+

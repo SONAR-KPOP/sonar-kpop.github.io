@@ -1,0 +1,44 @@
+{
+  "id": "xdinary-heroes",
+  "name": "Xdinary Heroes",
+  "aliases": [
+    "Xdinary Heroes",
+    "엑스디너리 히어로즈"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "xdinary-heroes-official",
+      "platform": "youtube",
+      "name": "Xdinary Heroes",
+      "official": true,
+      "groupIds": [
+        "xdinary-heroes"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "Xdinary Heroes",
+        "Xdinary Heroes",
+        "엑스디너리 히어로즈"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "platformId": "UCO9GhtdQcCRf67GIdSQ0HNQ"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}

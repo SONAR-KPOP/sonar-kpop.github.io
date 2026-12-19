@@ -1,0 +1,71 @@
+{
+    "id":  "wei",
+    "name":  "WEi",
+    "aliases":  [
+                    "WEi",
+                    "위아이"
+                ],
+    "gender":  "boy",
+    "artistType":  "group",
+    "debutYear":  2020,
+    "platforms":  [
+                      "youtube"
+                  ],
+    "supported":  true,
+    "defaultSelected":  false,
+    "collectionEnabled":  true,
+    "sampleEnabled":  false,
+    "members":  [
+
+                ],
+    "channels":  [
+                     {
+                         "id":  "wei-official",
+                         "platform":  "youtube",
+                         "platformId":  "UC_sMGOWZ7FP7rsUAnQSM4HQ",
+                         "name":  "WEi",
+                         "official":  true,
+                         "groupIds":  [
+                                          "wei"
+                                      ],
+                         "collectionEnabled":  true,
+                         "expectedChannelNames":  [
+                                                      "WEi"
+                                                  ],
+                         "expectedHandles":  [
+                                                 "@WEiOfficial"
+                                             ],
+                         "verification":  {
+                                              "checkedAt":  "2026-11-06",
+                                              "evidenceUrl":  "https://www.youtube.com/channel/UC_sMGOWZ7FP7rsUAnQSM4HQ",
+                                              "channelDescription":  "WEi OFFICIAL SNS (original official audio description)",
+                                              "originalUploadUrl":  "https://www.youtube.com/watch?v=DDUjTVXyLKw",
+                                              "basis":  "Direct channel and original-upload description review; dedicated artist uploads and official social identity cross-checked.",
+                                              "reviewMethod":  "channel-and-original-upload-descriptions"
+                                          }
+                     }
+                 ],
+    "directorySource":  "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+    "sourceReview":  "verified",
+    "officialLinks":  [
+                          {
+                              "platform":  "x",
+                              "url":  "https://x.com/WEi__Official",
+                              "evidenceUrl":  "https://www.youtube.com/watch?v=DDUjTVXyLKw",
+                              "checkedAt":  "2026-11-06"
+                          },
+                          {
+                              "platform":  "instagram",
+                              "url":  "https://www.instagram.com/wei__official",
+                              "evidenceUrl":  "https://www.youtube.com/watch?v=DDUjTVXyLKw",
+                              "checkedAt":  "2026-11-06"
+                          },
+                          {
+                              "platform":  "tiktok",
+                              "url":  "https://www.tiktok.com/@wei__official",
+                              "evidenceUrl":  "https://www.youtube.com/watch?v=DDUjTVXyLKw",
+                              "checkedAt":  "2026-11-06"
+                          }
+                      ]
+}
+

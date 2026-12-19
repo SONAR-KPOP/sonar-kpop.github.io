@@ -1,0 +1,134 @@
+{
+  "id": "tracer",
+  "name": "트레이서",
+  "aliases": [
+    "트레이서",
+    "TRACER"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "tracer-official",
+      "platform": "youtube",
+      "name": "TRACER",
+      "official": true,
+      "groupIds": [
+        "tracer"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "트레이서",
+        "TRACER"
+      ],
+      "platformId": "UCpZnxkISd-bM8j5pPlhOHjA",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/tracer-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCpZnxkISd-bM8j5pPlhOHjA",
+          "https://kprofiles.com/tracer-members-profile/"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCpZnxkISd-bM8j5pPlhOHjA",
+          "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "handle": "@TRACERofficial",
+      "expectedHandles": [
+        "@TRACERofficial"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2024,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-11-05",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2024-11-05",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-35076ac86c0783ed",
+      "name": "글림미디어",
+      "sourceDocumentTitle": "글림미디어",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

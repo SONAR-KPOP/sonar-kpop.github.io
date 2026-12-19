@@ -1,0 +1,302 @@
+{
+  "id": "yves",
+  "name": "이브",
+  "aliases": [
+    "이브",
+    "YVES"
+  ],
+  "ambiguousAliases": [
+    "이브"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "yves-official",
+      "name": "YVES 이브",
+      "platform": "youtube",
+      "handle": "@YVES_OFFICIAL",
+      "platformId": "UCMuK2QPg9oFJ1-veMCw3Irg",
+      "official": true,
+      "groupIds": [
+        "yves"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "YVES 이브",
+        "Yves",
+        "이브"
+      ],
+      "expectedHandles": [
+        "@YVES_OFFICIAL"
+      ],
+      "verificationStatus": "VERIFIED",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCMuK2QPg9oFJ1-veMCw3Irg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCMuK2QPg9oFJ1-veMCw3Irg",
+          "https://www.youtube.com/watch?v=dt398bVjWOw"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-07",
+          "evidenceUrl": "https://www.youtube.com/watch?v=dt398bVjWOw",
+          "basis": "PAIX PER MIL's official Yves introduction directly links @yves_official."
+        }
+      },
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "publisher-reference",
+  "relatedGroupIds": [
+    "loona"
+  ],
+  "previousGroupIds": [
+    "loona"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "loona-yves"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1997-05-24",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1997-05-24",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "부산광역시 금정구",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-c753b573c45654d3",
+        "name": "PAIX PER MIL",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-9d17b12ee0a5a50e",
+        "name": "블록베리크리에이티브",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "효암고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%B8%8C%281997%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "웅상여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%B8%8C%281997%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "신명초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9D%B4%EB%B8%8C%281997%29"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-11-28",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-05-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2017-11-28",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2024-05-29",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-c753b573c45654d3",
+      "name": "PAIX PER MIL",
+      "sourceDocumentTitle": "PAIX PER MIL",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-0c96abaf53d1aa97",
+      "name": "골든문 엔터테인먼트",
+      "sourceDocumentTitle": "골든문 엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-9d17b12ee0a5a50e",
+      "name": "블록베리크리에이티브",
+      "sourceDocumentTitle": "블록베리크리에이티브",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2017-11-28",
+      "endDate": "2023-06-16",
+      "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9D%B4%EB%B8%8C%281997%29"
+  ]
+}

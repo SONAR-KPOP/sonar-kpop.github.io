@@ -1,0 +1,915 @@
+{
+  "reviewedAt": "2026-11-06",
+  "scope": "162 newly registered entries. Existing registered sources are retained. Member names are not inferred.",
+  "verifiedCount": 87,
+  "pendingCount": 75,
+  "verified": {
+    "nmixx": {
+      "handle": "@NMIXXOfficial",
+      "evidence": "https://www.youtube.com/watch?v=aFrQIJ5cbRc",
+      "basis": "JYP Entertainment verified channel description links NMIXX official YouTube"
+    },
+    "illit": {
+      "handle": "@ILLIT_official",
+      "evidence": "https://illit-official.jp/news/d77f0b19c31c?CateID=&SearchWord=",
+      "basis": "Official artist site YouTube link"
+    },
+    "billlie": {
+      "platformId": "UCyc9sUCxELTDK9vELO5Fzeg",
+      "handle": "@Billlie",
+      "evidence": "https://www.youtube.com/channel/UCyc9sUCxELTDK9vELO5Fzeg",
+      "basis": "Official Artist Channel and official description"
+    },
+    "purple-kiss": {
+      "platformId": "UCor8nQnEdMs4eBcU-uVBQ8g",
+      "handle": "@PURPLEKISS",
+      "evidence": "https://purplekiss.bstage.in/contents/6889dbbc0ab2d37b3b57fbd8",
+      "basis": "Official artist bstage links YouTube; OAC channel ID confirmed"
+    },
+    "secret-number": {
+      "platformId": "UCIhPBu7gVRi1tnre0ZfXadg",
+      "handle": "@SECRETNUMBEROFFICIAL",
+      "evidence": "https://www.youtube.com/channel/UCIhPBu7gVRi1tnre0ZfXadg",
+      "basis": "Official Artist Channel"
+    },
+    "lightsum": {
+      "handle": "@LIGHTSUMOfficial",
+      "evidence": "https://m.melon.com/musicstory/detail.htm?mstorySeq=11766",
+      "basis": "Artist release promotional profile links official YouTube"
+    },
+    "stayc": {
+      "platformId": "UCod5V2dpnpJLklGvVOv5FcQ",
+      "evidence": "https://www.reddit.com/r/kpop/comments/1b7y099",
+      "basis": "Artist AMA links STAYC official YouTube; matching channel title verified"
+    },
+    "weeekly": {
+      "platformId": "UC5rp2rDRSpyKNj-QLytC-tw",
+      "evidence": "https://www.melon.com/artist/detail.htm?artistId=2399776",
+      "basis": "Artist music service official link and matching YouTube channel"
+    },
+    "wooah": {
+      "platformId": "UCNeLbWtlJzTsavMC70zY0dQ",
+      "evidence": "https://www.youtube.com/channel/UCNeLbWtlJzTsavMC70zY0dQ",
+      "basis": "Official description and matching artist title, WOOAH profile crosslink"
+    },
+    "babymonster": {
+      "handle": "@BABYMONSTER",
+      "evidence": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=451341&id=&lang=j&menu_cate=artist&page=2",
+      "basis": "KBS artist profile official channel link; YG official reports cross-check"
+    },
+    "kep1er": {
+      "platformId": "UC8whlOg70m2Yr3qSMjUhh0g",
+      "handle": "@Kep1er_Offcl",
+      "evidence": "https://www.youtube.com/channel/UC8whlOg70m2Yr3qSMjUhh0g",
+      "basis": "Official Artist Channel"
+    },
+    "h1-key": {
+      "handle": "@H1KEY_official",
+      "evidence": "https://h1key.bstage.in/contents/68bfd91fc74675209f83ad39",
+      "basis": "Official artist bstage explicitly links official YouTube"
+    },
+    "kiss-of-life": {
+      "handle": "@KISSOFLIFE_official",
+      "evidence": "https://www.youtube.com/watch?v=IajeQM00yfE",
+      "basis": "Official Artist Channel video description explicitly links official handle"
+    },
+    "triples": {
+      "platformId": "UCJnL-TBcsYrF2SLs7tmiC8Q",
+      "handle": "@triplescosmos",
+      "evidence": "https://www.youtube.com/channel/UCJnL-TBcsYrF2SLs7tmiC8Q",
+      "basis": "Official Artist Channel and official Linktree crosslink"
+    },
+    "viviz": {
+      "platformId": "UCWFMjDuWKlct0jy89k2kkRA",
+      "evidence": "https://www.youtube.com/channel/UCWFMjDuWKlct0jy89k2kkRA",
+      "basis": "Stable channel ID verified after discovering an outdated artist handle."
+    },
+    "izna": {
+      "handle": "@izna_offcl",
+      "evidence": "https://www.youtube.com/@izna_offcl",
+      "basis": "Matching artist YouTube channel and official-links artist profile"
+    },
+    "blackswan": {
+      "platformId": "UCJFFWX6gUh1fdcGFGSvthQg",
+      "handle": "@BlackswanOfficial201016",
+      "evidence": "https://www.youtube.com/channel/UCJFFWX6gUh1fdcGFGSvthQg",
+      "basis": "Official Artist Channel, multinational group members in description, official bstage cross-check; excludes unrelated 2015 duo"
+    },
+    "cignature": {
+      "platformId": "UCaRdmTJgO6w0esJPZUOzXrw",
+      "evidence": "https://www.allkpop.com/video/2022/01/cignature-sings-karaoke-style-with-allkpop",
+      "basis": "Artist interview explicitly links cignatureJ9 channel; Wikidata MusicBrainz ID corroboration"
+    },
+    "young-posse": {
+      "handle": "@YOUNGPOSSEUP",
+      "evidence": "https://youngposse.bstage.in/contents/69b1478a6df91a489f25bd91",
+      "basis": "Official artist bstage links YouTube"
+    },
+    "ifeye": {
+      "platformId": "UCnQRdSArF-aqtycrmMKFQAg",
+      "handle": "@ifeye",
+      "evidence": "https://www.youtube.com/channel/UCnQRdSArF-aqtycrmMKFQAg",
+      "basis": "Official Artist Channel and official Linktree"
+    },
+    "atheart": {
+      "platformId": "UCgSDdHK0MNXOHv7oBC2dHXA",
+      "handle": "@AtHeart_TITAN",
+      "evidence": "https://www.youtube.com/channel/UCgSDdHK0MNXOHv7oBC2dHXA",
+      "basis": "Official Artist Channel, TITAN and member names in official description"
+    },
+    "kiiras": {
+      "handle": "@KIIRASofficial",
+      "evidence": "https://kiiras.bstage.in/contents/68674495473523605b7ab553",
+      "basis": "Official artist bstage explicitly links official YouTube"
+    },
+    "odd-youth": {
+      "platformId": "UC01qd2I1K6MHpoiv9m5W2IQ",
+      "evidence": "https://www.youtube.com/channel/UC01qd2I1K6MHpoiv9m5W2IQ",
+      "basis": "Official Artist Channel with group members in description; avoids inconsistent handles"
+    },
+    "say-my-name": {
+      "platformId": "UC-we351yXoKcODFHiKrC84Q",
+      "handle": "@sa2m2nam3",
+      "evidence": "https://www.youtube.com/watch?v=LzeUBByxQKo",
+      "basis": "Artist own official MV description links official handle"
+    },
+    "artms": {
+      "handle": "@official_artms",
+      "evidence": "https://www.zaikei.co.jp/releases/3574833/",
+      "basis": "The Orchard Japan artist press release explicitly links official YouTube"
+    },
+    "fifty-fifty": {
+      "handle": "@we_FiftyFifty",
+      "evidence": "https://www.youtube.com/watch?v=_ShB5lqFOBs",
+      "basis": "Official Artist Channel video description explicitly links official handle"
+    },
+    "ourbirthday": {
+      "handle": "@OURBIRTHDAY",
+      "evidence": "https://app.fans/community/ourbirthday/media/ao6iv2bivf",
+      "basis": "Official artist FANS staff post links official YouTube"
+    },
+    "3piece": {
+      "handle": "@3piece_official",
+      "evidence": "https://www.youtube.com/watch?v=vqxgtATbMps",
+      "basis": "Artist official MV description links group YouTube"
+    },
+    "adya": {
+      "platformId": "UC6GLQTI8PudrTb-tyk9zbDA",
+      "evidence": "https://www.youtube.com/channel/UC6GLQTI8PudrTb-tyk9zbDA",
+      "basis": "Official Artist Channel, Korean group/agency identification"
+    },
+    "fria": {
+      "platformId": "UCCB5Y_WaJdpaBi4OhTQyQPg",
+      "evidence": "https://www.youtube.com/channel/UCCB5Y_WaJdpaBi4OhTQyQPg",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "geenius": {
+      "platformId": "UCwOSPKpkwK4ZN0NJZ7rWpIQ",
+      "evidence": "https://www.youtube.com/channel/UCwOSPKpkwK4ZN0NJZ7rWpIQ",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "girls-world": {
+      "platformId": "UCPhfrW2f5BB1BYVhN8xl41Q",
+      "evidence": "https://www.youtube.com/channel/UCPhfrW2f5BB1BYVhN8xl41Q",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "hype-princess": {
+      "platformId": "UCgCA4Qj2HRVw5STi2F3DY3g",
+      "evidence": "https://www.youtube.com/channel/UCgCA4Qj2HRVw5STi2F3DY3g",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "i-met-u": {
+      "platformId": "UC_eFl14xSLBlVGLTH-cCq9w",
+      "evidence": "https://www.youtube.com/channel/UC_eFl14xSLBlVGLTH-cCq9w",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "i-mond": {
+      "platformId": "UCs2kpHLbJL-WUZnGkNf9QIw",
+      "evidence": "https://www.youtube.com/channel/UCs2kpHLbJL-WUZnGkNf9QIw",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "ichillin": {
+      "platformId": "UC7IR4SfiQGtmLKzSnC7CYww",
+      "evidence": "https://www.youtube.com/channel/UC7IR4SfiQGtmLKzSnC7CYww",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "icu": {
+      "platformId": "UCMyAa2aVmJ1ScnfJxL2h1zQ",
+      "evidence": "https://www.youtube.com/channel/UCMyAa2aVmJ1ScnfJxL2h1zQ",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "iii": {
+      "platformId": "UCgs7HQUD1D9wtLrfQ9qfm5g",
+      "evidence": "https://www.youtube.com/channel/UCgs7HQUD1D9wtLrfQ9qfm5g",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "ily1": {
+      "platformId": "UCpmWSme0G0rE3-H-SFL34iw",
+      "evidence": "https://www.youtube.com/channel/UCpmWSme0G0rE3-H-SFL34iw",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "classy": {
+      "platformId": "UCbCyYn2M_1ccicwj-KU7t0Q",
+      "evidence": "https://www.youtube.com/channel/UCbCyYn2M_1ccicwj-KU7t0Q",
+      "basis": "Artist official channel page, matching Korean group name and artist content; OAC where provided"
+    },
+    "burvey": {
+      "handle": "@official_burvey",
+      "evidence": "https://www.youtube.com/watch?v=u92BjfWa10E",
+      "basis": "Official Artist Channel video links official YouTube"
+    },
+    "dodree": {
+      "handle": "@dodree_INNIT",
+      "evidence": "https://app.fans/community/dodree/media/znsl4og2ph",
+      "basis": "Official artist FANS post links official YouTube"
+    },
+    "baby-dont-cry": {
+      "handle": "@BabyDONTCry.official",
+      "evidence": "https://www.youtube.com/watch?v=FeGIOl-dV2Q",
+      "basis": "P NATION artist OAC and agency social announcement cross-check"
+    },
+    "irris": {
+      "platformId": "UCDw3HCcT01B8A037zTQoo9g",
+      "evidence": "https://www.youtube.com/channel/UCDw3HCcT01B8A037zTQoo9g",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "kandis": {
+      "platformId": "UCOnqUzQeSyCLwk1Z2Bk3-uA",
+      "evidence": "https://www.youtube.com/channel/UCOnqUzQeSyCLwk1Z2Bk3-uA",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "keembo": {
+      "platformId": "UCAWZzvQhJ0UI6P4ySs1q_iA",
+      "evidence": "https://www.youtube.com/channel/UCAWZzvQhJ0UI6P4ySs1q_iA",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "kelt9b": {
+      "platformId": "UCOMlpu1W4n52GthcX4rMtFw",
+      "evidence": "https://www.youtube.com/channel/UCOMlpu1W4n52GthcX4rMtFw",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "keyveatz": {
+      "platformId": "UCuGezLt65lqs_-aMpRmcu5g",
+      "evidence": "https://www.youtube.com/channel/UCuGezLt65lqs_-aMpRmcu5g",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "latency": {
+      "platformId": "UC_V_FDh1B4-LS_813MjS2tA",
+      "evidence": "https://www.youtube.com/channel/UC_V_FDh1B4-LS_813MjS2tA",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "lilli-lilli": {
+      "platformId": "UCJemPsSa4T_Kh5QUlmHiuQQ",
+      "evidence": "https://www.youtube.com/channel/UCJemPsSa4T_Kh5QUlmHiuQQ",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "loossemble": {
+      "platformId": "UCbTzy8kj_6Kik_LFD1XyN5g",
+      "evidence": "https://www.youtube.com/channel/UCbTzy8kj_6Kik_LFD1XyN5g",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "loveone": {
+      "platformId": "UCY_SyYX765Rgy4eVtQ38bKQ",
+      "evidence": "https://www.youtube.com/channel/UCY_SyYX765Rgy4eVtQ38bKQ",
+      "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+    },
+    "lapillus": {
+      "handle": "@lapillus_official",
+      "evidence": "https://www.youtube.com/watch?v=UKP0mmuIdnY",
+      "basis": "Verified MLD Entertainment video description explicitly links official group YouTube"
+    },
+    "m-prism": {
+      "platformId": "UCDTYSXHfoA_tb3fvp8FWMYw",
+      "evidence": "https://www.youtube.com/channel/UCDTYSXHfoA_tb3fvp8FWMYw",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "mimiirose": {
+      "platformId": "UCl6QWaTNqfu6mUSj2Rpcl2w",
+      "evidence": "https://www.youtube.com/channel/UCl6QWaTNqfu6mUSj2Rpcl2w",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "pastel-girls": {
+      "platformId": "UCpiuypDjkKeGHEHGEQWv0Wg",
+      "evidence": "https://www.youtube.com/channel/UCpiuypDjkKeGHEHGEQWv0Wg",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "pixy": {
+      "platformId": "UCZU6KD96JWS89jQLuu7FhPQ",
+      "evidence": "https://www.youtube.com/channel/UCZU6KD96JWS89jQLuu7FhPQ",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "precious": {
+      "platformId": "UCQYuaIeYuOaevmbQc_Im3Bw",
+      "evidence": "https://www.youtube.com/channel/UCQYuaIeYuOaevmbQc_Im3Bw",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "primrose": {
+      "platformId": "UCMKXs7_6MhbceHRPbPjuMzg",
+      "evidence": "https://www.youtube.com/channel/UCMKXs7_6MhbceHRPbPjuMzg",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "prisma": {
+      "platformId": "UCktNjyMDqmJr7Eo1Tt5O00g",
+      "evidence": "https://www.youtube.com/channel/UCktNjyMDqmJr7Eo1Tt5O00g",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "rumble-g": {
+      "platformId": "UCVSJVbZSUQs_El_SntTob-A",
+      "evidence": "https://www.youtube.com/channel/UCVSJVbZSUQs_El_SntTob-A",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "skyle": {
+      "platformId": "UCForR8SMSeqReZYVdSTAewA",
+      "evidence": "https://www.youtube.com/channel/UCForR8SMSeqReZYVdSTAewA",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "stardays": {
+      "platformId": "UCRjGZI2kIkxwt9TRyuuEZLw",
+      "evidence": "https://www.youtube.com/channel/UCRjGZI2kIkxwt9TRyuuEZLw",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "tracer": {
+      "platformId": "UCpZnxkISd-bM8j5pPlhOHjA",
+      "evidence": "https://www.youtube.com/channel/UCpZnxkISd-bM8j5pPlhOHjA",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "tri-be": {
+      "platformId": "UCX_ISHyGPDm4esdEiubZZxQ",
+      "evidence": "https://www.youtube.com/channel/UCX_ISHyGPDm4esdEiubZZxQ",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "unicode": {
+      "platformId": "UC7d85MyueB7wxdqw4x04atw",
+      "evidence": "https://www.youtube.com/channel/UC7d85MyueB7wxdqw4x04atw",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "wena": {
+      "platformId": "UCpiXCVf9CaYppJQDDyiD6nA",
+      "evidence": "https://www.youtube.com/channel/UCpiXCVf9CaYppJQDDyiD6nA",
+      "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+    },
+    "qwer": {
+      "handle": "@QWER_Band_official",
+      "evidence": "https://weverse.io/qwer/notice/40622",
+      "basis": "Official Weverse notice explicitly links group channel"
+    },
+    "vvup": {
+      "handle": "@vvup_official",
+      "evidence": "https://www.youtube.com/watch?v=2ToX0PDnk1U",
+      "basis": "Official Artist Channel video links official YouTube"
+    },
+    "owis": {
+      "handle": "@owis_official",
+      "evidence": "https://www.youtube.com/watch?v=jUXgrAXNBe0",
+      "basis": "Official Artist Channel video links official YouTube"
+    },
+    "badvillain": {
+      "handle": "@BADVILLAIN_BPM",
+      "evidence": "https://www.youtube.com/watch?v=RrAEYlLVcR8",
+      "basis": "Official Artist Channel own video links group official YouTube"
+    },
+    "bbgirls": {
+      "platformId": "UCy3LUnp2XlCR4DSZm7gA75w",
+      "evidence": "https://www.youtube.com/channel/UCy3LUnp2XlCR4DSZm7gA75w",
+      "basis": "Official Artist Channel with explicit official group description"
+    },
+    "beauty-box": {
+      "platformId": "UCw23FIL7lSQk_GmSEajZIfA",
+      "evidence": "https://www.youtube.com/channel/UCw23FIL7lSQk_GmSEajZIfA",
+      "basis": "Official Artist Channel, matching Korean artist content"
+    },
+    "rocking-doll": {
+      "platformId": "UCFWkb4Z9_1NkPgdYE1ay5og",
+      "evidence": "https://www.youtube.com/channel/UCFWkb4Z9_1NkPgdYE1ay5og",
+      "basis": "Official Artist Channel and explicit official group description"
+    },
+    "madein": {
+      "handle": "@MADEIN_U",
+      "evidence": "https://prtimes.jp/main/html/rd/p/000001555.000003711.html",
+      "basis": "CJ ENM Japan official artist fanclub press release explicitly links YouTube"
+    },
+    "got-the-beat": {
+      "platformId": "UCcdX97nVNsZgAA0NxvHnU9w",
+      "evidence": "https://www.youtube.com/channel/UCcdX97nVNsZgAA0NxvHnU9w",
+      "basis": "Official Artist Channel explicitly GOT the beat; SM Girls On Top project"
+    },
+    "queenz-eye": {
+      "platformId": "UCdgVLvuLUIpokhrbpd5GdUQ",
+      "evidence": "https://www.youtube.com/channel/UCdgVLvuLUIpokhrbpd5GdUQ",
+      "basis": "Official Artist Channel with exact official group description; fan duplicate excluded"
+    },
+    "ablume": {
+      "handle": "@ablume_official",
+      "evidence": "https://www.youtube.com/watch?v=IJR0yrdiX4s",
+      "basis": "Official Artist Channel video links official YouTube; group official website cross-check"
+    },
+    "b-ours": {
+      "platformId": "UCsU9IdgWqoKplw6YuCvmFrA",
+      "evidence": "https://www.youtube.com/channel/UCsU9IdgWqoKplw6YuCvmFrA",
+      "basis": "Exact group channel and official MV; Kprofiles official-links cross-check"
+    },
+    "csr": {
+      "platformId": "UCVE2m6JfuhSu6dHzB_IzpFA",
+      "evidence": "https://musicbrainz.org/artist/50d6f197-c8ed-4593-a8d6-5183cf2a968e?all=1",
+      "basis": "MusicBrainz official YouTube link clicked and channel identity verified; Japan official MV cross-check"
+    },
+    "bugaboo": {
+      "platformId": "UCeJi6SfLR6iZvfmWk5SIrYQ",
+      "evidence": "https://www.youtube.com/channel/UCeJi6SfLR6iZvfmWk5SIrYQ",
+      "basis": "Korean artist channel identity and official channel description corroborated; unrelated stroller channels excluded"
+    },
+    "udtt": {
+      "platformId": "UC3zApxykkRSBYVjzF30416Q",
+      "evidence": "https://www.youtube.com/channel/UC3zApxykkRSBYVjzF30416Q",
+      "basis": "Artist identity and official-links artist profile cross-check"
+    },
+    "bewave": {
+      "handle": "@BEWAVE_official",
+      "evidence": "https://www.youtube.com/@BEWAVE_official",
+      "basis": "Matching artist channel identity, original artist OAC video and official-links profiles cross-check"
+    },
+    "craxy": {
+      "handle": "@CRAXY-SAI",
+      "evidence": "https://www.kpopwise.com/2024/06/craxy-are-back-with-single-album-re.html",
+      "basis": "Artist release official channel link and verified artist TikTok link cross-check"
+    },
+    "unis": {
+      "handle": "@UNIS_Offcl",
+      "evidence": "https://weverse.io/unis/highlight",
+      "basis": "Official Weverse community YouTube link clicked and matching artist channel verified"
+    },
+    "x-in": {
+      "platformId": "UCTmx5ntaaBTrzThDw_exaMg",
+      "evidence": "https://www.youtube.com/channel/UCTmx5ntaaBTrzThDw_exaMg",
+      "basis": "Matching artist channel and Official Artist Channel original videos, official social profile cross-check"
+    },
+    "candy-shop": {
+      "handle": "@BRAVE.CandyShop",
+      "evidence": "https://www.youtube.com/@BRAVE.CandyShop",
+      "basis": "Group channel identity matches Brave Entertainment artist video and official social branding"
+    }
+  },
+  "pending": [
+    {
+      "id": "1chu",
+      "name": "1CHU",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "2nyne",
+      "name": "2NYNE",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "4x4",
+      "name": "4X4",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "a-future",
+      "name": "에이퓨처",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "a-lid",
+      "name": "에이리드",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "a2o-lite",
+      "name": "A2O LITE",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "alice-syndrome",
+      "name": "앨리스신드롬",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "areal",
+      "name": "에이리얼",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "artbeat-v",
+      "name": "ARTBEAT v",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "astell",
+      "name": "아스텔",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "awu",
+      "name": "AWU",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "azer",
+      "name": "Azer",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "babys",
+      "name": "베이비스",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "blastar",
+      "name": "블레스타",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "bling-bling",
+      "name": "블링블링",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "botopass",
+      "name": "BOTOPASS",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "bunny-t",
+      "name": "Bunny.T",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "byulzzi",
+      "name": "별찌",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "chic-and-idle",
+      "name": "시크한아이들",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "clearly",
+      "name": "클리어리",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "code-zigu",
+      "name": "CODE ZiGU",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "cookie",
+      "name": "CooKie",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "crazangel",
+      "name": "CrazAngel",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "daydream",
+      "name": "데이드림",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "diva-x",
+      "name": "DIVA-X",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "eite",
+      "name": "eite",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "el7z-up",
+      "name": "EL7Z UP",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "elliivyn",
+      "name": "E11iVYN",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "episode",
+      "name": "EPISODE",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "fainit",
+      "name": "페이니티",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "ferry-blue",
+      "name": "페리블루",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "feverse",
+      "name": "Feverse",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "floria",
+      "name": "플로리아",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "golden-girls",
+      "name": "골든걸스",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "hi-l",
+      "name": "Hi-L",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "hot-issue",
+      "name": "핫이슈",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "iiterniti",
+      "name": "IITERNITI",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "irion",
+      "name": "IRION",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "jeniwery",
+      "name": "제니웨리",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "juju-secret",
+      "name": "주주 시크릿",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "label-up",
+      "name": "라벨업",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "limelight",
+      "name": "LIMELIGHT",
+      "status": "needs-review",
+      "reason": "Renamed/shared MADEIN channel; requires a historical group rule"
+    },
+    {
+      "id": "lunarsolar",
+      "name": "루나솔라",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "majors",
+      "name": "MAJORS",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "maka-maka",
+      "name": "마카마카",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "mave",
+      "name": "MAVE:",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "mayliz",
+      "name": "MayLiz",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "mepc",
+      "name": "MEPC",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "minimani",
+      "name": "미니마니",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "misty",
+      "name": "미스티",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "muutive",
+      "name": "MuuTive",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "navillera",
+      "name": "NAVILLERA",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "new-l",
+      "name": "New-L",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "nwh-i",
+      "name": "NWH:I",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "poshgirls",
+      "name": "GG(파시걸스)",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "puzzle",
+      "name": "PUZZLE",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "q6ix",
+      "name": "큐빅스",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "redsquare",
+      "name": "REDSQUARE",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "refund-sisters",
+      "name": "환불원정대",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "s2it",
+      "name": "에스투잇",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "savvvy",
+      "name": "SAVVVY",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "soko-no-kimi-ni",
+      "name": "소코노키미니",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "solaire-comet",
+      "name": "솔레어 코메트",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "solaire-diamant",
+      "name": "솔레어 디아망",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "solia",
+      "name": "쏠리아",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "spia",
+      "name": "SPIA",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "ssoa",
+      "name": "쏘아",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "tea-party",
+      "name": "티파티",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "triple-iz",
+      "name": "트리플아이즈",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "viv",
+      "name": "ViV",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "witchx",
+      "name": "W!TCHX",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "wsg-wannabe",
+      "name": "WSG 워너비",
+      "status": "needs-review",
+      "reason": "Shared broadcaster/agency/project channel; not a verified exclusive group source"
+    },
+    {
+      "id": "xum",
+      "name": "XUM",
+      "status": "needs-review",
+      "reason": "No exclusive official source confidently verified; search results may be ambiguous, outdated, private or deleted"
+    },
+    {
+      "id": "pritti-g",
+      "name": "프리티지",
+      "status": "needs-review",
+      "reason": "YouTube API returned a different owner/channel name: channel identity is no longer the artist.",
+      "previousEvidence": {
+        "platformId": "UC9Zdit-LdjPdX4XABNDGqiA",
+        "evidence": "https://www.youtube.com/channel/UC9Zdit-LdjPdX4XABNDGqiA",
+        "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+      }
+    },
+    {
+      "id": "vvs",
+      "name": "VVS",
+      "status": "needs-review",
+      "reason": "Previously cited channel ID and handle are currently unavailable in YouTube API; new source needs confirmation.",
+      "previousEvidence": {
+        "platformId": "UCJTl6UFrIW1lY_uUZ3ySdtA",
+        "evidence": "https://www.youtube.com/channel/UCJTl6UFrIW1lY_uUZ3ySdtA",
+        "basis": "Stable channel ID verified after discovering an outdated artist handle."
+      }
+    }
+  ],
+  "apiReviewNote": "Real API validation rejects stale/reassigned channels. Lilli lilli identity matches but uploads playlist is inaccessible; retained for future recovery."
+}

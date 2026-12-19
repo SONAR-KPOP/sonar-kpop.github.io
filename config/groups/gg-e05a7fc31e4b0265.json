@@ -1,0 +1,120 @@
+{
+  "id": "gg-e05a7fc31e4b0265",
+  "name": "라미슈",
+  "nameKo": "라미슈",
+  "nameEn": null,
+  "aliases": [
+    "라미슈"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2017,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-06-22",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2017-06-22",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-e05a7fc31e4b0265",
+      "channelUrl": "https://www.youtube.com/channel/UCNUm-8Cx1bxU_jHU7FaJcaw",
+      "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "RAMISU_OFFICIAL",
+      "channelId": "UCNUm-8Cx1bxU_jHU7FaJcaw",
+      "lastCheckedAt": "2026-11-15T17:12:00.407372Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-ecf0632d4cd72fe8",
+      "name": "유아이 엔터테인먼트",
+      "sourceDocumentTitle": "유아이 엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2017-06-22",
+      "endDate": "2017-08-03",
+      "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%EC%8A%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

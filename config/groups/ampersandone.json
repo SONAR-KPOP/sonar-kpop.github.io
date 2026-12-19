@@ -1,0 +1,53 @@
+{
+  "id": "ampersandone",
+  "name": "AMPERS&ONE",
+  "aliases": [
+    "AMPERS&ONE",
+    "앰퍼샌드원"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "ampersandone-official",
+      "platform": "youtube",
+      "name": "AMPERS&ONE",
+      "official": true,
+      "groupIds": [
+        "ampersandone"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "AMPERS&ONE",
+        "AMPERS&ONE",
+        "앰퍼샌드원"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://weverse.io/ampersandone/highlight",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@AMPERSANDONE"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/ampersandone",
+      "evidenceUrl": "https://weverse.io/ampersandone/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}
+

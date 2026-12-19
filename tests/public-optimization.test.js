@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {fetchSharedRecentFeed} from '../src/shared-recent-feed.js';
+const at='2026-12-06T09:00:00Z',feed={schemaVersion:1,version:'v1',updatedAt:at,items:[]};
+test('two tabs reuse a fresh shared public snapshot; network failure propagates',async()=>{
+ let now=Date.parse(at),calls=0;const catalog={updatedAt:at},data=new Map();
+ const storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
+ let chain=Promise.resolve();
+ const locks={request:(_key,_opts,cb)=>{const next=chain.then(cb);chain=next.catch(()=>{});return next;}};
+ const read=async()=>{calls++;return feed;};
+ const options={locks,storage,now:()=>now,read};
+ await Promise.all([fetchSharedRecentFeed('https://example.com',catalog,null,options),fetchSharedRecentFeed('https://example.com',catalog,null,options)]);
+ assert.equal(calls,1);
+ now+=26000;await fetchSharedRecentFeed('https://example.com',catalog,feed,options);assert.equal(calls,2);
+ await fetchSharedRecentFeed('https://example.com',{updatedAt:'new-catalog'},feed,options);assert.equal(calls,3);assert.equal(data.size,1);
+ now+=26000;await assert.rejects(fetchSharedRecentFeed('https://example.com',catalog,feed,{...options,read:async()=>{throw Error('network');}}),/network/);
+});
+test('public version uses lightweight SQL and brief cache; full snapshot stays raw',async()=>{
+ let now=Date.parse(at),queries=[];
+ const db={prepare:sql=>{queries.push(sql);return {first:async()=>sql.includes('json_extract')?{version:feed.version,updatedAt:at}:{payload:JSON.stringify(feed)}};}};
+ const context=vm.createContext({Response,Request,URL,Date:{now:()=>now},db});
+ vm.runInContext(fs.readFileSync(new URL('../cloudflare/receiver-feed.js',import.meta.url),'utf8')+'\n'+fs.readFileSync(new URL('../cloudflare/receiver-public-optimized.js',import.meta.url),'utf8')+'\nglobalThis.read=__sonarPublicRead;',context);
+ const req=new Request('https://example.com/public/version',{headers:{Origin:'https://sonarkpop.github.io'}});
+ assert.equal((await (await context.read(req,db)).json()).version,'v1');
+ assert.equal((await context.read(req,db)).headers.get('Access-Control-Allow-Origin'),'https://sonarkpop.github.io');
+ assert.equal(queries.length,1);assert.match(queries[0],/SELECT version, json_extract/);
+ now+=3001;await context.read(req,db);assert.equal(queries.length,2);
+ assert.deepEqual(await (await context.read(new Request('https://example.com/public/recent'),db)).json(),feed);
+ assert.equal(await (await context.read(new Request('https://example.com/public/recent',{method:'HEAD'}),db)).text(),'');
+});

@@ -1,0 +1,132 @@
+{
+  "id": "gg-e66cf9e133c3a83b",
+  "name": "케이걸즈",
+  "nameKo": "케이걸즈",
+  "nameEn": null,
+  "aliases": [
+    "케이걸즈"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2013,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "gg-e66cf9e133c3a83b-dump-youtube-b25247a1",
+      "platform": "youtube",
+      "name": "K-GIRLS(케이걸즈) official channel",
+      "official": true,
+      "groupIds": [
+        "gg-e66cf9e133c3a83b"
+      ],
+      "platformId": "UCIN8ZBYUP1zl7Yz-9EnUcIg",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+        "sources": [
+          "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+          "https://www.youtube.com/channel/UCIN8ZBYUP1zl7Yz-9EnUcIg"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "K-GIRLS(케이걸즈) official channel"
+      ]
+    }
+  ],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2013,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2013-11-18",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2013-11-18",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-abfe18eea70a5691",
+      "name": "뷰티한국",
+      "sourceDocumentTitle": "뷰티한국",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%BC%80%EC%9D%B4%EA%B1%B8%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "davichi",
+  "name": "다비치",
+  "aliases": [
+    "다비치",
+    "DAVICHI"
+  ],
+  "gender": "girl",
+  "artistType": "duo",
+  "debutYear": 2008,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-d2283ad490f21a3e",
+      "groupId": "davichi",
+      "name": "이해리",
+      "aliases": [
+        "이해리"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "davichi",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1985-02-14",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강동구 잠실동 (現 서울특별시 송파구 잠실동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1985-02-14",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%ED%95%B4%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 강동구 잠실동 (現 서울특별시 송파구 잠실동 )",
+      "educationHistory": [
+        {
+          "schoolName": "잠실여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%ED%95%B4%EB%A6%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "추계예술대학교 공연예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "중퇴 · 피아노학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%ED%95%B4%EB%A6%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "경희대학교 예술·디자인대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "포스트모던음악학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%ED%95%B4%EB%A6%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "잠실중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%ED%95%B4%EB%A6%AC"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울잠실초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%ED%95%B4%EB%A6%AC"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-f5092ec419eac231",
+      "groupId": "davichi",
+      "name": "강민경",
+      "aliases": [
+        "강민경"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "davichi",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1990-08-03",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 고양시 일산구 마두동 (現 경기도 고양시 일산동구 마두동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1990-08-03",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B0%95%EB%AF%BC%EA%B2%BD",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 고양시 일산구 마두동 (現 경기도 고양시 일산동구 마두동 )",
+      "educationHistory": [
+        {
+          "schoolName": "정발고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "세화여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "경희대학교 예술·디자인대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "포스트모던음악학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "저동중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "금촌초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "냉천초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B0%95%EB%AF%BC%EA%B2%BD"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "davichi-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "davichi"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCwZMmIVr07VLAfNcuqg9LZA",
+      "name": "다비치 DAVICHI",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@DAVICHIOFFICIAL",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@DAVICHIOFFICIAL",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q483209"
+        ]
+      },
+      "handle": "@DAVICHIOFFICIAL",
+      "expectedHandles": [
+        "@DAVICHIOFFICIAL"
+      ],
+      "expectedChannelNames": [
+        "다비치 DAVICHI"
+      ],
+      "guestOnlyTitlePattern": "^#.+만들어낸\\s*또\\s*하나의\\s*미장센"
+    }
+  ],
+  "sourceReview": "needs-review",
+  "directorySource": "Artist solo-release and publisher profiles, 2026-11-06",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2008,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2008-02-22",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2008-02-22",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98"
+  ],
+  "memberRoster": {
+    "current": [
+      "이해리",
+      "강민경"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+    "formerEvidenceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-d2283ad490f21a3e",
+        "name": "이해리",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-f5092ec419eac231",
+        "name": "강민경",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-e7e10fc44eb27160",
+      "name": "씨에이엠위더스",
+      "sourceDocumentTitle": "씨에이엠위더스",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-453a24e2b81b0464",
+      "name": "웨이크원",
+      "sourceDocumentTitle": "웨이크원",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-06c0b63058727ada",
+      "name": "코어콘텐츠미디어",
+      "sourceDocumentTitle": "포켓돌스튜디오",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EB%B9%84%EC%B9%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

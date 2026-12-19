@@ -1,0 +1,44 @@
+{
+  "id": "evnne",
+  "name": "EVNNE",
+  "aliases": [
+    "EVNNE",
+    "이븐"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "evnne-official",
+      "platform": "youtube",
+      "name": "EVNNE",
+      "official": true,
+      "groupIds": [
+        "evnne"
+      ],
+      "collectionEnabled": true,
+      "handle": "@EVNNE",
+      "expectedChannelNames": [
+        "EVNNE",
+        "EVNNE"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/@EVNNE",
+        "basis": "Dedicated artist channel; primary publisher identity reviewed, API title check required."
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}
+

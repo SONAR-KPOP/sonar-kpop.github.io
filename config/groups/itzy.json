@@ -1,0 +1,976 @@
+{
+  "id": "itzy",
+  "name": "ITZY",
+  "aliases": [
+    "ITZY",
+    "있지"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2019,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "itzy-member-7278cba408bf",
+      "groupId": "itzy",
+      "name": "예지",
+      "aliases": [
+        "예지",
+        "YEJI"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "itzy",
+          "status": "current",
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "YEJI",
+      "birthDate": "2000-05-26",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2000-05-26",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "황예지 (黃禮志, Hwang Yeji)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%98%88%EC%A7%80%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 중랑구",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "황예지 (黃禮志, Hwang Yeji)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 중랑구"
+    },
+    {
+      "id": "itzy-member-76c6aafcc89c",
+      "groupId": "itzy",
+      "name": "리아",
+      "aliases": [
+        "리아",
+        "LIA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "itzy",
+          "status": "current",
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "LIA",
+      "birthDate": "2000-07-21",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2000-07-21",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "최지수 (崔智壽, Choi Jisu)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%95%84%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 부천시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "최지수 (崔智壽, Choi Jisu)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 부천시",
+      "educationHistory": [
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A6%AC%EC%95%84%28ITZY%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "신송중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A6%AC%EC%95%84%28ITZY%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "인천신송초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A6%AC%EC%95%84%28ITZY%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "itzy-member-9a631d0b740b",
+      "groupId": "itzy",
+      "name": "류진",
+      "aliases": [
+        "류진",
+        "RYUJIN"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "itzy",
+          "status": "current",
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "RYUJIN",
+      "birthDate": "2001-04-17",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-04-17",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "신류진 (申留眞, Shin Ryujin)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A5%98%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "강원도 춘천시 (現 강원특별자치도 춘천시 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "신류진 (申留眞, Shin Ryujin)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "강원도 춘천시 (現 강원특별자치도 춘천시 )",
+      "educationHistory": [
+        {
+          "schoolName": "경기여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A5%98%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용무용과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A5%98%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "대왕중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A5%98%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울광남초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A5%98%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "itzy-member-608992372543",
+      "groupId": "itzy",
+      "name": "채령",
+      "aliases": [
+        "채령",
+        "CHAERYEONG"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "itzy",
+          "status": "current",
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "CHAERYEONG",
+      "birthDate": "2001-06-05",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-06-05",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이채령 (李彩領, Lee Chaeryeong)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EB%A0%B9",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "충청남도 논산시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "이채령 (李彩領, Lee Chaeryeong)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "충청남도 논산시"
+    },
+    {
+      "id": "itzy-member-b14664ea78a4",
+      "groupId": "itzy",
+      "name": "유나",
+      "aliases": [
+        "유나",
+        "YUNA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "itzy",
+          "status": "current",
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "YUNA",
+      "birthDate": "2003-12-09",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://itzy.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-12-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "신유나 (申有娜, Shin Yuna)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%82%98%28ITZY%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "강원도 원주시 (現 강원특별자치도 원주시 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "신유나 (申有娜, Shin Yuna)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "강원도 원주시 (現 강원특별자치도 원주시 )"
+    }
+  ],
+  "channels": [
+    {
+      "id": "itzy-official",
+      "platform": "youtube",
+      "name": "ITZY",
+      "official": true,
+      "groupIds": [
+        "itzy"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "ITZY",
+        "있지"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@ITZY",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@ITZY",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q60732823",
+          "https://kprofiles.com/itzy-members-profile/",
+          "https://kpop.fandom.com/wiki/ITZY"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/@ITZY",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "handle": "@ITZY",
+      "platformId": "UCDhM2k2Cua-JdobAh5moMFg",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@ITZY"
+      ]
+    },
+    {
+      "id": "itzy-dump-youtube-49cc61df",
+      "platform": "youtube",
+      "name": "ITZY JAPAN OFFICIAL YouTube Channel",
+      "official": true,
+      "groupIds": [
+        "itzy"
+      ],
+      "platformId": "UCJsfO4nKS3_c24zLbF8rT0A",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/ITZY",
+        "sources": [
+          "https://namu.wiki/w/ITZY",
+          "https://www.youtube.com/channel/UCJsfO4nKS3_c24zLbF8rT0A"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "ITZY JAPAN OFFICIAL YouTube Channel"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "publisher-reference",
+  "memberRoster": {
+    "current": [
+      "예지",
+      "리아",
+      "류진",
+      "채령",
+      "유나"
+    ],
+    "former": [],
+    "evidenceUrl": "https://itzy.jype.com/profile",
+    "checkedAt": "2026-11-08",
+    "entrySources": [
+      {
+        "memberId": "itzy-member-7278cba408bf",
+        "name": "예지",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "itzy-member-76c6aafcc89c",
+        "name": "리아",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "itzy-member-9a631d0b740b",
+        "name": "류진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "itzy-member-608992372543",
+        "name": "채령",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "itzy-member-b14664ea78a4",
+        "name": "유나",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "agencyHistory": [
+    {
+      "agencyId": "jyp-entertainment",
+      "name": "JYP Entertainment",
+      "status": "current",
+      "sourceUrl": "https://www.jype.com/Artist",
+      "sourceType": "official-artist-roster",
+      "verificationStatus": "VERIFIED",
+      "checkedAt": "2026-11-15",
+      "evidence": [
+        {
+          "sourceUrl": "https://namu.wiki/w/ITZY",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "role": "agency"
+    },
+    {
+      "agencyId": "jyp-entertainment",
+      "name": "JYP Entertainment",
+      "sourceDocumentTitle": "JYP엔터테인먼트",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/ITZY",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-8d0baa547994adeb",
+      "name": "리퍼블릭 레코드",
+      "sourceDocumentTitle": "리퍼블릭 레코드",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/ITZY",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2019,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2019-02-12",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ITZY",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2019-02-12",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/ITZY",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/ITZY",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/ITZY"
+  ],
+  "debutDatePrecision": "day"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "gg-f3a9233de802b5ff",
+  "name": "걸프렌드(가수)",
+  "nameKo": "걸프렌드(가수)",
+  "nameEn": null,
+  "aliases": [
+    "걸프렌드(가수)"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2001,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2001,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2001-08-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2001-08-17",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-d2b2131901d06606",
+      "name": "하우디 엔터테인먼트",
+      "sourceDocumentTitle": "하우디 엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B1%B8%ED%94%84%EB%A0%8C%EB%93%9C%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

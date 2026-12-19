@@ -1,0 +1,243 @@
+{
+  "id": "ailee",
+  "name": "에일리",
+  "aliases": [
+    "에일리",
+    "Ailee"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2012,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "ailee-official",
+      "platform": "youtube",
+      "platformId": "UCymeXjTfl8hMGN7M357oX3g",
+      "name": "[에일리 OFFICIAL] aileemusic",
+      "official": true,
+      "groupIds": [
+        "ailee"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "[에일리 OFFICIAL] aileemusic"
+      ],
+      "expectedHandles": [
+        "@aileemusic"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCymeXjTfl8hMGN7M357oX3g",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCymeXjTfl8hMGN7M357oX3g",
+          "https://www.wikidata.org/wiki/Q487391",
+          "https://kpop.fandom.com/wiki/Ailee"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCymeXjTfl8hMGN7M357oX3g",
+          "basis": "Welcome to the official YouTube channel for Ailee!",
+          "sources": [
+            "https://www.youtube.com/channel/UCymeXjTfl8hMGN7M357oX3g"
+          ],
+          "reviewMethod": "organized-profile-links-and-direct-youtube-review"
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@aileemusic"
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/aileeonline/",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCymeXjTfl8hMGN7M357oX3g"
+    }
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1989-05-30",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1989-05-30",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-b329c1b6fdab6057",
+        "name": "에이투지엔터테인먼트",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "Scotch Plains-Fanwood High school",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%97%90%EC%9D%BC%EB%A6%AC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "Pace University",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "중퇴 · 커뮤니케이션학",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%97%90%EC%9D%BC%EB%A6%AC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울학동초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%97%90%EC%9D%BC%EB%A6%AC"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2012-02-09",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2012-02-09",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2012-02-09",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2012-02-09",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-b329c1b6fdab6057",
+      "name": "에이투지엔터테인먼트",
+      "sourceDocumentTitle": "에이투지엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%97%90%EC%9D%BC%EB%A6%AC"
+  ]
+}

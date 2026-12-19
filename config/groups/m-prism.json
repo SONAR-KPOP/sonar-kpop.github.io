@@ -1,0 +1,210 @@
+{
+  "id": "m-prism",
+  "name": "m.prism",
+  "aliases": [
+    "m.prism",
+    "엠프리즘"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "m-prism-official",
+      "platform": "youtube",
+      "name": "Mprism_official",
+      "official": true,
+      "groupIds": [
+        "m-prism"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "m.prism",
+        "엠프리즘",
+        "Mprism_official"
+      ],
+      "platformId": "UCDTYSXHfoA_tb3fvp8FWMYw",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/m-prism-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCDTYSXHfoA_tb3fvp8FWMYw",
+          "https://kprofiles.com/m-prism-members-profile/",
+          "https://kpop.fandom.com/wiki/M.prism"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCDTYSXHfoA_tb3fvp8FWMYw",
+          "basis": "Artist official channel page with matching group/Korean artist description and content; topic/fan channels excluded"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "handle": "@m.prism_official",
+      "expectedHandles": [
+        "@m.prism_official"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2025,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2025-03-31",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2025-03-31",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/m.prism",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/m.prism",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/m.prism"
+  ],
+  "memberRoster": {
+    "current": [
+      "윈디",
+      "카이린",
+      "미쿠"
+    ],
+    "former": [
+      "아빈",
+      "나예"
+    ],
+    "evidenceUrl": "https://namu.wiki/w/m.prism",
+    "formerEvidenceUrl": "https://namu.wiki/w/m.prism",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-56fa6bc838d0258f",
+        "name": "윈디",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-628b9691ba4ed43c",
+        "name": "카이린",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-4687ad203fd77cba",
+        "name": "미쿠",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-93d1909505c8036f",
+        "name": "아빈",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-175e707c79cce5b9",
+        "name": "나예",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/m.prism",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-dc8b03a79616120d",
+      "name": "리즈엔터테인먼트",
+      "sourceDocumentTitle": "리즈엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/m.prism",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

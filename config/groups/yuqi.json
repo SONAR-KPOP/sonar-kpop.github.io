@@ -1,0 +1,57 @@
+{
+  "id": "yuqi",
+  "name": "우기",
+  "aliases": [
+    "우기",
+    "YUQI",
+    "송우기"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "gidle"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "ambiguousName": true,
+  "relatedMemberIds": [
+    "gidle-yuqi"
+  ],
+  "ambiguousAliases": [
+    "우기"
+  ],
+  "personProfile": {
+    "nationalities": [
+      "CN"
+    ],
+    "profileSources": {
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9A%B0%EA%B8%B0%28i-dle%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9A%B0%EA%B8%B0%28i-dle%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthPlace": "베이징시"
+  }
+}

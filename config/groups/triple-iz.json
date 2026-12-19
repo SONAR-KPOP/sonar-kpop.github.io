@@ -1,0 +1,178 @@
+{
+  "id": "triple-iz",
+  "name": "트리플아이즈",
+  "aliases": [
+    "트리플아이즈",
+    "Triple iz"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "triple-iz-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "triple-iz"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCleXYDySzFYi9fu1F7XD8kQ",
+      "name": "Triple iz",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpop.fandom.com/wiki/Triple_iz",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@Tripleiz",
+          "https://kpop.fandom.com/wiki/Triple_iz"
+        ]
+      },
+      "handle": "@Tripleiz",
+      "expectedHandles": [
+        "@Tripleiz"
+      ],
+      "expectedChannelNames": [
+        "Triple iz"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2024,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-04-08",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2024-04-08",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88"
+  ],
+  "memberRoster": {
+    "current": [
+      "디타",
+      "이지",
+      "아리아"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+    "formerEvidenceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-701d4293d0cfe028",
+        "name": "디타",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-24959fea7e1e92fb",
+        "name": "이지",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-2700d238e8069797",
+        "name": "아리아",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-dc935acd11ae558c",
+      "name": "더웨이브스",
+      "sourceDocumentTitle": "더웨이브스",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8A%B8%EB%A6%AC%ED%94%8C%EC%95%84%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

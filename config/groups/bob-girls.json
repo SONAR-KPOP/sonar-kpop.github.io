@@ -1,0 +1,93 @@
+{
+  "id": "bob-girls",
+  "name": "Bob Girls",
+  "aliases": [
+    "Bob Girls",
+    "단발머리"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "bob-girls-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "bob-girls"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCrQJgVBEwnbQ8NS1ecHzR6A",
+      "name": "단발머리(Bob Girls)",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/bob-girls-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCrQJgVBEwnbQ8NS1ecHzR6A",
+          "https://kprofiles.com/bob-girls-members-profile/",
+          "https://kpop.fandom.com/wiki/Bob_Girls"
+        ]
+      },
+      "handle": "@lovebobgirls",
+      "expectedHandles": [
+        "@lovebobgirls"
+      ],
+      "expectedChannelNames": [
+        "단발머리(Bob Girls)"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "needs-review",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A8%EB%B0%9C%EB%A8%B8%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2014,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8B%A8%EB%B0%9C%EB%A8%B8%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-06-12",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-06-12",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%8B%A8%EB%B0%9C%EB%A8%B8%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%8B%A8%EB%B0%9C%EB%A8%B8%EB%A6%AC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29"
+  ]
+}

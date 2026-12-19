@@ -1,0 +1,73 @@
+{
+  "id": "drippin",
+  "name": "DRIPPIN",
+  "aliases": [
+    "DRIPPIN",
+    "드리핀"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "drippin-official",
+      "platform": "youtube",
+      "platformId": "UCNf1JFLCOec-SUhREgZaR6w",
+      "name": "DRIPPIN",
+      "official": true,
+      "groupIds": [
+        "drippin"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "DRIPPIN"
+      ],
+      "expectedHandles": [
+        "@DRIPPIN"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCNf1JFLCOec-SUhREgZaR6w",
+        "channelDescription": "DRIPPIN(드리핀) Official",
+        "originalUploadUrl": "https://www.youtube.com/watch?v=BDXZ-fYk0Gc",
+        "basis": "Direct channel and original-upload description review; dedicated artist uploads and official social identity cross-checked."
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "x",
+      "url": "https://x.com/DRIPPIN",
+      "evidenceUrl": "https://www.youtube.com/watch?v=BDXZ-fYk0Gc",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/wearedrippin/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=BDXZ-fYk0Gc",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/drippin",
+      "evidenceUrl": "https://www.youtube.com/watch?v=BDXZ-fYk0Gc",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@wearedrippin",
+      "evidenceUrl": "https://www.youtube.com/watch?v=BDXZ-fYk0Gc",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}

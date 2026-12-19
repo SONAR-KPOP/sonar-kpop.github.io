@@ -1,0 +1,364 @@
+{
+  "id": "fei",
+  "name": "페이",
+  "aliases": [
+    "페이",
+    "FEI",
+    "왕페이페이"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2016,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "fei-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "fei"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCtzIhbBKjQTCngwylHDi3dA",
+      "name": "Fei Official",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "member_personal",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpop.fandom.com/wiki/Fei",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@feiofficial",
+          "https://kpop.fandom.com/wiki/Fei"
+        ]
+      },
+      "handle": "@FeiOfficial",
+      "expectedHandles": [
+        "@FeiOfficial"
+      ],
+      "expectedChannelNames": [
+        "Fei Official"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "miss-a"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "ambiguousName": true,
+  "relatedMemberIds": [
+    "miss-a-fei"
+  ],
+  "ambiguousAliases": [
+    "페이",
+    "FEI"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1987-04-27",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1987-04-27",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "CN"
+    ],
+    "birthPlace": "광둥성 하이커우시 (現 하이난성 하이커우시)",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-9f5d651103e7e856",
+        "name": "왕페이페이 공작실(王霏霏工作室)",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "jyp-entertainment",
+        "name": "JYP Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-2f8365eba49f7394",
+        "name": "2010.",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-0e94196f0e08bc1d",
+        "name": "7. 1.",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-f9d6a21965a41c62",
+        "name": "2018.",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-664a301313b4e915",
+        "name": "2019.",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-6ef993fc8ad9fcd5",
+        "name": "2020.",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2010-07-01",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2016-07-21",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2010-07-01",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2016-07-21",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-9f5d651103e7e856",
+      "name": "왕페이페이 공작실(王霏霏工作室)",
+      "sourceDocumentTitle": "왕페이페이 공작실(王霏霏工作室)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "jyp-entertainment",
+      "name": "JYP Entertainment",
+      "sourceDocumentTitle": "JYP엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-2f8365eba49f7394",
+      "name": "2010.",
+      "sourceDocumentTitle": "2010년",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-0e94196f0e08bc1d",
+      "name": "7. 1.",
+      "sourceDocumentTitle": "7월 1일",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-f9d6a21965a41c62",
+      "name": "2018.",
+      "sourceDocumentTitle": "2018년",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-664a301313b4e915",
+      "name": "2019.",
+      "sourceDocumentTitle": "2019년",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-6ef993fc8ad9fcd5",
+      "name": "2020.",
+      "sourceDocumentTitle": "2020년",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%281987%29"
+  ]
+}

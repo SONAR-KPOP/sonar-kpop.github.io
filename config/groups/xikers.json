@@ -1,0 +1,44 @@
+{
+  "id": "xikers",
+  "name": "xikers",
+  "aliases": [
+    "xikers",
+    "싸이커스"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "xikers-official",
+      "platform": "youtube",
+      "name": "xikers",
+      "official": true,
+      "groupIds": [
+        "xikers"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "xikers",
+        "xikers",
+        "싸이커스"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://linktr.ee/xikers_official",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@xikers_official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}

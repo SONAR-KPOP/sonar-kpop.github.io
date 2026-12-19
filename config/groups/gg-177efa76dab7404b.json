@@ -1,0 +1,83 @@
+{
+  "id": "gg-177efa76dab7404b",
+  "name": "샤인(가수)",
+  "nameKo": "샤인(가수)",
+  "nameEn": null,
+  "aliases": [
+    "샤인(가수)"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2004,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2004,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2004-01-30",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2004-01-30",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-177efa76dab7404b",
+      "channelUrl": "https://www.youtube.com/@mugglestyle",
+      "sourceUrl": "https://namu.wiki/w/%EC%83%A4%EC%9D%B8%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "MuggleStyle",
+      "channelId": "UC6WR740w4TW1UjXAhcKhNzA",
+      "lastCheckedAt": "2026-11-15T17:11:53.783447Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ]
+}

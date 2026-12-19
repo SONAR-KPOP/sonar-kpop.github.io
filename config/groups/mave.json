@@ -1,0 +1,281 @@
+{
+  "id": "mave",
+  "name": "MAVE:",
+  "aliases": [
+    "MAVE:",
+    "메이브"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-b1e8284a38650841",
+      "groupId": "mave",
+      "name": "시우",
+      "aliases": [
+        "시우"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "mave",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "person-48c4cb964a0f4b98",
+      "groupId": "mave",
+      "name": "제나",
+      "aliases": [
+        "제나"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "mave",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "person-ee02b66478511760",
+      "groupId": "mave",
+      "name": "타이라",
+      "aliases": [
+        "타이라"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "mave",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "person-b77968475080819e",
+      "groupId": "mave",
+      "name": "마티",
+      "aliases": [
+        "마티"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "mave",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "mave-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "mave"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCOkPPNcfz_Epox8LtDfJOkQ",
+      "name": "MAVE: (메이브)",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCOkPPNcfz_Epox8LtDfJOkQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCOkPPNcfz_Epox8LtDfJOkQ",
+          "https://www.wikidata.org/wiki/Q116278127",
+          "https://kprofiles.com/mave-members-profile/",
+          "https://kpop.fandom.com/wiki/MAVE%3A"
+        ]
+      },
+      "handle": "@mave_official",
+      "expectedHandles": [
+        "@mave_official"
+      ],
+      "expectedChannelNames": [
+        "MAVE: (메이브)"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2023,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2023-01-25",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2023-01-25",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/MAVE%3A"
+  ],
+  "memberRoster": {
+    "current": [
+      "시우",
+      "제나",
+      "타이라",
+      "마티"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/MAVE%3A",
+    "formerEvidenceUrl": "https://namu.wiki/w/MAVE%3A",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-b1e8284a38650841",
+        "name": "시우",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-48c4cb964a0f4b98",
+        "name": "제나",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-ee02b66478511760",
+        "name": "타이라",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-b77968475080819e",
+        "name": "마티",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-3ead474e815209b7",
+      "name": "메타버스엔터테인먼트",
+      "sourceDocumentTitle": "메타버스엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/MAVE%3A",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "kwon-eun-bi",
+  "name": "권은비",
+  "aliases": [
+    "권은비",
+    "KWON EUN BI",
+    "EUNBI"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "kwon-eun-bi-official",
+      "platform": "youtube",
+      "name": "KWON EUNBI",
+      "official": true,
+      "groupIds": [
+        "kwon-eun-bi"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "KWON EUNBI",
+        "KWON EUN BI",
+        "권은비"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@KWONEUNBI_OFFICIAL",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@KWONEUNBI_OFFICIAL",
+          "https://weverse.io/kwoneunbi/notice/36672"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://weverse.io/kwoneunbi/notice/36672",
+          "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+        }
+      },
+      "handle": "@KWONEUNBI_OFFICIAL",
+      "platformId": "UConJnFkj7YTb8FaysHfGpPw",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@KWONEUNBI_OFFICIAL"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "verified",
+  "relatedGroupIds": [
+    "izone"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "izone-kwon-eun-bi"
+  ],
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/kwoneunbi",
+      "evidenceUrl": "https://weverse.io/kwoneunbi/notice/36672",
+      "checkedAt": "2026-11-06"
+    }
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1995-09-27",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1995-09-27",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "rbw",
+        "name": "RBW",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-01c24f351465342c",
+        "name": "오프더레코드엔터테인먼트",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-6f383375fb7d6178",
+        "name": "스윙엔터테인먼트",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "woollim-entertainment",
+        "name": "Woollim Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "서울공연예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "2014년 실용무용과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B6%8C%EC%9D%80%EB%B9%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "동아방송예술대학교",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "중퇴 · 방송연예계열 K-POP전공",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B6%8C%EC%9D%80%EB%B9%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "동일중학교",
+        "schoolType": "중학교",
+        "educationStatus": null,
+        "details": "2011년 졸업",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B6%8C%EC%9D%80%EB%B9%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울금동초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": null,
+        "details": "2008년 졸업",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B6%8C%EC%9D%80%EB%B9%84"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-07-18",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2021-08-24",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-07-18",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2021-08-24",
+  "agencyHistory": [
+    {
+      "agencyId": "rbw",
+      "name": "RBW",
+      "sourceDocumentTitle": "RBW",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-01c24f351465342c",
+      "name": "오프더레코드엔터테인먼트",
+      "sourceDocumentTitle": "오프더레코드엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-6f383375fb7d6178",
+      "name": "스윙엔터테인먼트",
+      "sourceDocumentTitle": "스윙엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "woollim-entertainment",
+      "name": "Woollim Entertainment",
+      "sourceDocumentTitle": "울림엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EA%B6%8C%EC%9D%80%EB%B9%84"
+  ]
+}

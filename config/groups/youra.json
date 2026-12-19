@@ -1,0 +1,265 @@
+{
+  "id": "youra",
+  "name": "유라",
+  "aliases": [
+    "유라",
+    "youra"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2018,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "youra-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "youra"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCrgmcWsu4pBRmEQz1l5cklQ",
+      "name": "youra 유라",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCrgmcWsu4pBRmEQz1l5cklQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCrgmcWsu4pBRmEQz1l5cklQ",
+          "https://www.wikidata.org/wiki/Q104534228",
+          "https://kprofiles.com/youra-profile-facts/"
+        ]
+      },
+      "handle": "@youra_official",
+      "expectedHandles": [
+        "@youra_official"
+      ],
+      "expectedChannelNames": [
+        "youra 유라"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "ambiguousName": true,
+  "ambiguousAliases": [
+    "유라",
+    "youra"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1992-11-06",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1992-11-06",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-4e5b5ff354aeb852",
+        "name": "어썸이엔티",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-b0db88ce593673e3",
+        "name": "드림티엔터테인먼트",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "울산예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "미술과 서양화전공",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A0%EB%9D%BC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "동덕여자대학교 공연예술대학",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "방송연예학 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A0%EB%9D%BC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "울산서여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A0%EB%9D%BC"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "송정초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A0%EB%9D%BC"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2010-10-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2010-10-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2010-10-29",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2010-10-29",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-4e5b5ff354aeb852",
+      "name": "어썸이엔티",
+      "sourceDocumentTitle": "어썸이엔티",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-b0db88ce593673e3",
+      "name": "드림티엔터테인먼트",
+      "sourceDocumentTitle": "드림티엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2010-10-29",
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9C%A0%EB%9D%BC"
+  ]
+}

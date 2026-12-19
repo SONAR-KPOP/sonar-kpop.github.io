@@ -1,0 +1,67 @@
+{
+  "id": "hynn",
+  "name": "HYNN",
+  "aliases": [
+    "HYNN",
+    "흰",
+    "박혜원"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2018,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "hynn-official",
+      "platform": "youtube",
+      "name": "박혜원HYNN",
+      "official": true,
+      "groupIds": [
+        "hynn"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "HYNN",
+        "흰",
+        "박혜원",
+        "박혜원HYNN"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCYqrMvzivB3xHHe2eoVrORw",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCYqrMvzivB3xHHe2eoVrORw",
+          "https://kpop.fandom.com/wiki/HYNN",
+          "https://world.kbs.co.kr/service/contents_view.htm?board_seq=372063&lang=j"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=372063&lang=j",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "platformId": "UCYqrMvzivB3xHHe2eoVrORw",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@hynn9109",
+      "expectedHandles": [
+        "@hynn9109"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "publisher-reference",
+  "ambiguousAliases": [
+    "흰"
+  ],
+  "personProfile": {}
+}

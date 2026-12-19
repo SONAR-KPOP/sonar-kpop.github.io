@@ -1,0 +1,286 @@
+{
+  "id": "lunedi",
+  "name": "루네디",
+  "aliases": [
+    "루네디",
+    "LUNEDI",
+    "먼데이",
+    "MONDAY"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "titleBoundaryReview": true,
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "lunedi-official",
+      "platform": "youtube",
+      "name": "Official LUNEDI",
+      "official": true,
+      "groupIds": [
+        "lunedi"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "루네디",
+        "LUNEDI",
+        "먼데이",
+        "MONDAY",
+        "Official LUNEDI"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@lunedi_niverse",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@lunedi_niverse",
+          "https://www.newswire.co.kr/newsRead.php?no=1024842"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.newswire.co.kr/newsRead.php?no=1024842",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "handle": "@lunedi_niverse",
+      "platformId": "UCJpMlDZPUvfIlcXISH7hwmQ",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@lunedi_niverse"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "publisher-reference",
+  "relatedGroupIds": [
+    "weeekly"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "weeekly-lunedi"
+  ],
+  "previousGroupIds": [
+    "weeekly"
+  ],
+  "careerEvidence": [
+    "https://www.newswire.co.kr/newsRead.php?no=1024842"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "2002-05-10",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "2002-05-10",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://kprofiles.com/monday-weeekly-profile/",
+        "verificationStatus": "public_source",
+        "sourceType": "프로필 대조"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "강원도 속초시 (現 강원특별자치도 속초시 )",
+    "agencyHistory": [
+      {
+        "agencyId": "ist-entertainment",
+        "name": "IST Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "청명고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/LUNEDI"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "중앙기독중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/LUNEDI"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "중앙기독초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/LUNEDI"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-06-30",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2025-12-07",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "agencyStatus": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LUNEDI",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": {
+          "role": "agency",
+          "status": "independent",
+          "name": "무소속",
+          "agencyId": null,
+          "startDate": null,
+          "endDate": null
+        },
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-06-30",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/LUNEDI",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/LUNEDI",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/LUNEDI",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2025-12-07",
+  "agencyHistory": [
+    {
+      "agencyId": "ist-entertainment",
+      "name": "IST Entertainment",
+      "sourceDocumentTitle": "IST엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2020-06-30",
+      "endDate": "2025-02-26",
+      "sourceUrl": "https://namu.wiki/w/LUNEDI",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/LUNEDI"
+  ]
+}

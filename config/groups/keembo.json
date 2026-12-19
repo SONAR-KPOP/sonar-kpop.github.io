@@ -1,0 +1,173 @@
+{
+  "id": "keembo",
+  "name": "KEEMBO",
+  "aliases": [
+    "KEEMBO",
+    "킴보"
+  ],
+  "gender": "girl",
+  "artistType": "duo",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "keembo-official",
+      "platform": "youtube",
+      "name": "KEEMBO 킴보",
+      "official": true,
+      "groupIds": [
+        "keembo"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "KEEMBO",
+        "킴보",
+        "KEEMBO 킴보"
+      ],
+      "platformId": "UCAWZzvQhJ0UI6P4ySs1q_iA",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/keembo-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCAWZzvQhJ0UI6P4ySs1q_iA",
+          "https://kprofiles.com/keembo-members-profile/",
+          "https://kpop.fandom.com/wiki/KEEMBO"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCAWZzvQhJ0UI6P4ySs1q_iA",
+          "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "handle": "@KEEMBO",
+      "expectedHandles": [
+        "@KEEMBO"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/KEEMBO",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2020,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/KEEMBO",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-04-10",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/KEEMBO",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-04-10",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/KEEMBO",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/KEEMBO",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/KEEMBO"
+  ],
+  "memberRoster": {
+    "current": [
+      "김보아",
+      "김보형"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/KEEMBO",
+    "formerEvidenceUrl": "https://namu.wiki/w/KEEMBO",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-bc37c8babeed35f6",
+        "name": "김보아",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/KEEMBO",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-c31780b0613c81e4",
+        "name": "김보형",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/KEEMBO",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-bdff5e3cad4f9f6b",
+      "name": "㈜아라라인 엔테테인먼트",
+      "sourceDocumentTitle": "㈜아라라인 엔테테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/KEEMBO",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

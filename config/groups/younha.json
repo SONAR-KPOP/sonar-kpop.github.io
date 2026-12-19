@@ -1,0 +1,222 @@
+{
+  "id": "younha",
+  "name": "윤하",
+  "aliases": [
+    "윤하",
+    "YOUNHA"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2004,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "younha-official",
+      "platform": "youtube",
+      "name": "YOUNHA OFFICIAL",
+      "official": true,
+      "groupIds": [
+        "younha"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "윤하",
+        "YOUNHA",
+        "YOUNHA OFFICIAL"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCmAT2nOQB0ofAhlc7_2P8GA",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCmAT2nOQB0ofAhlc7_2P8GA",
+          "https://www.wikidata.org/wiki/Q235613"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCmAT2nOQB0ofAhlc7_2P8GA",
+          "basis": "Artist/publisher channel reference; runtime API title identity is required."
+        }
+      },
+      "platformId": "UCmAT2nOQB0ofAhlc7_2P8GA",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@YOUNHAOFFICIAL",
+      "expectedHandles": [
+        "@YOUNHAOFFICIAL"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "publisher-reference",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1988-04-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1988-04-29",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-2706457e46e0d91b",
+        "name": "C9 엔터테인먼트",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "휘경여자고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": null,
+        "details": "명예 졸업",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A4%ED%95%98"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "한국외국어대학교 일본어대학",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "일본어 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A4%ED%95%98"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "백운중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A4%ED%95%98"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울신창초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%9C%A4%ED%95%98"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2004-09-01",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2004-09-01",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-2706457e46e0d91b",
+      "name": "C9 엔터테인먼트",
+      "sourceDocumentTitle": "C9 엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%9C%A4%ED%95%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%9C%A4%ED%95%98"
+  ]
+}

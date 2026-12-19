@@ -1,0 +1,296 @@
+{
+  "id": "jung-eun-ji",
+  "name": "정은지",
+  "aliases": [
+    "정은지",
+    "JEONG EUN JI",
+    "JUNG EUN JI"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2016,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "jung-eun-ji-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "jung-eun-ji"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCHTZl9wrDAV45L8IPS7ZYzg",
+      "name": "정은지 EUNJI",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCHTZl9wrDAV45L8IPS7ZYzg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCHTZl9wrDAV45L8IPS7ZYzg",
+          "https://www.wikidata.org/wiki/Q487831"
+        ]
+      },
+      "handle": "@eunji3116",
+      "expectedHandles": [
+        "@eunji3116"
+      ],
+      "expectedChannelNames": [
+        "정은지 EUNJI"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "apink"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "apink-jung-eun-ji"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1993-08-18",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1993-08-18",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "부산직할시 해운대구 반여동  (現 부산광역시 해운대구 반여동 )",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-e635eadee4ed84e5",
+        "name": "빌리언스",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "ist-entertainment",
+        "name": "IST Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "혜화여자고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "재송여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "반여초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "위봉초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "신재초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2011-04-19",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2016-04-18",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2011-04-19",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2016-04-18",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-e635eadee4ed84e5",
+      "name": "빌리언스",
+      "sourceDocumentTitle": "빌리언스(소속사)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "ist-entertainment",
+      "name": "IST Entertainment",
+      "sourceDocumentTitle": "IST엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2011-04-19",
+      "endDate": "2025-05-02",
+      "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%A0%95%EC%9D%80%EC%A7%80"
+  ]
+}

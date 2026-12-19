@@ -1,0 +1,332 @@
+{
+  "id": "chuu",
+  "name": "츄",
+  "aliases": [
+    "츄",
+    "CHUU"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "chuu-official",
+      "platform": "youtube",
+      "name": "CHUU Official",
+      "official": true,
+      "groupIds": [
+        "chuu"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "츄",
+        "CHUU",
+        "CHUU Official"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@CHUUOfficial",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@CHUUOfficial",
+          "https://weverse.io/chuu/highlight"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://weverse.io/chuu/highlight",
+          "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+        }
+      },
+      "handle": "@CHUUOfficial",
+      "platformId": "UCvhVqA_5HnM7M5X6OcZlMbg",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@CHUUOfficial"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "verified",
+  "relatedGroupIds": [
+    "loona"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "loona-chuu"
+  ],
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/chuu",
+      "evidenceUrl": "https://weverse.io/chuu/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1999-10-20",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1999-10-20",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "충청북도 청주시 흥덕구 산남동 (現 충청북도 청주시 서원구 산남동 )",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-1887e30d9bc18608",
+        "name": "주식회사 츄",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-9d17b12ee0a5a50e",
+        "name": "블록베리크리에이티브",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-316ca9d2e2fb4eec",
+        "name": "ATRP",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "한림연예예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "실용음악과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "청주교육대학교부설초등학교",
+        "schoolType": "대학",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "산남중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "산남초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "샛별초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-12-28",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2023-10-18",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2017-12-28",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2023-10-18",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-1887e30d9bc18608",
+      "name": "주식회사 츄",
+      "sourceDocumentTitle": "츄(기업)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-9d17b12ee0a5a50e",
+      "name": "블록베리크리에이티브",
+      "sourceDocumentTitle": "블록베리크리에이티브",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-316ca9d2e2fb4eec",
+      "name": "ATRP",
+      "sourceDocumentTitle": "ATRP",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%B8%84%28%EA%B0%80%EC%88%98%29"
+  ]
+}

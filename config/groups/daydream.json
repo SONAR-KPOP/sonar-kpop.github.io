@@ -1,0 +1,122 @@
+{
+  "id": "daydream",
+  "name": "데이드림",
+  "aliases": [
+    "데이드림",
+    "Daydream"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "daydream-dump-youtube-14505845",
+      "platform": "youtube",
+      "name": "데이드림 TV",
+      "official": true,
+      "groupIds": [
+        "daydream"
+      ],
+      "platformId": "UCbBaSioJOJX_O8pNn4PsdAg",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "sources": [
+          "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+          "https://www.youtube.com/channel/UCbBaSioJOJX_O8pNn4PsdAg"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "데이드림 TV"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2020,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-02-23",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-02-23",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-474fa4df6539e596",
+      "name": "훌륭한컴퍼니",
+      "sourceDocumentTitle": "http://star434.web-planet.co.kr/",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2020-02-23",
+      "endDate": "2020-07-18",
+      "sourceUrl": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%EB%93%9C%EB%A6%BC%28%EA%B1%B8%EA%B7%B8%EB%A3%B9%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

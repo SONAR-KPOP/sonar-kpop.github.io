@@ -1,0 +1,1167 @@
+{
+  "id": "gg-6ae86569e1eeef4a",
+  "name": "시크엔젤",
+  "nameKo": "시크엔젤",
+  "nameEn": null,
+  "aliases": [
+    "시크엔젤"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "person-6e01eb117426b53d",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "라은",
+      "aliases": [
+        "라은"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "chic-and-idle",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1990-05-29",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "chic-and-idle",
+              "status": "former",
+              "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1990-05-29",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시",
+      "membershipCandidate": {
+        "groupId": "chic-and-idle",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      }
+    },
+    {
+      "id": "person-22a21f368c405cd7",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "유희",
+      "aliases": [
+        "유희"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "chic-and-idle",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1992-01-03",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "배소연 (Bae So-yeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "chic-and-idle",
+              "status": "former",
+              "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1992-01-03",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9C%A0%ED%9D%AC%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "배소연 (Bae So-yeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "membershipCandidate": {
+        "groupId": "chic-and-idle",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      }
+    },
+    {
+      "id": "person-f2b3b1f9c8c1a08a",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "봄이",
+      "aliases": [
+        "봄이"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B4%84%EC%9D%B4%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이현지 (Lee Hyun-ji)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B4%84%EC%9D%B4%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "이현지 (Lee Hyun-ji)"
+      },
+      "profileSources": {
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B4%84%EC%9D%B4%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B4%84%EC%9D%B4%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "nationalities": [
+        "KR"
+      ]
+    },
+    {
+      "id": "person-93d1909505c8036f",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "샤샤",
+      "aliases": [
+        "샤샤",
+        "아빈"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "icu",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "chic-and-idle",
+          "status": "current",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "m-prism",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/m.prism",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-06-22",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "양정희 (楊靜熙, Yang Jeong-hee)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1996-06-22",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "양정희 (楊靜熙, Yang Jeong-hee)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용무용과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%EB%B9%88%28%EC%95%84%EC%9D%B4%EC%94%A8%EC%9C%A0%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-f8d9c5a47f0b03a9",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "시아",
+      "aliases": [
+        "시아",
+        "DJ 키시"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1995-12-24",
+            "verificationStatus": "namuwiki_collected"
+          },
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%95%84%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1995-12-24",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          },
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%95%84%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "박그림 (Park Grim)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          },
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%95%84%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "박그림 (Park Grim)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          },
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%95%84%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시",
+            "verificationStatus": "namuwiki_collected"
+          },
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%EC%95%84%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1995-12-24",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/DJ%20%ED%82%A4%EC%8B%9C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "박그림 (Park Grim)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시",
+      "educationHistory": [
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "뮤지컬 전공",
+          "evidenceUrls": [
+            "https://namu.moe/w/DJ%20%ED%82%A4%EC%8B%9C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "명지전문대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "실용음악과 · 학사",
+          "evidenceUrls": [
+            "https://namu.moe/w/DJ%20%ED%82%A4%EC%8B%9C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성주중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/DJ%20%ED%82%A4%EC%8B%9C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동진초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/DJ%20%ED%82%A4%EC%8B%9C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "부천서초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/DJ%20%ED%82%A4%EC%8B%9C"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "person-dfe758fb8e5ca6cf",
+      "groupId": "gg-6ae86569e1eeef4a",
+      "name": "다연",
+      "aliases": [
+        "다연"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "namuwiki_collected",
+      "membershipHistory": [
+        {
+          "groupId": "gg-6ae86569e1eeef4a",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "groupId": "chic-and-idle",
+          "status": "former",
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%ED%95%9C%EC%95%84%EC%9D%B4%EB%93%A4",
+          "sourceCheckedAt": "2026-11-16",
+          "asOf": "2026-08-29",
+          "verificationStatus": "namuwiki_collected",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1993-06-11",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이다연 (Lee Da-yeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "gg-6ae86569e1eeef4a",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1993-06-11",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%EC%97%B0%28%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "이다연 (Lee Da-yeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "membershipCandidate": {
+        "groupId": "gg-6ae86569e1eeef4a",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      }
+    }
+  ],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2017,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-05-16",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2017-05-16",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4"
+  ],
+  "memberRoster": {
+    "current": [
+      "라은",
+      "유희"
+    ],
+    "former": [
+      "봄이",
+      "샤샤",
+      "시아",
+      "다연"
+    ],
+    "evidenceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+    "formerEvidenceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-6e01eb117426b53d",
+        "name": "라은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-22a21f368c405cd7",
+        "name": "유희",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-f2b3b1f9c8c1a08a",
+        "name": "봄이",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-93d1909505c8036f",
+        "name": "샤샤",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-f8d9c5a47f0b03a9",
+        "name": "시아",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-dfe758fb8e5ca6cf",
+        "name": "다연",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-dfe758fb8e5ca6cf",
+        "name": "다연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-6ae86569e1eeef4a",
+      "channelUrl": "https://www.youtube.com/@chicangel_official1795",
+      "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "Chicangel_",
+      "channelId": "UCNuAwm_kOrHpL-OGOd6aSQg",
+      "lastCheckedAt": "2026-11-15T17:11:47.174776Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-dc8b03a79616120d",
+      "name": "리즈엔터테인먼트",
+      "sourceDocumentTitle": "리즈엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EC%8B%9C%ED%81%AC%EC%97%94%EC%A0%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

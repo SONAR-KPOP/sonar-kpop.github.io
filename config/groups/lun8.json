@@ -1,0 +1,53 @@
+{
+  "id": "lun8",
+  "name": "LUN8",
+  "aliases": [
+    "LUN8",
+    "루네이트"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "lun8-official",
+      "platform": "youtube",
+      "name": "LUN8",
+      "official": true,
+      "groupIds": [
+        "lun8"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "LUN8",
+        "LUN8",
+        "루네이트"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://weverse.io/lun8/highlight",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@LUN8_Official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/lun8",
+      "evidenceUrl": "https://weverse.io/lun8/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}
+

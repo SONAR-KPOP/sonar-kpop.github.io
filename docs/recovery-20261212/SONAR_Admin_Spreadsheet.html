@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SONAR 데이터 관리자 · UI 예시</title>
+<style>
+:root{color-scheme:dark;--bg:#10151b;--surface:#171e26;--raised:#1c2530;--line:#2b3743;--fg:#edf3fa;--muted:#a1b1c2;--mint:#85f1ca;--amber:#f4cb84}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 'Segoe UI','Malgun Gothic',sans-serif}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button,input,select{border:1px solid var(--line);border-radius:7px;background:var(--raised);color:var(--fg);padding:8px 11px}button:hover{border-color:var(--muted)}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:2px solid var(--mint);outline-offset:2px}header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--line);background:var(--surface)}.brand{display:flex;align-items:center;gap:12px}.logo{letter-spacing:.12em;font-size:21px;font-weight:850;color:var(--mint)}.demo{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:12px}.primary{background:var(--mint);color:#0f2920;border-color:var(--mint);font-weight:750}.layout{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:calc(100vh - 76px)}nav{border-right:1px solid var(--line);padding:16px 11px;background:var(--surface)}nav h2{font-size:11px;letter-spacing:.06em;margin:15px 8px 4px;color:var(--muted);font-weight:650}nav button{background:transparent;border-color:transparent;width:100%;text-align:left;padding:6px 9px;margin:1px 0;border-radius:6px;font-size:13px;display:flex;justify-content:space-between}nav button[aria-current=true]{background:#203732;color:var(--mint);font-weight:700}nav small{color:var(--muted)}main{padding:23px;min-width:0}.heading{display:flex;justify-content:space-between;align-items:start;gap:12px}h1{font-size:27px;margin:0 0 4px;letter-spacing:-.04em}p{margin:0}.sub,.muted{color:var(--muted)}.summary{padding:12px 0;font-size:12px}.summary b{color:var(--mint)}.grid{display:grid;grid-template-columns:minmax(0,1fr) 310px;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--surface);min-height:520px}.left{min-width:0;display:flex;flex-direction:column}.toolbar{padding:11px;display:flex;flex-wrap:wrap;gap:7px;border-bottom:1px solid var(--line)}.toolbar input{flex:1;min-width:140px}.tablewrap{overflow:auto;max-height:62vh;min-height:290px}table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;font-size:13px}th,td{text-align:left;border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:11px 12px}th:last-child,td:last-child{border-right:0}th{position:sticky;top:0;background:#212c38;color:#c2d0dd;z-index:2;font-size:12px}th:first-child,td:first-child{position:sticky;left:0;background:#1c2731;min-width:125px}th:first-child{z-index:3}td:first-child{font-weight:650;z-index:1}tr:hover td,tr.active td{background:#203832}tr.active td:first-child{box-shadow:inset 3px 0 var(--mint)}tr{cursor:pointer}.tag{display:inline-block;border-radius:5px;padding:2px 7px;background:#263844;color:#b9dbef;font-size:11px}.tag.warn{background:#403421;color:var(--amber)}.tag.ok{background:#213b33;color:var(--mint)}.foot{border-top:1px solid var(--line);margin-top:auto;padding:10px 12px;color:var(--muted);font-size:12px}aside{border-left:1px solid var(--line);min-width:0;padding:16px;background:#151d25}aside h2{font-size:20px;margin:4px 0}.detail{margin-top:14px;display:grid;gap:9px}.detail label,.detail dl{min-width:0;display:grid;gap:4px;font-size:12px;color:var(--muted);margin:0}.detail input,.detail select{width:100%;padding:6px 8px;font-size:13px}.detail dt,.detail dd{margin:0}.detail dd{color:var(--fg);overflow-wrap:anywhere}.detail .pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}.detail .note{font-size:12px}.detail button{width:100%;margin-top:3px}dialog{width:min(680px,94vw);max-height:85vh;overflow:auto;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:11px;padding:20px}dialog::backdrop{background:#080d14ba}dialog h2{margin-top:0}dialog ul{padding-left:20px}dialog li{padding:6px 0;overflow-wrap:anywhere}.actions{display:flex;gap:8px;justify-content:flex-end}#feedback{color:var(--mint);font-size:12px;min-height:20px}a{color:var(--mint)}@media(max-width:1120px){.grid{grid-template-columns:minmax(0,1fr) 260px}.layout{grid-template-columns:176px minmax(0,1fr)}}@media(max-width:820px){.layout{display:block}nav{display:flex;gap:6px;overflow:auto;border-right:0;border-bottom:1px solid var(--line)}nav section{display:flex;gap:4px}nav h2{display:none}nav button{white-space:nowrap;width:auto}.grid{grid-template-columns:minmax(0,1fr)}aside{border-left:0;border-top:1px solid var(--line)}main{padding:12px}header{padding:12px}h1{font-size:23px}}
+</style>
+<header><div class="brand"><span class="logo">SONAR</span><span>데이터 관리자</span><span class="demo">예시 데이터</span></div><button class="primary" id="review">변경 검토</button></header>
+<div class="layout"><nav id="nav" aria-label="시트 목록"></nav><main><div class="heading"><div><h1 id="title"></h1><p class="sub" id="sub"></p></div><span class="tag" id="mode"></span></div><div class="summary" id="summary"></div><div class="grid"><section class="left" aria-label="데이터 표"><div class="toolbar"><input id="query" type="search" placeholder="이름·ID·값 검색" aria-label="데이터 검색"><select id="filter" aria-label="행 필터"><option value="all">모든 행</option><option value="pending">검수 필요</option><option value="draft">초안 있음</option></select><button id="add">＋ 행 추가</button></div><div class="tablewrap"><table id="table"></table></div><div class="foot" id="foot"></div></section><aside id="detail" aria-label="행 상세"></aside></div><p id="feedback" role="status"></p></main></div>
+<dialog id="changes"><h2>변경 전후 확인</h2><p class="sub">이 예시에서는 가상 배포를 실행합니다.</p><ul id="diff"></ul><div class="actions"><button id="close">닫기</button><button class="primary" id="publish">예시 배포</button></div></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const S=(name,description,impact,columns,rows,edit=true)=>({name,description,impact,columns:columns.split('|'),rows,edit});
+const groups=[['등록부',{
+ artists:S('아티스트','그룹·솔로의 대표 이름과 공개 상태를 관리합니다.','아티스트 목록 · 검색 · 데뷔 캘린더','아티스트|구분|영문명|데뷔일|활동 상태|공개 범위',[
+ ['grp-001','루미나','그룹','LUMINA','2024-06-18','활동 중','공개'],['grp-002','오르빗','그룹','ORBIT','2022-09-02','활동 중','공개'],['solo-001','하린','솔로','HARIN','2025-02-14','활동 중','공개'],['grp-003','벨로아','그룹','VELOA','2021-03-15','활동 종료','공개'],['grp-004','프리즘','유닛','PRISM','2025-08-08','검수 필요','검수 대기'],['solo-002','시온','솔로','SION','2024-10-12','활동 중','공개']]),
+ people:S('인물','활동명, 본명, 생년월일, 국적을 관리합니다.','아티스트 프로필 · 이름 검색 · 생일 캘린더','활동명|영문 활동명|한글 본명|원어·영문 본명|생년월일|날짜 정밀도|국적|출생지',[
+ ['p-001','하린','HARIN','이하린','Lee Harin','2001-05-19','일','KR','서울'],['p-002','유나','YUNA','김유나','Kim Yuna','2002-11-08','일','KR','부산'],['p-003','미오','MIO','사토 미오','佐藤美緒','2003-04','월','JP','오사카'],['p-004','시온','SION','윤시온','Yun Sion','2000-12-16','일','KR','대구'],['p-005','채빈','CHAEBIN','','','','미확인','KR',''],['p-006','리아','LIA','정리아','Jung Lia','2004-07-22','일','KR · CA','']]),
+ membership:S('멤버·유닛 이력','공식 발표와 실제 활동 기간을 기록합니다.','멤버 목록 · 관계망','인물|아티스트|활동 유형|공식 발표일|합류일|종료일|상태',[
+ ['m-001','하린','루미나','그룹 멤버','2024-05-31','2024-06-18','2025-12-01','전 멤버'],['m-002','미오','루미나','그룹 멤버','2024-05-31','2024-06-18','','현 멤버'],['m-003','채빈','프리즘','유닛','2025-07-24','','2025-08-04','발표 후 데뷔 전 이탈']]),
+ identity:S('활동명·ID 매핑','같은 인물의 활동명과 연결 ID를 확인합니다.','이름 검색 · 동일 인물 연결','대상 ID|활동 범위|활동명|표기 언어|구분',[['a-001','p-001','루미나','하린','KO','대표 활동명'],['a-002','p-001','솔로','HARIN','EN','영문 활동명']]),
+ education:S('학력','학교 한 곳을 한 행으로 관리합니다.','프로필 · 학교·학력 분석','인물|학교|학력 단계|상태',[['e-001','하린','예시예술고등학교','고등학교','졸업'],['e-002','유나','예시대학교','대학교','재학']]),
+ agencies:S('소속사 이력','소속사 변경 이력을 확인하고 수정합니다.','아티스트 프로필 · 소속사별 조회','아티스트|소속사|시작일|종료일|상태',[['ag-001','루미나','예시 뮤직','2024-06-18','','현재'],['ag-002','벨로아','예시 엔터','2021-03-15','2025-09-01','이전']])}],
+ ['콘텐츠·관계',{
+ channels:S('공식 링크·수집 채널','공식 채널 여부와 수집 설정을 관리합니다.','공식 링크 · 영상 수집','채널명|연결 대상|플랫폼|채널 ID|공식 확인|수집 설정',[['ch-001','LUMINA Official','루미나','YouTube','demo-lumina','확인','수집 중'],['ch-002','ORBIT Live','오르빗','CHZZK','demo-orbit','검수 필요','보류']]),
+ videos:S('영상·분류','영상별 아티스트 귀속과 콘텐츠 분류를 검수합니다.','Music · Official · External · Shorts','영상 제목|연결 대상|플랫폼|콘텐츠 분류|게시일|표시',[['v-001','LUMINA — Signal MV','루미나','YouTube','Music','2026-11-20','공개'],['v-002','LUMINA 연말 비하인드','루미나','YouTube','Official','2026-12-01','공개'],['v-003','오르빗 라이브 클립','오르빗','CHZZK','External','2026-12-03','검수 필요']]),
+ appearances:S('출연·음악 크레딧','프로그램과 회차, 음원 참여 정보를 정리합니다.','출연 목록 · 음악 페이지 · 관계망 근거','작품·프로그램|아티스트|회차·트랙|역할|공개일',[['app-001','스테이지 로그','미오','5회','게스트','2026-10-03'],['app-002','Signal','하린','Track 01','작사','2026-11-20']]),
+ relations:S('관계망','연결 근거와 적용된 관계 점수를 확인합니다.','아티스트 관계망','아티스트 A|아티스트 B|관계 유형|근거|산출 점수',[['r-001','하린','루미나','전 멤버','승인된 멤버 활동 이력','7.0'],['r-002','미오','루미나','현 멤버','승인된 멤버 활동 이력','9.0']],false),
+ schedule:S('일정·캘린더','공연, 방송, 공개 일정을 관리합니다.','Schedule · Calendar','일정명|아티스트|유형|일시 (KST)|상태',[['sch-001','겨울 쇼케이스','루미나','공연','2026-12-19 18:00','확정'],['sch-002','연말 라이브','오르빗','방송','2026-12-27 20:00','검수 필요']]),
+ metrics:S('활동·수집 지표','자동 집계 지표와 최근 수집 상태를 확인합니다.','활동 분석 · Live Now','아티스트|최근 수집 (KST)|7일 업로드|30일 업로드|수집 상태',[['stat-001','루미나','2026-12-09 21:10','4','11','정상'],['stat-002','오르빗','2026-12-09 21:04','1','6','정상']],false)}],
+ ['검수·배포',{
+ queue:S('검수 대기','출처 누락과 수집 후보 값을 비교합니다.','검수된 변경을 해당 시트에 반영','대상|항목|현재 값|후보 값|검수 사유|상태',[['q-001','채빈','생년월일','','2004-08','출처 미확인','검수 필요'],['q-002','프리즘','공식 링크','','YouTube 후보','공식 여부 미확인','검수 필요'],['q-003','하린','멤버 종료일','2025-12-01','2025-11-30','날짜 불일치','검수 필요']]),
+ history:S('변경·배포 이력','실행 단위로 수정 내역과 SONAR 반영 상태를 확인합니다.','관리자 배포 확인','변경 시트|변경 행|시간|상태',[['deploy-001','공식 링크·수집 채널','2','2026-12-09 20:10','예시 반영 완료']],false)}]];
+const sheets=Object.assign({},...groups.map(([,items])=>items));
+let current='people',selected='p-001',serial=0;
+const drafts=new Map(), evidence=new Map();
+const rowKey=(sheet,id)=>`${sheet}/${id}`;
+const safe=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const changed=()=>`${drafts.size}행 수정 대기`;
+const liveRows=()=>[...sheets[current].rows.map(row=>drafts.get(rowKey(current,row[0]))?.row||row),...Array.from(drafts.values()).filter(x=>x.sheet===current&&!x.previous).map(x=>x.row)];
+function updateSummary(){
+ $('review').textContent=drafts.size?`변경 검토 · ${drafts.size}`:'변경 검토';
+ $('summary').innerHTML=`반영 위치 <b>${safe(sheets[current].impact)}</b>　<span class="muted">·　${changed()}</span>`;
+}
+function queue(row, source){
+ const id=row[0],key=rowKey(current,id),previous=sheets[current].rows.find(item=>item[0]===id);
+ const oldSource=evidence.get(key)||'';
+ if(previous&&row.every((value,i)=>value===previous[i])&&source===oldSource)drafts.delete(key);
+ else drafts.set(key,{sheet:current,row,previous,source,oldSource});
+ $('feedback').textContent='초안을 갱신했습니다.'; render();
+}
+function render(){
+ const s=sheets[current],query=$('query').value.trim().toLowerCase(),filter=$('filter').value;
+ const rows=liveRows().filter(row=>row.some(value=>String(value).toLowerCase().includes(query))&&(filter==='all'||(filter==='draft'?drafts.has(rowKey(current,row[0])):row.includes('검수 필요')||row.includes('검수 대기')||row.includes('미확인'))));
+ $('title').textContent=s.name;$('sub').textContent=s.description;$('mode').textContent=s.edit?'편집 가능':'자동 생성 · 조회';$('add').hidden=!s.edit;
+ $('nav').innerHTML=groups.map(([label,items])=>`<section><h2>${label}</h2>${Object.entries(items).map(([id,item])=>`<button data-sheet="${id}" aria-current="${id===current}">${item.name}${id==='queue'?`<small>${item.rows.filter(r=>r.includes('검수 필요')).length}</small>`:''}</button>`).join('')}</section>`).join('');
+ $('table').innerHTML=`<thead><tr>${s.columns.map(c=>`<th scope="col">${c}</th>`).join('')}<th scope="col">변경</th></tr></thead><tbody>${rows.length?rows.map(row=>`<tr tabindex="0" data-row="${safe(row[0])}" class="${row[0]===selected?'active':''}">${row.slice(1).map(value=>`<td>${/검수|활동 중|현 멤버|예시 반영 완료/.test(value)?`<span class="tag ${/검수/.test(value)?'warn':'ok'}">${safe(value)}</span>`:safe(value)||'<span class="muted">—</span>'}</td>`).join('')}<td>${drafts.has(rowKey(current,row[0]))?'<span class="tag warn">초안</span>':'—'}</td></tr>`).join(''):`<tr><td colspan="${s.columns.length+1}">조건에 맞는 행이 없습니다.</td></tr>`}</tbody>`;
+ $('foot').textContent=`${rows.length} / ${liveRows().length}행 · 첫 열 고정`;updateSummary();
+ const row=rows.find(item=>item[0]===selected);
+ if(!row){$('detail').innerHTML='<p class="sub">행을 선택하면 상세 정보가 표시됩니다.</p>';return}
+ const key=rowKey(current,row[0]),source=drafts.get(key)?.source??evidence.get(key)??'';
+ $('detail').innerHTML=`<span class="tag">${safe(row[0])}</span><h2>${safe(row[1])||'새 행'}</h2><p class="sub">${safe(s.name)} · 행 상세</p><form class="detail" id="editor"><div class="pair">${s.columns.map((name,i)=>s.edit?`<label>${name}<input name="field${i}" value="${safe(row[i+1])}" ${i===0?'required':''}></label>`:`<dl><dt>${name}</dt><dd>${safe(row[i+1])||'—'}</dd></dl>`).join('')}</div>${s.edit?`<label>출처 URL<input type="url" name="source" value="${safe(source)}" placeholder="https://"></label><p class="sub note">${source?'출처 URL 입력됨':'출처 미입력'}</p><button type="submit">초안 저장</button>`:''}</form>`;
+ if(s.edit)$('editor').onsubmit=event=>{event.preventDefault();const form=new FormData(event.currentTarget);queue([row[0],...s.columns.map((_,i)=>form.get(`field${i}`).trim())],form.get('source').trim())};
+}
+$('nav').onclick=event=>{const button=event.target.closest('[data-sheet]');if(!button)return;current=button.dataset.sheet;selected=sheets[current].rows[0]?.[0];$('query').value='';$('filter').value='all';$('feedback').textContent='';render()};
+function selectRow(event){const row=event.target.closest('[data-row]');if(!row)return;selected=row.dataset.row;render();if(event.type==='keydown')$('editor')?.querySelector('input')?.focus()}
+$('table').onclick=selectRow;$('table').onkeydown=event=>{if(event.key==='Enter')selectRow(event)};
+$('query').oninput=render;$('filter').onchange=render;
+$('add').onclick=()=>{selected=`new-${++serial}`;$('query').value='';$('filter').value='all';queue([selected,...sheets[current].columns.map((_,i)=>i===0?'새 항목':'')],'');$('editor').querySelector('input').select()};
+$('review').onclick=()=>{
+ $('diff').innerHTML=drafts.size?[...drafts.values()].map(({sheet,row,previous,source,oldSource})=>{const s=sheets[sheet];const fields=s.columns.flatMap((name,i)=>row[i+1]===(previous?.[i+1]??'')?[]:[`${name} · ${safe(previous?.[i+1])||'—'} → ${safe(row[i+1])||'—'}`]);if(source!==oldSource)fields.push(`출처 · ${safe(oldSource)||'—'} → ${safe(source)||'—'}`);return `<li><b>${s.name} · ${safe(row[1])}</b><br>${fields.join('<br>')}</li>`}).join(''):'<li>저장된 초안이 없습니다.</li>';
+ $('publish').disabled=!drafts.size;$('changes').showModal();
+};
+$('close').onclick=()=>$('changes').close();
+$('publish').onclick=()=>{
+ const names=new Set();const count=drafts.size;
+ for(const [key,{sheet,row,source}] of drafts){const s=sheets[sheet],index=s.rows.findIndex(item=>item[0]===row[0]);if(index===-1)s.rows.push(row);else s.rows[index]=row;evidence.set(key,source);names.add(s.name)}
+ sheets.history.rows.unshift([`deploy-${++serial}`,[...names].join(', '),String(count),new Intl.DateTimeFormat('ko-KR',{dateStyle:'short',timeStyle:'short',timeZone:'Asia/Seoul'}).format(new Date()),'예시 반영 완료']);drafts.clear();$('changes').close();$('feedback').textContent=`${count}행의 예시 배포를 완료했습니다. 변경·배포 이력에서 확인할 수 있습니다.`;render();
+};
+render();
+</script>
+</html>

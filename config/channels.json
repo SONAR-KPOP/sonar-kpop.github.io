@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "studio-choom",
+    "platform": "youtube",
+    "handle": "@STUDIOCHOOM",
+    "name": "STUDIO CHOOM",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "externalType": "song",
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@STUDIOCHOOM"
+    },
+    "expectedChannelNames": [
+      "STUDIO CHOOM"
+    ]
+  },
+  {
+    "id": "1thek",
+    "platform": "youtube",
+    "handle": "@1theK",
+    "name": "1theK",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@1theK"
+    },
+    "expectedChannelNames": [
+      "1theK"
+    ]
+  },
+  {
+    "id": "dingo-music",
+    "platform": "youtube",
+    "name": "Dingo Music",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "song",
+    "expectedChannelNames": [
+      "dingo music"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@dingomusic"
+    },
+    "handle": "@dingomusic",
+    "collectionPages": 4,
+    "programs": [
+      {
+        "id": "killing-voice",
+        "name": "킬링보이스",
+        "titlePattern": "killing\\s*voice|\\ud0ac\\ub9c1\\ubcf4\\uc774\\uc2a4",
+        "externalType": "song"
+      }
+    ],
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@dingomusic"
+    }
+  },
+  {
+    "id": "kbs-coolfm",
+    "platform": "youtube",
+    "name": "KBS CoolFM",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "radio",
+    "expectedChannelNames": [
+      "KBS CoolFM"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@KBS_CoolFM"
+    },
+    "handle": "@KBS_CoolFM",
+    "collectionPages": 4,
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@KBS_CoolFM"
+    }
+  },
+  {
+    "id": "its-live",
+    "platform": "youtube",
+    "name": "it's Live",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "song",
+    "expectedChannelNames": [
+      "its Live"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@itsLiveOfficial"
+    },
+    "handle": "@itsLiveOfficial",
+    "collectionPages": 4,
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@itsLiveOfficial"
+    }
+  },
+  {
+    "id": "mmtg",
+    "platform": "youtube",
+    "name": "MMTG",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "MMTG"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCUyfkq9e9ZfPzxOW5WQ9rzQ"
+    },
+    "platformId": "UCUyfkq9e9ZfPzxOW5WQ9rzQ",
+    "collectionPages": 4,
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCUyfkq9e9ZfPzxOW5WQ9rzQ"
+    }
+  },
+  {
+    "id": "m2",
+    "platform": "youtube",
+    "handle": "@MnetM2",
+    "name": "M2",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "M2"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@MnetM2",
+      "basis": "Publisher channel; API title identity must match before collection"
+    },
+    "programs": [
+      {
+        "id": "relay-dance",
+        "name": "릴레이댄스",
+        "titlePattern": "relay dance|\\ub9b4\\ub808\\uc774\\ub304\\uc2a4|\\ub9b4\\ub304",
+        "externalType": "song"
+      },
+      {
+        "id": "tingle-interview",
+        "name": "팅글인터뷰",
+        "titlePattern": "tingle interview|\\ud305\\uae00\\uc778\\ud130\\ubdf0",
+        "externalType": "interview"
+      },
+      {
+        "id": "la-deja-vu",
+        "name": "LA, Deja Vu",
+        "titlePattern": "LA,?\\s*Deja\\s*Vu",
+        "externalType": "variety"
+      }
+    ],
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@MnetM2"
+    }
+  },
+  {
+    "id": "kbs-kpop",
+    "seedVideoIds": [
+      "LP_DUhyq73o",
+      "ES2nx_3-EC8"
+    ],
+    "platform": "youtube",
+    "handle": "@KBSKpop",
+    "name": "KBS Kpop",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "KBS Kpop"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@KBSKpop",
+      "basis": "Publisher channel; API title identity must match before collection"
+    },
+    "programs": [
+      {
+        "id": "lee-mujin-service",
+        "name": "리무진서비스",
+        "titlePattern": "\\ub9ac\\ubb34\\uc9c4\\uc11c\\ube44\\uc2a4|lee\\s*mujin\\s*service",
+        "externalType": "song"
+      },
+      {
+        "id": "idol-1n2d",
+        "name": "돌박이일",
+        "titlePattern": "\\ub3cc\\ubc15\\uc774\\uc77c|idol.?1n2d",
+        "externalType": "variety"
+      },
+      {
+        "id": "pink-cabinet",
+        "name": "핑크캐비닛",
+        "titlePattern": "\\ud551\\ud06c\\s*\\uce90\\ube44[\\ub2db\\ub137]|pink\\s*cabinet",
+        "externalType": "interview"
+      }
+    ],
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@KBSKpop"
+    }
+  },
+  {
+    "id": "mbc-radio",
+    "seedVideoIds": [
+      "AOOK60Yvtgc"
+    ],
+    "platform": "youtube",
+    "handle": "@radiombc",
+    "name": "MBC Radio",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "MBC",
+      "Mhz"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@radiombc",
+      "basis": "Publisher channel; API title identity must match before collection"
+    },
+    "externalType": "radio",
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@radiombc"
+    }
+  },
+  {
+    "id": "arirang-radio",
+    "platform": "youtube",
+    "handle": "@arirangradio",
+    "name": "Arirang Radio",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "Arirang Radio"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.arirang.com/radio/vod/view/?board=773&id=134235&sort=Latest",
+      "basis": "Publisher identifies legacy Music180Arirang radio channel; current channel identity is checked by API title before use."
+    },
+    "externalType": "radio",
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.arirang.com/radio/vod/view/?board=773&id=134235&sort=Latest"
+    }
+  },
+  {
+    "id": "1thek-originals",
+    "platform": "youtube",
+    "handle": "@1theKOriginals",
+    "name": "1theK Originals",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "1theK"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@1theKOriginals",
+      "basis": "Publisher channel; API title identity must match before collection"
+    },
+    "programs": [
+      {
+        "id": "gap-crush",
+        "name": "내돌의 온도차",
+        "titlePattern": "gap\\s*crush|\\ub0b4\\ub3cc\\uc758\\s*\\uc628\\ub3c4\\ucc28",
+        "externalType": "song"
+      },
+      {
+        "id": "idol-silence",
+        "name": "돌들의 침묵",
+        "titlePattern": "\\ub3cc\\ub4e4\\uc758\\s*\\uce68\\ubb35",
+        "externalType": "variety"
+      },
+      {
+        "id": "idol-backstage",
+        "name": "아이돌 백스테이지",
+        "titlePattern": "idol\\s*backstage|\\uc544\\uc774\\ub3cc\\s*\\ubc31\\uc2a4\\ud14c\\uc774\\uc9c0",
+        "externalType": "variety"
+      }
+    ],
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@1theKOriginals"
+    }
+  },
+  {
+    "id": "teo",
+    "platform": "youtube",
+    "handle": "@TEO_universe",
+    "name": "TEO",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "expectedChannelNames": [
+      "TEO"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@TEO_universe",
+      "basis": "Publisher channel; API title identity must match before collection"
+    },
+    "externalType": "variety",
+    "programs": [
+      {
+        "id": "salon-drip",
+        "name": "살롱드립",
+        "titlePattern": "salon\\s*drip|\\uc0b4\\ub871\\ub4dc\\ub9bd",
+        "externalType": "variety"
+      }
+    ],
+    "archivePages": 2,
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@TEO_universe"
+    }
+  },
+  {
+    "id": "workman",
+    "platform": "youtube",
+    "handle": "@workman",
+    "name": "Workman",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "archivePages": 2,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "Workman"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@workman"
+    },
+    "programs": [
+      {
+        "id": "workdol",
+        "name": "워크돌",
+        "titlePattern": "\\uc6cc\\ud06c\\ub3cc|workdol",
+        "externalType": "variety",
+        "cast": [
+          {
+            "memberId": "nmixx-haewon",
+            "titleAliases": [
+              "해원",
+              "오해원",
+              "HAEWON"
+            ],
+            "evidenceUrl": "https://www.youtube.com/watch?v=HImR7CR_zs0"
+          },
+          {
+            "memberId": "billlie-tsuki",
+            "titleAliases": [
+              "츠키",
+              "TSUKI"
+            ],
+            "evidenceUrl": "https://www.youtube.com/watch?v=HImR7CR_zs0"
+          }
+        ]
+      }
+    ],
+    "seedVideoIds": [
+      "HImR7CR_zs0"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@workman"
+    }
+  },
+  {
+    "id": "wassup-man",
+    "platform": "youtube",
+    "handle": "@WassupMan",
+    "name": "Wassup Man",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 4,
+    "archivePages": 2,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "Wassup Man"
+    ],
+    "verification": {
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@WassupMan"
+    },
+    "programs": [
+      {
+        "id": "wassup-man",
+        "name": "와썹맨",
+        "titlePattern": ".+",
+        "externalType": "variety"
+      }
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@WassupMan"
+    }
+  },
+  {
+    "id": "mbc-kpop",
+    "platform": "youtube",
+    "name": "MBCkpop",
+    "handle": "@MBCkpop",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "song",
+    "expectedChannelNames": [
+      "MBCkpop",
+      "MBCkpop"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@MBCkpop",
+      "basis": "Original broadcaster music-show channel; fan/reupload/gossip channels excluded."
+    },
+    "programs": [
+      {
+        "id": "vplus-music-core",
+        "name": "V+음악중심",
+        "titlePattern": "V\\+\\s*(?:\\uc74c\\uc545\\uc911\\uc2ec|Music\\s*Core)|\\ube0c\\uc774\\ud50c\\ub7ec\\uc2a4\\s*\\uc74c\\uc545\\uc911\\uc2ec",
+        "externalType": "variety"
+      }
+    ]
+  },
+  {
+    "id": "sbs-kpop",
+    "platform": "youtube",
+    "name": "SBSKPOP X INKIGAYO",
+    "handle": "@SBSKPOP",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "song",
+    "expectedChannelNames": [
+      "SBSKPOP",
+      "SBSKPOP X INKIGAYO",
+      "스브스케이팝"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@SBSKPOP",
+      "basis": "Original broadcaster music-show channel; fan/reupload/gossip channels excluded."
+    }
+  },
+  {
+    "id": "mnet-kpop",
+    "platform": "youtube",
+    "name": "Mnet K-POP",
+    "handle": "@Mnet",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "externalType": "song",
+    "expectedChannelNames": [
+      "Mnet K-POP",
+      "Mnet K-POP"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@Mnet",
+      "basis": "Original broadcaster music-show channel; fan/reupload/gossip channels excluded."
+    }
+  },
+  {
+    "id": "pixid",
+    "name": "Pixid",
+    "platform": "youtube",
+    "platformId": "UCOOKj-kWvrsK8CDfHZTw9lw",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "variety",
+    "programs": [
+      {
+        "id": "favorite-favorite",
+        "name": "최애의 최애",
+        "titlePattern": "최애의\\s*최애",
+        "externalType": "variety"
+      }
+    ],
+    "expectedChannelNames": [
+      "Pixid"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@Pixid",
+      "basis": "Original program publisher reviewed; no fan edits, reuploads or gossip aggregation."
+    },
+    "seedVideoIds": [
+      "cwXXitGUvl8"
+    ]
+  },
+  {
+    "id": "youngji-box",
+    "name": "차린건 쥐뿔도 없지만",
+    "platform": "youtube",
+    "platformId": "UChdqwmHLPoL3UJmm9Fw-LsA",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "variety",
+    "programs": [
+      {
+        "id": "youngji-box",
+        "name": "차린건 쥐뿔도 없지만",
+        "titlePattern": "\\ucc28\\ub9b0\\uac74\\s*\\uc950\\ubfd4|\\ucc28\\uc950\\ubfd4",
+        "externalType": "variety",
+        "cast": [
+          {
+            "memberId": "nmixx-haewon",
+            "titleAliases": [
+              "해원"
+            ],
+            "evidenceUrl": "https://www.youtube.com/watch?v=25zr0KrKpEQ"
+          }
+        ]
+      }
+    ],
+    "expectedChannelNames": [
+      "차린건 쥐뿔도 없지만"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UChdqwmHLPoL3UJmm9Fw-LsA",
+      "basis": "Original program publisher reviewed; no fan edits, reuploads or gossip aggregation."
+    },
+    "seedVideoIds": [
+      "25zr0KrKpEQ"
+    ]
+  },
+  {
+    "id": "kode",
+    "name": "KODE 코드",
+    "platform": "youtube",
+    "platformId": "UCn_T9wIiqniX99nxdLw_0OQ",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "interview",
+    "programs": [
+      {
+        "id": "cellphone-kode",
+        "name": "셀폰KODE",
+        "titlePattern": "셀폰\\s*KODE|cellphone\\s*KODE",
+        "externalType": "interview"
+      },
+      {
+        "id": "self-on-kode",
+        "name": "셀폰KODE / SELF-ON",
+        "titlePattern": "self[ -]?on|셀폰코드",
+        "externalType": "interview"
+      }
+    ],
+    "expectedChannelNames": [
+      "KODE 코드",
+      "KODE"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@findyourkode",
+      "basis": "Original program publisher reviewed; no fan edits, reuploads or gossip aggregation."
+    }
+  },
+  {
+    "id": "lghnh-tv",
+    "name": "LG생활건강 TV",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "other",
+    "expectedChannelNames": [
+      "LG생활건강 TV",
+      "LG생활건강TV"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "brand",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.lghnh.com/m/index.jsp",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "platformId": "UC60e4j7LVEFzLSSgt2DZTZg"
+  },
+  {
+    "id": "lgcare-ad",
+    "name": "LGCAREAD",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "ad",
+    "expectedChannelNames": [
+      "LGCAREAD"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "brand",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.lghnh.com/m/index.jsp",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "handle": "@LGCAREAD"
+  },
+  {
+    "id": "lotte-chilsung",
+    "name": "롯데칠성 LOTTE CHILSUNG",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "ad",
+    "expectedChannelNames": [
+      "롯데칠성 LOTTE CHILSUNG",
+      "롯데칠성"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "brand",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://company.lottechilsung.co.kr/kor/product/liquor/contentsid/598/index.do",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "handle": "@lotte7star"
+  },
+  {
+    "id": "chilsung-label",
+    "name": "칠성레이블",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "칠성레이블",
+      "Chilsung Label",
+      "칠성 레이블"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "brand",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@chilsung_label",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "handle": "@chilsung_label",
+    "programs": [
+      {
+        "id": "chilsung-school",
+        "name": "칠성스쿨",
+        "titlePattern": "칠성\\s*스쿨",
+        "externalType": "variety"
+      },
+      {
+        "id": "sai-live",
+        "name": "사이Live",
+        "titlePattern": "사이\\s*live|사이라이브",
+        "externalType": "song"
+      },
+      {
+        "id": "milky-boys",
+        "name": "밀키보이즈",
+        "titlePattern": "밀키\\s*보이즈",
+        "externalType": "variety"
+      }
+    ]
+  },
+  {
+    "id": "bae-ten",
+    "name": "BaeSungJae's TEN",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": false,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "radio",
+    "expectedChannelNames": [
+      "BaeSungJae's TEN",
+      "배성재의 텐"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "program",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@Bae_ten",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "handle": "@Bae_ten",
+    "programs": [
+      {
+        "id": "bae-ten",
+        "name": "배성재의 텐",
+        "titlePattern": "배성재의\\s*텐|배텐|BaeSungJae",
+        "externalType": "radio"
+      }
+    ],
+    "seedVideoIds": [
+      "gtK6kSDYlgI",
+      "4W_lrGeb3XQ"
+    ],
+    "catalogExcluded": true,
+    "excludedReason": "User excluded 코빨간배춘기; use CHZZK when available, otherwise the approved 난아메리카노 program partner."
+  },
+  {
+    "id": "dony-untitled",
+    "name": "정형돈의 제목없음TV",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "interview",
+    "expectedChannelNames": [
+      "정형돈의 제목없음TV",
+      "정형돈의 제목없음"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "creator",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.igoodgn.com/default/customer/sub1.php?com_board_basic=read_form&com_board_id=1&com_board_idx=20",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "handle": "@dony_untitled"
+  },
+  {
+    "id": "chimchakman",
+    "name": "침착맨",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "침착맨"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "creator",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCUj6rrhMTR9pipbAWBAMvUQ",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "platformId": "UCUj6rrhMTR9pipbAWBAMvUQ"
+  },
+  {
+    "id": "kto-tv",
+    "name": "한국관광공사TV",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "variety",
+    "expectedChannelNames": [
+      "한국관광공사TV",
+      "한국관광공사 TV"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "public-institution",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UC2MDW7cjUSt7_Q2F7Cg2Iaw",
+      "basis": "Reviewed original publisher; retain only artist-attributed records, never fan edits, reuploads or gossip aggregation."
+    },
+    "platformId": "UC2MDW7cjUSt7_Q2F7Cg2Iaw"
+  },
+  {
+    "id": "hyeri-club",
+    "name": "혜리",
+    "platform": "youtube",
+    "handle": "@IamLeeHyeri",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "interview",
+    "expectedChannelNames": [
+      "혜리"
+    ],
+    "seedVideoIds": [
+      "dNbenev4WWg"
+    ],
+    "programs": [
+      {
+        "id": "hyeri-club",
+        "name": "혤스클럽",
+        "titlePattern": "혤.?s?\\s*club|혤스클럽",
+        "externalType": "interview"
+      }
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "creator",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@IamLeeHyeri",
+      "basis": "Original publisher; artist guest episode reviewed separately."
+    }
+  },
+  {
+    "id": "bdns",
+    "name": "빠더너스 BDNS",
+    "platform": "youtube",
+    "handle": "@BDNS",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "interview",
+    "expectedChannelNames": [
+      "빠더너스 BDNS"
+    ],
+    "seedVideoIds": [
+      "dNSAuAwHu_U"
+    ],
+    "programs": [
+      {
+        "id": "bdns",
+        "name": "오지 않는 당신을 기다리며",
+        "titlePattern": "오지\\s*않는\\s*당신|forever\\s*waiting",
+        "externalType": "interview"
+      }
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "creator",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/@BDNS",
+      "basis": "Original publisher; artist guest episode reviewed separately."
+    }
+  },
+  {
+    "id": "halmyungsoo",
+    "name": "할명수",
+    "platform": "youtube",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 1,
+    "externalType": "interview",
+    "expectedChannelNames": [
+      "할명수"
+    ],
+    "seedVideoIds": [
+      "kUdGKBOI49o"
+    ],
+    "programs": [
+      {
+        "id": "halmyungsoo",
+        "name": "할명수",
+        "titlePattern": "할명수|halmyungsoo",
+        "externalType": "interview"
+      }
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "production",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCmbGE7Y2ov7pTBuUrkXgtTQ",
+      "basis": "Original publisher; artist guest episode reviewed separately."
+    },
+    "platformId": "UCmbGE7Y2ov7pTBuUrkXgtTQ"
+  },
+  {
+    "id": "the-kpop",
+    "name": "THE K-POP",
+    "platform": "youtube",
+    "platformId": "UCoRXPcv8XK5fAplLbk9PTww",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "expectedChannelNames": [
+      "THE K-POP"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-08",
+      "evidenceUrl": "https://www.youtube.com/channel/UCoRXPcv8XK5fAplLbk9PTww"
+    }
+  },
+  {
+    "id": "allthekpop",
+    "name": "ALL THE K-POP",
+    "platform": "youtube",
+    "handle": "@ALLTHEKPOP",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "expectedChannelNames": [
+      "ALL THE K-POP"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-08",
+      "evidenceUrl": "https://www.youtube.com/allthekpop"
+    }
+  },
+  {
+    "id": "ena-kpopup",
+    "name": "ENA K POP UP CHART SHOW",
+    "platform": "youtube",
+    "platformId": "UCFpfKdO4MMSc9ZoMjk2Tikg",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "expectedChannelNames": [
+      "ENA K POP UP CHART SHOW",
+      "케이팝업 차트쇼",
+      "K POP UP CHART SHOW"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-08",
+      "evidenceUrl": "https://www.youtube.com/channel/UCFpfKdO4MMSc9ZoMjk2Tikg"
+    }
+  },
+  {
+    "id": "arirang-kpop",
+    "name": "Arirang TV",
+    "platform": "youtube",
+    "handle": "@arirang",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "expectedChannelNames": [
+      "Arirang TV"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-08",
+      "evidenceUrl": "https://www.youtube.com/user/arirang"
+    }
+  },
+  {
+    "id": "kfn-wimun",
+    "name": "위날 we nal",
+    "platform": "youtube",
+    "platformId": "UCO983fjpWNwfFO9qSN6a2WA",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "expectedChannelNames": [
+      "위날 we nal",
+      "위날",
+      "KFN"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "broadcaster",
+      "checkedAt": "2026-11-08",
+      "evidenceUrl": "https://www.youtube.com/watch?v=JYS9I-SDnoQ"
+    }
+  },
+  {
+    "id": "bae-ten-americano",
+    "name": "난아메리카노 [배성재의 텐]",
+    "platform": "youtube",
+    "platformId": "UC5AvCi0P9NtXsdLfzzfXgJw",
+    "handle": "@im_americano",
+    "official": false,
+    "groupIds": [],
+    "collectionEnabled": true,
+    "collectionPages": 2,
+    "archivePages": 2,
+    "externalType": "radio",
+    "expectedChannelNames": [
+      "난아메리카노",
+      "im_americano"
+    ],
+    "publisherReview": {
+      "status": "approved",
+      "kind": "program",
+      "checkedAt": "2026-11-16",
+      "evidenceUrl": "https://www.youtube.com/channel/UC5AvCi0P9NtXsdLfzzfXgJw",
+      "basis": "User-requested program partner channel. Public channel description identifies it as the official partner for 배성재의 텐. Include artist-attributed original program uploads only.",
+      "sources": [
+        "https://www.youtube.com/@im_americano/about",
+        "https://programs.sbs.co.kr/radio/ten/main"
+      ]
+    },
+    "programs": [
+      {
+        "id": "bae-ten",
+        "name": "배성재의 텐",
+        "titlePattern": "배성재의\\s*텐|배텐|BaeSungJae|마피아\\s*게임",
+        "externalType": "radio"
+      }
+    ]
+  }
+]

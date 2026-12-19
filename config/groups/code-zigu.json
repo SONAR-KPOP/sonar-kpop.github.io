@@ -1,0 +1,55 @@
+{
+  "id": "code-zigu",
+  "name": "CODE ZiGU",
+  "aliases": [
+    "CODE ZiGU",
+    "코드지구"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "code-zigu-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "code-zigu"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCAFduvkBVGsCcDS7s0HJnHA",
+      "name": "CODE ZiGU",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/code-zigu-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@CODEZiGU_official",
+          "https://kprofiles.com/code-zigu-members-profile/",
+          "https://kpop.fandom.com/wiki/CODE_ZiGU"
+        ]
+      },
+      "handle": "@CODEZiGU_official",
+      "expectedHandles": [
+        "@CODEZiGU_official"
+      ],
+      "expectedChannelNames": [
+        "CODE ZiGU"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "gg-f33c9e2b6559a089",
+  "name": "블라블라",
+  "nameKo": "블라블라",
+  "nameEn": null,
+  "aliases": [
+    "블라블라"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2017,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-11-22",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2017-11-22",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-f33c9e2b6559a089",
+      "channelUrl": "https://www.youtube.com/channel/UClWPh0P7Fqg2x78Si1uZ_LQ",
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "난다TV",
+      "channelId": "UClWPh0P7Fqg2x78Si1uZ_LQ",
+      "lastCheckedAt": "2026-11-15T17:12:02.892720Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-44426ceed3f9bd84",
+      "name": "#",
+      "sourceDocumentTitle": "http://www.fab.co.kr/",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%9D%BC%EB%B8%94%EB%9D%BC",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "minzy",
+  "name": "공민지",
+  "aliases": [
+    "공민지",
+    "MINZY",
+    "민지"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2017,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "minzy-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "minzy"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCRvzFS75A4NtZvhRQAd2u0A",
+      "name": "MINZY TV",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "member_personal",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.wikidata.org/wiki/Q483842",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCRvzFS75A4NtZvhRQAd2u0A",
+          "https://www.wikidata.org/wiki/Q483842"
+        ]
+      },
+      "handle": "@MINZYTV",
+      "expectedHandles": [
+        "@MINZYTV"
+      ],
+      "expectedChannelNames": [
+        "MINZY TV"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "2ne1"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "2ne1-minzy"
+  ],
+  "ambiguousAliases": [
+    "민지"
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1994-01-18",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1994-01-18",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "서울특별시 마포구 상수동",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-b60dfbf7d05dbd6a",
+        "name": "MZ엔터테인먼트 (총괄이사)",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "yg-entertainment",
+        "name": "YG Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-a4417f327e36dd26",
+        "name": "뮤직웍스",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "백석대학교",
+        "schoolType": "대학",
+        "educationStatus": "졸업",
+        "details": "신학과 · 학사",
+        "evidenceUrls": [
+          "https://www.igoodnews.net/news/articleView.html?idxno=57428"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "백석대학교 기독교학부",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "신학 · 학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B3%B5%EB%AF%BC%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "신수중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B3%B5%EB%AF%BC%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "광주대성초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B3%B5%EB%AF%BC%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울서강초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EA%B3%B5%EB%AF%BC%EC%A7%80"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2009-05-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2017-04-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2009-05-17",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2017-04-17",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-b60dfbf7d05dbd6a",
+      "name": "MZ엔터테인먼트 (총괄이사)",
+      "sourceDocumentTitle": "MZ엔터테인먼트 (총괄이사)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "yg-entertainment",
+      "name": "YG Entertainment",
+      "sourceDocumentTitle": "YG엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-a4417f327e36dd26",
+      "name": "뮤직웍스",
+      "sourceDocumentTitle": "뮤직웍스",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EA%B3%B5%EB%AF%BC%EC%A7%80"
+  ]
+}

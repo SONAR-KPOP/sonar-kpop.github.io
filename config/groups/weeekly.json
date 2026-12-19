@@ -1,0 +1,1592 @@
+{
+  "id": "weeekly",
+  "name": "Weeekly",
+  "aliases": [
+    "Weeekly",
+    "위클리"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "weeekly-lunedi",
+      "groupId": "weeekly",
+      "name": "루네디",
+      "aliases": [
+        "루네디",
+        "LUNEDI",
+        "먼데이",
+        "MONDAY"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-05-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김지민 (金智敏, Kim Jimin)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/LUNEDI",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "강원도 속초시 (現 강원특별자치도 속초시 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2002-05-10",
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "김지민 (金智敏, Kim Jimin)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "강원도 속초시 (現 강원특별자치도 속초시 )",
+      "agencyHistory": [
+        {
+          "agencyId": "ist-entertainment",
+          "name": "IST Entertainment",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/LUNEDI",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "청명고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/LUNEDI"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙기독중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/LUNEDI"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "중앙기독초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/LUNEDI"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-635154c0cc55",
+      "groupId": "weeekly",
+      "name": "이수진",
+      "aliases": [
+        "이수진"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-12-12",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 영등포구 여의도동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2001-12-12",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 영등포구 여의도동",
+      "educationHistory": [
+        {
+          "schoolName": "영파여자고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동국대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "연극학부",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "잠실중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울잠실초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%88%98%EC%A7%84%282001%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-898ddc778d04",
+      "groupId": "weeekly",
+      "name": "박소은",
+      "aliases": [
+        "박소은"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-10-26",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "광주광역시 광산구 신창동 (現 전남광주통합특별시 광산구 신창동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2002-10-26",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "광주광역시 광산구 신창동 (現 전남광주통합특별시 광산구 신창동 )",
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "광주진흥중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "봉은중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "수문초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%B0%95%EC%86%8C%EC%9D%80%282002%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-dc36adb3b0ca",
+      "groupId": "weeekly",
+      "name": "이재희",
+      "aliases": [
+        "이재희"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2004-03-18",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 고양시 일산구 대화동 (現 경기도 고양시 일산서구 대화동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2004-03-18",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 고양시 일산구 대화동 (現 경기도 고양시 일산서구 대화동 )",
+      "educationHistory": [
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "연극영화과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동국대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "연극학부 24학번",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "대송중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "대화초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%9D%B4%EC%9E%AC%ED%9D%AC%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-0a2f9dd400ad",
+      "groupId": "weeekly",
+      "name": "지한",
+      "aliases": [
+        "지한"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2004-07-12",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 구로구 신도림동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2004-07-12",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 구로구 신도림동",
+      "educationHistory": [
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "뮤지컬과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동덕여자대학교 공연예술대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "휴학 · 공연예술학부 방송연예전공",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "안양부흥중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "안양중앙초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%95%9C%EC%A7%80%ED%9A%A8%282004%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-7e85d73348ed",
+      "groupId": "weeekly",
+      "name": "조아",
+      "aliases": [
+        "조아"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "last-known",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "membershipCandidate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "groupId": "weeekly",
+              "status": "current",
+              "sourceUrl": "https://namu.wiki/w/Weeekly",
+              "sourceCheckedAt": "2026-11-16",
+              "asOf": "2026-08-29",
+              "verificationStatus": "namuwiki_collected",
+              "startDate": null,
+              "endDate": null
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2005-05-31",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 서대문구 연희동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "membershipCandidate": {
+        "groupId": "weeekly",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "sourceCheckedAt": "2026-11-16",
+        "asOf": "2026-08-29",
+        "verificationStatus": "namuwiki_collected",
+        "startDate": null,
+        "endDate": null
+      },
+      "profileSources": {
+        "membershipCandidate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDate": "2005-05-31",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 서대문구 연희동",
+      "educationHistory": [
+        {
+          "schoolName": "압구정고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한양대학교사범대학부속중학교",
+          "schoolType": "대학",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성균관대학교 예술대학",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "연기예술학 24",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "백현중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "경기초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A1%B0%ED%98%9C%EC%9B%90%282005%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "weeekly-member-745e6ea18e73",
+      "groupId": "weeekly",
+      "name": "신지윤",
+      "aliases": [
+        "신지윤"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "weeekly",
+          "status": "former",
+          "sourceUrl": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20220601/k-pop-idol-jiyoon-leaves-girl-group-weeekly-due-to-anxiety-disorder",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-03-02",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "신지윤 (申智阭, Shin Jiyoon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 성남시 분당구 서현동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2002-03-02",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%8B%A0%EC%A7%80%EC%9C%A4",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "신지윤 (申智阭, Shin Jiyoon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 성남시 분당구 서현동",
+      "educationHistory": [
+        {
+          "schoolName": "수내고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%A0%EC%A7%80%EC%9C%A4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "동아방송예술대학교",
+          "schoolType": "대학",
+          "educationStatus": "졸업",
+          "details": "K-POP과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%A0%EC%A7%80%EC%9C%A4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "양영중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%A0%EC%A7%80%EC%9C%A4"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서당초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%8B%A0%EC%A7%80%EC%9C%A4"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "weeekly-official",
+      "platform": "youtube",
+      "name": "Weeekly 위클리",
+      "official": true,
+      "groupIds": [
+        "weeekly"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "Weeekly",
+        "위클리",
+        "Weeekly 위클리"
+      ],
+      "platformId": "UC5rp2rDRSpyKNj-QLytC-tw",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UC5rp2rDRSpyKNj-QLytC-tw",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UC5rp2rDRSpyKNj-QLytC-tw",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q65046002",
+          "https://kprofiles.com/weeekly-members-profile/",
+          "https://kpop.fandom.com/wiki/Weeekly",
+          "https://www.melon.com/artist/detail.htm?artistId=2399776"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.melon.com/artist/detail.htm?artistId=2399776",
+          "basis": "Artist music service official link and matching YouTube channel"
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@Weeekly",
+      "expectedHandles": [
+        "@Weeekly"
+      ]
+    },
+    {
+      "id": "weeekly-dump-youtube-d84cde82",
+      "platform": "youtube",
+      "name": "Weeekly Official Global Channel",
+      "official": true,
+      "groupIds": [
+        "weeekly"
+      ],
+      "platformId": "UChYAFrUI0UG__3N5HxJ_iQg",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/Weeekly",
+        "sources": [
+          "https://namu.wiki/w/Weeekly",
+          "https://www.youtube.com/channel/UChYAFrUI0UG__3N5HxJ_iQg"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "Weeekly Official Global Channel"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "memberRoster": {
+    "current": [
+      "이수진",
+      "먼데이",
+      "박소은",
+      "이재희",
+      "지한",
+      "조아"
+    ],
+    "former": [
+      "신지윤"
+    ],
+    "evidenceUrl": "https://www.koreajoongangdaily.com/entertainment/girl-group-weeekly-leaves-agency-ist-entertainment/12403158",
+    "checkedAt": "2026-11-08",
+    "formerEvidenceUrl": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20220601/k-pop-idol-jiyoon-leaves-girl-group-weeekly-due-to-anxiety-disorder",
+    "lineup": "last",
+    "entrySources": [
+      {
+        "memberId": "weeekly-member-635154c0cc55",
+        "name": "이수진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-lunedi",
+        "name": "먼데이",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-member-898ddc778d04",
+        "name": "박소은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-member-dc36adb3b0ca",
+        "name": "이재희",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-member-0a2f9dd400ad",
+        "name": "지한",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-member-7e85d73348ed",
+        "name": "조아",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "weeekly-member-745e6ea18e73",
+        "name": "신지윤",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2020,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-06-30",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Weeekly",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-06-30",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/Weeekly",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/Weeekly",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/Weeekly"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "ist-entertainment",
+      "name": "IST Entertainment",
+      "sourceDocumentTitle": "IST엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2020-06-30",
+      "endDate": "2025-02-26",
+      "sourceUrl": "https://namu.wiki/w/Weeekly",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

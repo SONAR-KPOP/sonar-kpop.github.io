@@ -1,0 +1,1856 @@
+{
+  "id": "twice",
+  "name": "TWICE",
+  "aliases": [
+    "TWICE",
+    "트와이스"
+  ],
+  "gender": "girl",
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "tw-nayeon",
+      "groupId": "twice",
+      "name": "나연",
+      "aliases": [
+        "NAYEON",
+        "나연"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "NAYEON",
+      "birthDate": "1995-09-22",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1995-09-22",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "임나연 (林娜璉, Lim Nayeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강동구 명일동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "임나연 (林娜璉, Lim Nayeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 강동구 명일동",
+      "agencyHistory": [
+        {
+          "agencyId": "jyp-entertainment",
+          "name": "JYP Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EB%82%98%EC%97%B0",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "강동고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%82%98%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "압구정고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%82%98%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "건국대학교 예술디자인대학",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "휴학 · 영상영화학 14",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%82%98%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성덕여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%82%98%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울명원초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%82%98%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-jeongyeon",
+      "groupId": "twice",
+      "name": "정연",
+      "aliases": [
+        "JEONGYEON",
+        "정연"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "JEONGYEON",
+      "birthDate": "1996-11-01",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-11-01",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "유정연 (兪定延, Yoo Jeongyeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%95%EC%97%B0",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 수원시 장안구 정자동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "유정연 (兪定延, Yoo Jeongyeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 수원시 장안구 정자동",
+      "educationHistory": [
+        {
+          "schoolName": "압구정고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%95%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "이목중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%95%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "정자초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%95%EC%97%B0"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-momo",
+      "groupId": "twice",
+      "name": "모모",
+      "aliases": [
+        "MOMO",
+        "모모"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "MOMO",
+      "birthDate": "1996-11-09",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-11-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "平 井 もも (히라이 모모, Hirai Momo)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AA%A8%EB%AA%A8%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "교토부 츠즈키군 타나베초 (現 교토부 교타나베시 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "平 井 もも (히라이 모모, Hirai Momo)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "교토부 츠즈키군 타나베초 (現 교토부 교타나베시 )",
+      "educationHistory": [
+        {
+          "schoolName": "일본 고등학교졸업정도인정시험",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "합격",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%AA%A8%EB%AA%A8%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "교타나베시립타나베중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%AA%A8%EB%AA%A8%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "교타나베시립타나베소학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%AA%A8%EB%AA%A8%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-sana",
+      "groupId": "twice",
+      "name": "사나",
+      "aliases": [
+        "SANA",
+        "사나"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "SANA",
+      "birthDate": "1996-12-29",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-12-29",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "湊 﨑 紗 夏  (미나토자키 사나, Minatozaki Sana)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%82%AC%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "오사카부 오사카시 덴노지구",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "湊 﨑 紗 夏  (미나토자키 사나, Minatozaki Sana)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "오사카부 오사카시 덴노지구",
+      "educationHistory": [
+        {
+          "schoolName": "일본 고등학교졸업정도인정시험",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "합격",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%82%AC%EB%82%98%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "오사카시립유히가오카중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%82%AC%EB%82%98%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "오사카시립고죠소학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%82%AC%EB%82%98%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-jihyo",
+      "groupId": "twice",
+      "name": "지효",
+      "aliases": [
+        "JIHYO",
+        "지효"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "JIHYO",
+      "birthDate": "1997-02-01",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1997-02-01",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "박지효 (朴志效, Park Jihyo)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 구리시 수택동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "박지효 (朴志效, Park Jihyo)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 구리시 수택동",
+      "agencyHistory": [
+        {
+          "agencyId": "jyp-entertainment",
+          "name": "JYP Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%ED%9A%A8",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%ED%9A%A8"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "자양중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%ED%9A%A8"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "수택초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%ED%9A%A8"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "백문초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%ED%9A%A8"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울동자초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%ED%9A%A8"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-mina",
+      "groupId": "twice",
+      "name": "미나",
+      "aliases": [
+        "MINA",
+        "미나"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "MINA",
+      "birthDate": "1997-03-24",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1997-03-24",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "名 井 南 (묘이 미나, Myoi Mina)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%AF%B8%EB%82%98%28TWICE%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "텍사스주 샌안토니오",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "名 井 南 (묘이 미나, Myoi Mina)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "텍사스주 샌안토니오",
+      "educationHistory": [
+        {
+          "schoolName": "효고현립니시노미야코후고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%AF%B8%EB%82%98%28TWICE%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-dahyun",
+      "groupId": "twice",
+      "name": "다현",
+      "aliases": [
+        "DAHYUN",
+        "다현"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "DAHYUN",
+      "birthDate": "1998-05-28",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1998-05-28",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김다현 (金多賢, Kim Dahyun)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%8B%A4%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 성남시 중원구 은행동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "김다현 (金多賢, Kim Dahyun)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 성남시 중원구 은행동",
+      "educationHistory": [
+        {
+          "schoolName": "돌마고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%8B%A4%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%8B%A4%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "은행중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%8B%A4%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성남은행초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%8B%A4%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-chaeyoung",
+      "groupId": "twice",
+      "name": "채영",
+      "aliases": [
+        "CHAEYOUNG",
+        "채영"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "CHAEYOUNG",
+      "birthDate": "1999-04-23",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1999-04-23",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "손채영 (孫綵瑛, Son Chaeyoung)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강동구 둔촌동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "손채영 (孫綵瑛, Son Chaeyoung)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 강동구 둔촌동",
+      "agencyHistory": [
+        {
+          "agencyId": "jyp-entertainment",
+          "name": "JYP Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%B1%84%EC%98%81",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "광문고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B1%84%EC%98%81"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B1%84%EC%98%81"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "상일여자중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B1%84%EC%98%81"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울상일초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B1%84%EC%98%81"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "tw-tzuyu",
+      "groupId": "twice",
+      "name": "쯔위",
+      "aliases": [
+        "TZUYU",
+        "쯔위"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "twice",
+          "status": "current",
+          "sourceUrl": "https://twice.jype.com/Default/Profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "TZUYU",
+      "birthDate": "1999-06-14",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://twice.jype.com/profile",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1999-06-14",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "周 子 瑜  (저우쯔위, Chou Tzu-yü)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "TW"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "타이완성 타이난시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "周 子 瑜  (저우쯔위, Chou Tzu-yü)"
+      },
+      "nationalities": [
+        "TW"
+      ],
+      "birthPlace": "타이완성 타이난시",
+      "agencyHistory": [
+        {
+          "agencyId": "jyp-entertainment",
+          "name": "JYP Entertainment",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%AF%94%EC%9C%84",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "한국한성화교중고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴 · 중등부",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%AF%94%EC%9C%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%AF%94%EC%9C%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "미겔 데 세르반테스 유럽 대학교",
+          "schoolType": "대학원",
+          "educationStatus": null,
+          "details": "응용심리학 · 석사",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%AF%94%EC%9C%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "타이난시부흥중학교",
+          "schoolType": "중학교",
+          "educationStatus": null,
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%AF%94%EC%9C%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "타이난시부흥초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%AF%94%EC%9C%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "tw-official",
+      "platform": "youtube",
+      "handle": "@TWICE",
+      "name": "TWICE",
+      "official": true,
+      "groupIds": [
+        "twice"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "TWICE",
+        "트와이스"
+      ],
+      "platformId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+      "verificationStatus": "VERIFIED",
+      "expectedHandles": [
+        "@TWICE"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCzgxx_DM2Dcb9Y1spb9mUJA",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q20645861",
+          "https://kprofiles.com/twice-members-profile/",
+          "https://kpop.fandom.com/wiki/TWICE"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-08",
+          "evidenceUrl": "https://www.youtube.com/channel/UCzgxx_DM2Dcb9Y1spb9mUJA",
+          "supportingEvidenceUrl": "https://twice.jype.com/",
+          "basis": "Dedicated artist YouTube identity cross-checked with its official artist site."
+        }
+      },
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true
+    },
+    {
+      "id": "tw-japan-official",
+      "platform": "youtube",
+      "name": "TWICE JAPAN OFFICIAL YouTube Channel",
+      "official": true,
+      "groupIds": [
+        "twice"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": false,
+      "platformId": "UCCRb6nYKaT8tzLA8CwDdUtw",
+      "expectedChannelNames": [
+        "TWICE JAPAN",
+        "TWICE JAPAN OFFICIAL YouTube Channel"
+      ],
+      "verificationStatus": "VERIFIED",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpopdiscover.com/ja/official-links/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; retained documented source review plus current identity.",
+        "sources": [
+          "https://www.youtube.com/channel/UCCRb6nYKaT8tzLA8CwDdUtw",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q20645861",
+          "https://kprofiles.com/twice-members-profile/",
+          "https://kpop.fandom.com/wiki/TWICE",
+          "https://www.twicejapan.com/"
+        ],
+        "previousReview": {
+          "evidenceUrl": "https://www.twicejapan.com/",
+          "checkedAt": "2026-11-14",
+          "basis": "Official TWICE Japan site directly links this dedicated YouTube channel ID."
+        }
+      },
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "handle": "@twicejapan_official",
+      "expectedHandles": [
+        "@twicejapan_official"
+      ]
+    }
+  ],
+  "debutYear": 2015,
+  "memberRoster": {
+    "current": [
+      "나연",
+      "정연",
+      "모모",
+      "사나",
+      "지효",
+      "미나",
+      "다현",
+      "채영",
+      "쯔위"
+    ],
+    "former": [],
+    "evidenceUrl": "https://twice.jype.com/Default/Profile",
+    "entrySources": [
+      {
+        "memberId": "tw-nayeon",
+        "name": "나연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-jeongyeon",
+        "name": "정연",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-momo",
+        "name": "모모",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-sana",
+        "name": "사나",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-jihyo",
+        "name": "지효",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-mina",
+        "name": "미나",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-dahyun",
+        "name": "다현",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-chaeyoung",
+        "name": "채영",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "tw-tzuyu",
+        "name": "쯔위",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "agencyHistory": [
+    {
+      "agencyId": "jyp-entertainment",
+      "name": "JYP Entertainment",
+      "status": "current",
+      "sourceUrl": "https://www.jype.com/Artist",
+      "sourceType": "official-artist-roster",
+      "verificationStatus": "VERIFIED",
+      "checkedAt": "2026-11-15",
+      "evidence": [
+        {
+          "sourceUrl": "https://namu.wiki/w/TWICE",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "role": "agency"
+    },
+    {
+      "agencyId": "jyp-entertainment",
+      "name": "JYP Entertainment",
+      "sourceDocumentTitle": "JYP엔터테인먼트",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/TWICE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-45ec4d1f026dc273",
+      "name": "워너 뮤직 재팬",
+      "sourceDocumentTitle": "워너 뮤직 재팬",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/TWICE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-8d0baa547994adeb",
+      "name": "리퍼블릭 레코드",
+      "sourceDocumentTitle": "리퍼블릭 레코드",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/TWICE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2015,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-10-14",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "sourceUrl": "https://namu.wiki/w/TWICE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-10-20",
+        "verificationStatus": "conflict_detected",
+        "existingValue": "2015-10-14"
+      }
+    ]
+  },
+  "debutDate": "2015-10-14",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/TWICE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/TWICE"
+  ]
+}

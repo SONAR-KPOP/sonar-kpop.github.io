@@ -1,0 +1,53 @@
+{
+  "id": "8turn",
+  "name": "8TURN",
+  "aliases": [
+    "8TURN",
+    "에잇턴"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "8turn-official",
+      "platform": "youtube",
+      "name": "8TURN",
+      "official": true,
+      "groupIds": [
+        "8turn"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "8TURN",
+        "8TURN",
+        "에잇턴"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://weverse.io/8turn/highlight",
+        "basis": "Official artist community / publisher link or artist-owned YouTube identity reviewed; runtime channel-name validation required."
+      },
+      "handle": "@8TURN.official"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/8turn",
+      "evidenceUrl": "https://weverse.io/8turn/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}
+

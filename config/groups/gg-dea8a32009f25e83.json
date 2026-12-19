@@ -1,0 +1,83 @@
+{
+  "id": "gg-dea8a32009f25e83",
+  "name": "에이코어",
+  "nameKo": "에이코어",
+  "nameEn": null,
+  "aliases": [
+    "에이코어"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2014,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-07-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2014-07-29",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-dea8a32009f25e83",
+      "channelUrl": "https://www.youtube.com/user/DooRepublic",
+      "sourceUrl": "https://namu.wiki/w/%EC%97%90%EC%9D%B4%EC%BD%94%EC%96%B4",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "A KOR",
+      "channelId": "UC2J970DnJrMPjyJMeVBJBbA",
+      "lastCheckedAt": "2026-11-15T17:12:04.723223Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ]
+}

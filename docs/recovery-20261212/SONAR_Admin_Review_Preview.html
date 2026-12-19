@@ -1,0 +1,113 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SONAR 관리자 · 통합 검수 UI</title>
+<style>
+:root{color-scheme:dark;--bg:#11171f;--panel:#19222d;--line:#354453;--text:#edf4fb;--muted:#aabccd;--mint:#87e9c6;--warn:#ffd090}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:14px/1.5 'Segoe UI','Malgun Gothic',sans-serif}header{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);gap:10px}.logo{color:var(--mint);font-size:21px;letter-spacing:.13em;font-weight:800;margin-right:12px}main{padding:22px;max-width:1650px;margin:auto}nav,.tools,.detailnav{display:flex;gap:8px;flex-wrap:wrap}nav{border-bottom:1px solid var(--line);margin-bottom:18px;padding-bottom:10px}button,input,select,textarea{font:inherit;color:inherit;background:#202c39;border:1px solid var(--line);border-radius:6px;padding:7px 10px}button{cursor:pointer}button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:#244139;color:var(--mint);border-color:#407c6a}.primary{background:var(--mint);color:#102b21;font-weight:700}.hint{color:var(--muted)}h1{margin:0;font-size:25px}p{margin:4px 0 13px}.tools{padding:10px 0;align-items:center}.tools input{min-width:160px}.tools fieldset{display:flex;gap:8px;flex-wrap:wrap;border:1px solid var(--line);border-radius:6px;padding:2px 8px 6px;margin:0}.tools legend{font-size:11px;color:var(--muted)}input[type=checkbox]{accent-color:#79d9b5}.grid{overflow:auto;border:1px solid var(--line);border-radius:9px;background:var(--panel);max-height:58vh}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:13px}th,td{padding:10px 10px;text-align:left;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}th{background:#263543;position:sticky;top:0;z-index:2;font-size:12px}td:first-child,th:first-child{position:sticky;left:0;background:#263543}td:first-child{z-index:1}th:first-child{z-index:3}td button{font-size:12px;padding:3px 6px}.warn{color:var(--warn);background:#3f3123}.ok{color:var(--mint)}.selected td{background:#223a37}aside{margin-top:15px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:13px}aside h2{margin:0 0 8px;font-size:17px}aside .grid{margin-top:10px;max-height:45vh}.count{margin:8px 0;color:var(--muted)}dialog{width:min(700px,94vw);background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:18px}dialog::backdrop{background:#000a}dialog h2{margin:0 0 6px}dialog label{display:grid;gap:4px;margin:9px 0}dialog textarea{width:100%;min-height:180px}.actions{display:flex;justify-content:flex-end;gap:7px;margin-top:12px}#status{color:var(--mint);min-height:21px}a{color:var(--mint)}@media(max-width:650px){main{padding:12px}header{padding:12px}nav,.tools{gap:5px}}
+</style></head><body><header><div><span class="logo">SONAR</span><strong>데이터 관리자</strong></div><span class="hint">가상 데이터 · UI 예시</span></header><main>
+<nav id="nav" aria-label="데이터 시트"></nav><h1 id="title"></h1><p class="hint" id="description"></p><div class="tools" id="tools"></div><div class="grid"><table id="table"></table></div><div class="count" id="count"></div><aside id="detail" hidden></aside><p role="status" id="status"></p></main>
+<dialog id="dialog"><h2 id="dialogTitle"></h2><form id="dialogForm"></form></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const people=[
+ {id:'P001',name:'하린',en:'',legal:'이하린',native:'이하린',legalEn:'',birth:'2001-05-19',nationality:'KR',debut:'2024-06-18',solo:'2025-02-14'},
+ {id:'P002',name:'미오',en:'MIO',legal:'사토 미오',native:'佐藤美緒',legalEn:'Mio Sato',birth:'2003-04',nationality:'JP',debut:'2024-06-18'},
+ {id:'P003',name:'',alias:'기존 명단 표기',en:'',legal:'',native:'',legalEn:'',birth:'',nationality:'',debut:''},
+ {id:'P004',name:'시온',en:'SION',legal:'윤시온',native:'윤시온',legalEn:'Yun Sion',birth:'2000-12-16',nationality:'KR',debut:'2025-08-08'}];
+const groups=[{id:'G001',name:'루미나',en:'LUMINA',type:'그룹',debut:'2024-06-18',parent:''},{id:'G002',name:'프리즘',en:'PRISM',type:'공식 유닛',debut:'2025-08-08',parent:'G001'}];
+const memberships=[{id:'M001',person:'P001',group:'G001',state:'전 멤버',join:'2024-06-18',leave:''},{id:'M002',person:'P001',group:'G002',state:'현 멤버',join:'2025-08-08',leave:''},{id:'M003',person:'P002',group:'G001',state:'현 멤버',join:'2024-06-18',leave:''},{id:'M004',person:'P003',group:'G002',state:'현 멤버',join:'2025-08-08',leave:''},{id:'M005',person:'P004',group:'G002',state:'현 멤버',join:'2025-08-08',leave:''}];
+const schools=[{id:'E001',person:'P001',level:'고등학교',name:'D고',entry:'입학',state:''},{id:'E002',person:'P001',level:'고등학교',name:'C고',entry:'입학',state:'전출'},{id:'E003',person:'P002',level:'고교 검정고시',name:'고졸 검정고시',entry:'응시',state:'합격'},{id:'E004',person:'P004',level:'대학교',name:'예시대',entry:'편입',state:'재학'}];
+const agencies=[{id:'A001',person:'P001',name:'X엔터',role:'매니지먼트',state:'현재'},{id:'A002',person:'P001',name:'Y뮤직',role:'레이블',state:'현재'},{id:'A003',person:'P002',name:'X엔터',role:'매니지먼트',state:'현재'}];
+const channels=[{id:'C001',group:'G001',name:'LUMINA Official',platform:'YouTube',role:'전용 공식',confidence:'확인',health:'정상',coverage:'완전',date:'2026-12-09',source:'https://example.com/lumina/official',uploads:8},{id:'C002',group:'G001',name:'X Entertainment',platform:'YouTube',role:'공용 공식',confidence:'확인',health:'정상',coverage:'부분',date:'2026-12-09',source:'https://example.com/agency/official'},{id:'C003',group:'G002',name:'PRISM LIVE',platform:'CHZZK',role:'전용 후보',confidence:'검수 필요',health:'미확인',coverage:'미수집',date:'',source:''}];
+const videos=[{id:'V001',name:'LUMINA — Signal MV',group:'G001',channel:'C001',date:'2026-12-05',type:'Music'},{id:'V002',name:'PRISM 라이브 무대',group:'G002',channel:'',date:'2026-12-03',type:'External'}];
+const tracks=[{id:'T001',name:'Signal',group:'G001',person:'P001',role:'작사',date:'2026-12-05'}];
+const tabs={people:['인물','여러 인물의 이름, 날짜, 학력 누락을 같은 표에서 검수합니다.'],groups:['그룹','그룹·유닛과 연결 인물, 공식 채널 현황을 확인합니다.'],content:['콘텐츠','영상·채널·음원과 출처를 관리합니다.'],analysis:['분석','분석에 반영된 값과 보류 사유를 원본 데이터와 함께 확인합니다.']};
+const profile=[['name','활동명'],['en','영문 활동명'],['legal','한글 본명·음차'],['native','자국어 본명'],['legalEn','영문 본명'],['birth','생년월일'],['nationality','국적'],['debut','첫 데뷔일'],['solo','솔로 데뷔일'],['death','사망일']];
+const fields={en:'영문 활동명',legal:'한글 본명·음차',birth:'생년월일',leave:'탈퇴일',school:'학적 상태'};
+let tab='people',sub='채널',open=null,part='그룹·유닛',query='',missing=false,unverified=false,ageScope=null;
+const picked=new Set(),filters=new Set(),evidence=new Map();
+const groupName=id=>groups.find(g=>g.id===id)?.name||'—';
+const personName=p=>p.name||`${groupName(memberships.find(m=>m.person===p.id)?.group)} · ${p.alias||p.id}`;
+const cells=(row,cols)=>cols.map(([field])=>esc(row[field])||'—');
+const chip=(value,warn=false)=>`<span class="${warn?'warn':'ok'}">${esc(value)}</span>`;
+const button=(label,action,id='',field='',warn=false)=>`<button type="button" data-action="${action}" data-id="${esc(id)}" data-field="${esc(field)}"${warn?' class="warn"':''}>${esc(label)}</button>`;
+function table(headers,rows){return `<thead><tr>${headers.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.length?rows.map(row=>`<tr>${row.map(c=>`<td>${c}</td>`).join('')}</tr>`).join(''):`<tr><td colspan="${headers.length}">표시할 행이 없습니다.</td></tr>`}</tbody>`}
+const search=(...values)=>values.some(v=>String(v??'').toLowerCase().includes(query.toLowerCase()));
+const related=(rows,id)=>rows.filter(r=>r.person===id);
+const rowGaps=p=>[...profile.filter(([key])=>!p[key]&&!['solo','death'].includes(key)).map(([field,label])=>({owner:p,field,label})),...related(memberships,p.id).filter(m=>m.state==='전 멤버'&&!m.leave).map(owner=>({owner,field:'leave',label:'탈퇴일'})),...related(schools,p.id).filter(s=>!s.state).map(owner=>({owner,field:'school',label:'학적 상태'}))];
+const selectedGaps=p=>rowGaps(p).filter(g=>!filters.size||filters.has(g.field));
+const usable=c=>c.role==='전용 공식'&&c.confidence==='확인'&&c.health==='정상'&&c.coverage==='완전';
+function render(){
+ $('nav').innerHTML=Object.entries(tabs).map(([id,[name]])=>`<button data-action="tab" data-id="${id}" aria-pressed="${tab===id}">${name}</button>`).join('');
+ [$('title').textContent,$('description').textContent]=tabs[tab];
+ $('tools').innerHTML=`<input id="search" type="search" aria-label="이름·그룹 검색" placeholder="이름·그룹·ID 검색" value="${esc(query)}">`+(tab==='people'?`<label><input id="missing" type="checkbox" ${missing?'checked':''}> 누락 인물만</label><fieldset><legend>검수 항목</legend>${Object.entries(fields).map(([id,label])=>`<label><input type="checkbox" data-filter="${id}" ${filters.has(id)?'checked':''}> ${label}</label>`).join('')}</fieldset>${button('선택 항목 조사 요청 복사','copy')}`:tab==='content'?['채널','영상','음원'].map(value=>`<button data-action="sub" data-id="${value}" aria-pressed="${sub===value}">${value}</button>`).join('')+(sub==='채널'?`<label><input id="unverified" type="checkbox" ${unverified?'checked':''}> 검수·재확인 대상만</label>`:''):'');
+ let rows=[],headers=[];
+ if(tab==='people'){
+  headers=['선택','활동명',...profile.slice(1).map(([,label])=>label),'그룹·유닛','합류일','탈퇴일','소속사','학력','누락'];
+  rows=people.filter(p=>ageScope?memberships.some(m=>m.group===ageScope&&m.person===p.id&&m.state==='현 멤버')&&!/^\d{4}-\d{2}-\d{2}$/.test(p.birth||''):search(personName(p),p.id,p.en,p.legal,...related(memberships,p.id).map(m=>groupName(m.group)))&&(!(missing||filters.size)||selectedGaps(p).length)).map(p=>{
+   const ms=related(memberships,p.id),last=ms.find(m=>m.state==='전 멤버'),first=ms[0],school=related(schools,p.id)[0],gap=selectedGaps(p).length;
+   return [`<input type="checkbox" aria-label="${esc(personName(p))} 선택" data-pick="${p.id}" ${picked.has(p.id)?'checked':''}>`,button(personName(p),'profile',p.id,'name',!p.name),...profile.slice(1).map(([key])=>button(p[key]||(['solo','death'].includes(key)?'—':'미확인'),'edit',p.id,key,!p[key]&&!['solo','death'].includes(key))),button(ms.map(m=>groupName(m.group)).join(' · ')||'—','profile',p.id,'그룹·유닛'),first?button(`${groupName(first.group)} · ${first.join||'미확인'}`,'record',first.id,'join',!first.join):'—',last?button(`${groupName(last.group)} · ${last.leave||'미확인'}`,'record',last.id,'leave',!last.leave):'해당 없음',button(`${related(agencies,p.id).length}건`,'profile',p.id,'소속사'),school?button(`${school.name} · ${school.state||'상태 미확인'}`,'record',school.id,'state',!school.state):button('—','profile',p.id,'학력'),String(gap)];
+  });
+ }else if(tab==='groups'){
+  headers=['그룹·유닛','groupID','영문명','유형','원그룹','그룹 데뷔일','멤버 이력','채널'];
+  rows=groups.filter(g=>search(g.name,g.en,g.id)).map(g=>[esc(g.name),g.id,g.en,g.type,groupName(g.parent),g.debut,String(memberships.filter(m=>m.group===g.id).length),button(`${channels.filter(c=>c.group===g.id).length}건`,'channels',g.id)]);
+ }else if(tab==='content'&&sub==='채널'){
+  headers=['채널명','대상','플랫폼','채널 유형','공식성 검증','접근 상태','30일 수집 범위','최근 확인일','공식 업로드 분석','근거'];
+  rows=channels.filter(c=>search(c.name,c.id,groupName(c.group))&&(!unverified||!usable(c))).map(c=>[button(c.name,'channel',c.id),groupName(c.group),c.platform,c.role,chip(c.confidence,c.confidence!=='확인'),chip(c.health,c.health!=='정상'),chip(c.coverage,c.coverage!=='완전'),c.date||'미확인',chip(usable(c)?'반영':'보류',!usable(c)),c.source?`<a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">근거 예시</a>`:'—']);
+ }else if(tab==='content'){
+  headers=sub==='영상'?['영상','대상','분류','게시일']:['음원','대상','참여 인물','역할','발매일'];
+  rows=(sub==='영상'?videos:tracks).filter(r=>search(r.name,r.id,groupName(r.group))).map(r=>sub==='영상'?[r.name,groupName(r.group),r.type,r.date]:[r.name,groupName(r.group),personName(people.find(p=>p.id===r.person)),r.role,r.date]);
+ }else{
+  headers=['아티스트','지표','값','기준일','반영 여부·사유','근거 데이터'];
+  rows=groups.filter(g=>search(g.name,g.id)).flatMap(g=>{
+   const current=memberships.filter(m=>m.group===g.id&&m.state==='현 멤버'),known=current.filter(m=>/^\d{4}-\d{2}-\d{2}$/.test(people.find(p=>p.id===m.person)?.birth||''));
+   const avg=known.length/current.length>=.7?(known.reduce((sum,m)=>sum+(Date.UTC(2026,11,9)-Date.parse(people.find(p=>p.id===m.person).birth))/31557600000,0)/known.length).toFixed(1):'—';
+   const own=channels.find(c=>c.group===g.id&&usable(c));
+   return [[g.name,'평균 연령',avg,'2026-12-09',`${known.length}/${current.length}명 생년월일 확인`,button('멤버 값 확인','age',g.id)],[g.name,'30일 공식 업로드',own?String(own.uploads):'—','2026-12-09',own?'반영 · 공식 전용 채널 완전':'보류 · 공식 채널 수집 범위 미확인',button('채널 근거 보기','channels',g.id)]];
+  });
+ }
+ $('table').innerHTML=table(headers,rows);$('count').textContent=`${rows.length}행 표시${picked.size?` · ${picked.size}명 선택`:''}`;renderDetail();
+}
+function renderDetail(){
+ $('detail').hidden=!open;if(!open)return;
+ const p=people.find(p=>p.id===open);if(!p){$('detail').hidden=true;return}
+ const config={'그룹·유닛':[memberships,[['join','합류일'],['leave','탈퇴일']]],'소속사':[agencies,[['name','소속사'],['role','역할'],['state','상태']]],'학력':[schools,[['name','학교·시험'],['entry','입학 구분'],['state','학적 상태']]]};
+ const [source,cols]=config[part],initial=part==='그룹·유닛'?['그룹·유닛','멤버 상태']:part==='학력'?['학력 단계']:[];
+ const details=related(source,p.id).map(r=>[...(part==='그룹·유닛'?[groupName(r.group),r.state]:part==='학력'?[r.level]:[]),...cols.map(([key])=>key==='leave'&&r.state==='현 멤버'?'해당 없음':button(r[key]||'미확인','edit',r.id,key,!r[key]))]);
+ $('detail').innerHTML=`<h2>${esc(personName(p))} · ${p.id}</h2><div class="detailnav">${Object.keys(config).map(kind=>`<button data-action="part" data-id="${kind}" aria-pressed="${part===kind}">${kind} ${related(config[kind][0],p.id).length}</button>`).join('')}</div><div class="grid"><table>${table([...initial,...cols.map(([,label])=>label)],details)}</table></div>`;
+}
+function edit(id,field){
+ const row=[...people,...memberships,...schools,...agencies].find(r=>r.id===id);if(!row)return;
+ const label=Object.fromEntries(profile)[field]||({join:'합류일',leave:'탈퇴일',state:'상태',role:'역할'}[field]||field);
+ $('dialogTitle').textContent=`${id} · ${label}`;$('dialogForm').innerHTML=`<label>값<input name="value" value="${esc(row[field])}"></label><label>근거 URL<input type="url" name="source" value="${esc(evidence.get(`${id}/${field}`))}"></label><div class="actions"><button type="button" data-action="close">닫기</button><button class="primary">예시 값 저장</button></div>`;
+ $('dialogForm').onsubmit=event=>{event.preventDefault();const data=new FormData(event.currentTarget);row[field]=data.get('value').trim();evidence.set(`${id}/${field}`,data.get('source').trim());$('dialog').close();$('status').textContent='예시 값이 화면에 반영되었습니다.';render()};$('dialog').showModal();
+}
+function textDialog(title,text){$('dialogTitle').textContent=title;$('dialogForm').innerHTML=`<textarea readonly aria-label="${esc(title)}">${esc(text)}</textarea><div class="actions"><button type="button" data-action="close">닫기</button><button type="button" class="primary" data-action="clipboard">내용 복사</button></div>`;$('dialogForm').onsubmit=e=>e.preventDefault();$('dialog').showModal()}
+function editChannel(c){
+ const choices={role:['채널 유형','전용 공식','공용 공식','전용 후보','외부 채널'],confidence:['공식성 검증','확인','검수 필요','근거 부족'],health:['접근 상태','정상','미확인','접근 오류'],coverage:['30일 수집 범위','완전','부분','미수집']};
+ $('dialogTitle').textContent=`${c.name} · 채널 검수`;
+ $('dialogForm').innerHTML=Object.entries(choices).map(([key,[label,...values]])=>`<label>${label}<select name="${key}">${values.map(value=>`<option${value===c[key]?' selected':''}>${value}</option>`).join('')}</select></label>`).join('')+`<label>최근 확인일<input type="date" name="date" value="${esc(c.date)}"></label><label>공식 확인 근거 URL<input type="url" name="source" value="${esc(c.source)}"></label><div class="actions"><button type="button" data-action="close">닫기</button><button class="primary">예시 검수 저장</button></div>`;
+ for(const key of ['health','coverage'])$('dialogForm').elements[key].disabled=true;
+ $('dialogForm').onsubmit=e=>{e.preventDefault();const values=new FormData(e.currentTarget);for(const key of ['role','confidence','date','source'])c[key]=values.get(key);$('dialog').close();$('status').textContent='예시 채널 검수 결과를 저장했습니다.';render()};
+ $('dialog').showModal();
+}
+document.addEventListener('click',event=>{
+ const b=event.target.closest('[data-action]');if(!b)return;const {action,id,field}=b.dataset;
+ if(action==='tab'){tab=id;open=null;query='';ageScope=null;render()}
+ if(action==='sub'){sub=id;render()}
+ if(action==='profile'){open=id;part=field&&field!=='name'?field:'그룹·유닛';render();$('detail').scrollIntoView({block:'nearest'})}
+ if(action==='part'){part=id;renderDetail()}
+ if(action==='edit')edit(id,field);
+ if(action==='record'){const m=memberships.find(r=>r.id===id),s=schools.find(r=>r.id===id);open=(m||s).person;part=m?'그룹·유닛':'학력';renderDetail();edit(id,field)}
+ if(action==='channels'){tab='content';sub='채널';query=groupName(id);open=null;render()}
+ if(action==='age'){tab='people';filters.clear();filters.add('birth');missing=true;query=groupName(id);ageScope=id;render()}
+ if(action==='channel')editChannel(channels.find(c=>c.id===id));
+ if(action==='copy'){
+  const rows=people.filter(p=>picked.has(p.id)).flatMap(p=>selectedGaps(p).map(({owner,label})=>[p.id,owner.group||related(memberships,p.id)[0]?.group||'',personName(p),owner.id,label,owner.name||''].join('\t')));
+  textDialog('ChatGPT 조사 요청',rows.length?`아래 SONAR 누락 항목을 확인해줘. 공식 공지·프로필을 우선하고 확인되지 않으면 미확인으로 남겨줘. personID와 이력 ID, 값, 출처 URL을 TSV로 반환해줘.\n\npersonID\tgroupID\t대상\t이력 ID\t확인할 항목\t검색 단서\n${rows.join('\n')}`:'누락 항목이 있는 인물을 선택하면 조사 요청이 생성됩니다.');
+ }
+ if(action==='close')$('dialog').close();
+ if(action==='clipboard'){const area=$('dialogForm').querySelector('textarea');area.select();navigator.clipboard?.writeText(area.value).then(()=>{b.textContent='복사 완료'}).catch(()=>{b.textContent='Ctrl+C로 복사'});if(!navigator.clipboard)b.textContent='Ctrl+C로 복사'}
+});
+document.addEventListener('input',e=>{if(e.target.id==='search'){ageScope=null;query=e.target.value;const cursor=e.target.selectionStart;render();$('search').focus();$('search').setSelectionRange(cursor,cursor)}});
+document.addEventListener('change',e=>{const {id,dataset,checked}=e.target;if(id==='missing'){ageScope=null;missing=checked}else if(id==='unverified')unverified=checked;else if(dataset.filter){ageScope=null;checked?filters.add(dataset.filter):filters.delete(dataset.filter)}else if(dataset.pick)checked?picked.add(dataset.pick):picked.delete(dataset.pick);else return;render()});
+render();
+</script></body></html>

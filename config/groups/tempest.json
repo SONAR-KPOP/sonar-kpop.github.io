@@ -1,0 +1,76 @@
+{
+  "id": "tempest",
+  "name": "TEMPEST",
+  "aliases": [
+    "TEMPEST",
+    "템페스트"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "tempest-official",
+      "platform": "youtube",
+      "platformId": "UCCViKQ1A1tXhIVKAVEazcaA",
+      "name": "TEMPEST",
+      "official": true,
+      "groupIds": [
+        "tempest"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "TEMPEST"
+      ],
+      "expectedHandles": [
+        "@TPSTOFFICIAL"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA",
+        "basis": "Welcome to TEMPEST (템페스트) OFFICIAL YOUTUBE CHANNEL!",
+        "sources": [
+          "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA",
+          "https://search.naver.com/search.naver?query=%ED%85%9C%ED%8E%98%EC%8A%A4%ED%8A%B8%20%EC%9D%B8%EB%AC%BC%EC%A0%95%EB%B3%B4"
+        ],
+        "reviewMethod": "organized-profile-links-and-direct-youtube-review"
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/tpst__official",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA"
+    },
+    {
+      "platform": "x",
+      "url": "https://twitter.com/TPST__official",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA"
+    },
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/tempest",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA"
+    },
+    {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@tpstofficial_",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCCViKQ1A1tXhIVKAVEazcaA"
+    }
+  ]
+}

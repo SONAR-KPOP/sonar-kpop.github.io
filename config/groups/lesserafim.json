@@ -1,0 +1,917 @@
+{
+  "id": "lesserafim",
+  "name": "LE SSERAFIM",
+  "aliases": [
+    "LE SSERAFIM",
+    "르세라핌"
+  ],
+  "gender": "girl",
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "lsf-sakura",
+      "groupId": "lesserafim",
+      "name": "사쿠라",
+      "aliases": [
+        "SAKURA",
+        "사쿠라"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "current",
+          "sourceUrl": "https://www.le-sserafim.jp/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "SAKURA",
+      "birthDate": "1998-03-19",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/SAKURA",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/SAKURA",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        }
+      }
+    },
+    {
+      "id": "lsf-chaewon",
+      "groupId": "lesserafim",
+      "name": "김채원",
+      "aliases": [
+        "KIM CHAEWON",
+        "김채원"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "current",
+          "sourceUrl": "https://www.le-sserafim.jp/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "KIM CHAEWON",
+      "birthDate": "2000-08-01",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/KIMCHAEWON",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/KIMCHAEWON",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        }
+      }
+    },
+    {
+      "id": "lsf-yunjin",
+      "groupId": "lesserafim",
+      "name": "허윤진",
+      "aliases": [
+        "HUH YUNJIN",
+        "허윤진"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "current",
+          "sourceUrl": "https://www.le-sserafim.jp/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "HUH YUNJIN",
+      "birthDate": "2001-10-08",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/HUHYUNJIN",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/HUHYUNJIN",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2001-10-08",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "Jennifer Yunjin Huh (제니퍼 윤진 허)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "US"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%97%88%EC%9C%A4%EC%A7%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 강남구 일원동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "Jennifer Yunjin Huh (제니퍼 윤진 허)"
+      },
+      "nationalities": [
+        "US"
+      ],
+      "birthPlace": "서울특별시 강남구 일원동",
+      "educationHistory": [
+        {
+          "schoolName": "Niskayuna High School",
+          "schoolType": "고등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%97%88%EC%9C%A4%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴 · 실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%97%88%EC%9C%A4%EC%A7%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "lsf-kazuha",
+      "groupId": "lesserafim",
+      "name": "카즈하",
+      "aliases": [
+        "KAZUHA",
+        "카즈하"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "current",
+          "sourceUrl": "https://www.le-sserafim.jp/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "KAZUHA",
+      "birthDate": "2003-08-09",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/KAZUHA",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/KAZUHA",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2003-08-09",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "中 村 一 葉 (나카무라 카즈하, Nakamura Kazuha)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "오사카부 오사카시",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "中 村 一 葉 (나카무라 카즈하, Nakamura Kazuha)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "오사카부 오사카시",
+      "educationHistory": [
+        {
+          "schoolName": "간사이대학 초등부",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "간사이대학 중등부",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "간사이대학 고등부",
+          "schoolType": "단계 미확인",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "Dutch National Ballet Academy",
+          "schoolType": "단계 미확인",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%B9%B4%EC%A6%88%ED%95%98%28LE%20SSERAFIM%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "lsf-eunchae",
+      "groupId": "lesserafim",
+      "name": "홍은채",
+      "aliases": [
+        "HONG EUNCHAE",
+        "홍은채"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "current",
+          "sourceUrl": "https://www.le-sserafim.jp/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "HONG EUNCHAE",
+      "birthDate": "2006-11-10",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/HONGEUNCHAE",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://www.le-sserafim.jp/profile/HONGEUNCHAE",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2006-11-10",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%99%8D%EC%9D%80%EC%B1%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 성동구 성수동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 성동구 성수동"
+    },
+    {
+      "id": "lesserafim-member-1337b1dbfc37",
+      "groupId": "lesserafim",
+      "name": "김가람",
+      "aliases": [
+        "김가람"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "lesserafim",
+          "status": "former",
+          "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/hybe-terminates-contract-with-le-sserafims-kim-garam/10738956",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2005-11-16",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 구로구 개봉동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "2005-11-16",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%9E%8C",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 구로구 개봉동",
+      "educationHistory": [
+        {
+          "schoolName": "서울공연예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": "졸업",
+          "details": "연극영화과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "건국대학교 예술디자인대학",
+          "schoolType": "대학",
+          "educationStatus": "재학",
+          "details": "매체연기학",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "경인중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울개봉초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "봉산초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "건국초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EA%B9%80%EA%B0%80%EB%9E%8C"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "lsf-official",
+      "platform": "youtube",
+      "handle": "@LESSERAFIM_official",
+      "name": "LE SSERAFIM",
+      "official": true,
+      "groupIds": [
+        "lesserafim"
+      ],
+      "collectionEnabled": true,
+      "platformId": "UCs-QBT4qkj_YiQw1ZntDO3g",
+      "verificationStatus": "VERIFIED",
+      "expectedHandles": [
+        "@LESSERAFIM_official"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCs-QBT4qkj_YiQw1ZntDO3g",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCs-QBT4qkj_YiQw1ZntDO3g",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q111381707",
+          "https://kpop.fandom.com/wiki/LE_SSERAFIM"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-08",
+          "evidenceUrl": "https://www.youtube.com/channel/UCs-QBT4qkj_YiQw1ZntDO3g",
+          "supportingEvidenceUrl": "https://www.le-sserafim.jp/",
+          "basis": "Dedicated artist YouTube identity cross-checked with its official artist site."
+        }
+      },
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedChannelNames": [
+        "LE SSERAFIM"
+      ]
+    }
+  ],
+  "debutYear": 2022,
+  "memberRoster": {
+    "current": [
+      "사쿠라",
+      "김채원",
+      "허윤진",
+      "카즈하",
+      "홍은채"
+    ],
+    "former": [
+      "김가람"
+    ],
+    "evidenceUrl": "https://www.le-sserafim.jp/profile",
+    "formerEvidenceUrl": "https://www.koreajoongangdaily.com/entertainment/hybe-terminates-contract-with-le-sserafims-kim-garam/10738956",
+    "entrySources": [
+      {
+        "memberId": "person-a669d6c62ed7fcb9",
+        "name": "김채원",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-57266ad2bdfa28a4",
+        "name": "사쿠라",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "lsf-yunjin",
+        "name": "허윤진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "lsf-kazuha",
+        "name": "카즈하",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "lsf-eunchae",
+        "name": "홍은채",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "lesserafim-member-1337b1dbfc37",
+        "name": "김가람",
+        "status": "former",
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2022,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2022-05-02",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2022-05-02",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/LE%20SSERAFIM"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "source-music",
+      "name": "SOURCE MUSIC",
+      "sourceDocumentTitle": "쏘스뮤직",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-15ce5a5ecbee53ef",
+      "name": "HYBE LABELS",
+      "sourceDocumentTitle": "HYBE LABELS",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-1355988f2cfd8fbd",
+      "name": "게펜 레코드",
+      "sourceDocumentTitle": "게펜 레코드",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-6faddf6db6eddf3d",
+      "name": "Virgin Music",
+      "sourceDocumentTitle": "유니버설 뮤직 재팬",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/LE%20SSERAFIM",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

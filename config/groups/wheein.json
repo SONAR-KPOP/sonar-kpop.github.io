@@ -1,0 +1,369 @@
+{
+  "id": "wheein",
+  "name": "휘인",
+  "aliases": [
+    "휘인",
+    "WHEEIN"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2018,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "wheein-official",
+      "platform": "youtube",
+      "platformId": "UCvA3GLZ5oAsG9Fa8C5qUB1A",
+      "name": "휘인 offwheecial",
+      "official": true,
+      "groupIds": [
+        "wheein"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "휘인 offwheecial"
+      ],
+      "expectedHandles": [
+        "@wheein_official"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpop.fandom.com/wiki/Whee_In",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A",
+          "https://kpop.fandom.com/wiki/Whee_In",
+          "https://weverse.io/wheein/notice/25127?hl=ko"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A",
+          "basis": "휘인 Whee In; linked official X and confirmed in artist Weverse channel migration notice.",
+          "sources": [
+            "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A",
+            "https://weverse.io/wheein/notice/25127?hl=ko"
+          ],
+          "reviewMethod": "organized-profile-links-and-direct-youtube-review"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "member_personal",
+      "isOfficialArtistChannel": false,
+      "handle": "@wheein_official"
+    },
+    {
+      "id": "wheein-official-vlog",
+      "platform": "youtube",
+      "platformId": "UCSV4MmWtCuMN5qIBtxw5zGA",
+      "name": "휘인더블랭크",
+      "official": true,
+      "groupIds": [
+        "wheein"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "휘인더블랭크"
+      ],
+      "expectedHandles": [
+        "@wheeinthe_blank"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kpop.fandom.com/wiki/Whee_In",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCSV4MmWtCuMN5qIBtxw5zGA",
+          "https://kpop.fandom.com/wiki/Whee_In",
+          "https://weverse.io/wheein/notice/25127?hl=ko"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCSV4MmWtCuMN5qIBtxw5zGA",
+          "basis": "나 진짜 재밌는 사람인데..ㅋ 나랑 놀래?; channel confirmed by artist Weverse channel migration notice.",
+          "sources": [
+            "https://www.youtube.com/channel/UCSV4MmWtCuMN5qIBtxw5zGA",
+            "https://weverse.io/wheein/notice/25127?hl=ko"
+          ],
+          "reviewMethod": "organized-profile-links-and-direct-youtube-review"
+        }
+      },
+      "verificationStatus": "SUPPORTED",
+      "channelType": "member_personal",
+      "isOfficialArtistChannel": false,
+      "handle": "@wheeinthe_blank"
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "verified",
+  "relatedGroupIds": [
+    "mamamoo"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "mamamoo-wheein"
+  ],
+  "officialLinks": [
+    {
+      "platform": "x",
+      "url": "https://x.com/WheeIn_0fficial",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A"
+    },
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/wheein",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/whee_inthemood/",
+      "checkedAt": "2026-11-06",
+      "evidenceUrl": "https://www.youtube.com/channel/UCvA3GLZ5oAsG9Fa8C5qUB1A"
+    }
+  ],
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1995-04-17",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1995-04-17",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthDatePrecision": "day",
+    "nationalities": [
+      "KR"
+    ],
+    "birthPlace": "전라북도 전주시 완산구 삼천동 (現 전북특별자치도 전주시 완산구 삼천동 )",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-4b27922b8aecf0c2",
+        "name": "위드어스엔터테인먼트",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "rbw",
+        "name": "RBW",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-78ee44003b660543",
+        "name": "THE L1VE LABEL",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "원광정보예술고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": "음악과",
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%9C%98%EC%9D%B8"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "전주성심여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%9C%98%EC%9D%B8"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "전주양지초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%9C%98%EC%9D%B8"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-01-09",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2018-04-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-01-09",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2018-04-17",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-4b27922b8aecf0c2",
+      "name": "위드어스엔터테인먼트",
+      "sourceDocumentTitle": "위드어스엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "rbw",
+      "name": "RBW",
+      "sourceDocumentTitle": "RBW",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-78ee44003b660543",
+      "name": "THE L1VE LABEL",
+      "sourceDocumentTitle": "THE L1VE LABEL",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%9C%98%EC%9D%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%9C%98%EC%9D%B8"
+  ]
+}

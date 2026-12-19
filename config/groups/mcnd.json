@@ -1,0 +1,61 @@
+{
+  "id": "mcnd",
+  "name": "MCND",
+  "aliases": [
+    "MCND",
+    "엠씨엔디"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "mcnd-official",
+      "platform": "youtube",
+      "platformId": "UCNC_wxtoMCuvRVQzpbHPaZw",
+      "name": "MCND",
+      "official": true,
+      "groupIds": [
+        "mcnd"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "MCND Official"
+      ],
+      "expectedHandles": [
+        "@MCNDOfficial"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCNC_wxtoMCuvRVQzpbHPaZw",
+        "channelDescription": "MCND 공식 유튜브 채널입니다.",
+        "originalUploadUrl": "https://www.youtube.com/watch?v=xAc4-FS-2cA",
+        "basis": "Direct channel and original-upload description review; dedicated artist uploads and official social identity cross-checked."
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified",
+  "officialLinks": [
+    {
+      "platform": "x",
+      "url": "https://twitter.com/McndOfficial_",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xAc4-FS-2cA",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "platform": "website",
+      "url": "https://mcnd.bstage.in/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xAc4-FS-2cA",
+      "checkedAt": "2026-11-06"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "loossemble",
+  "name": "Loossemble",
+  "aliases": [
+    "Loossemble",
+    "루셈블"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "loossemble-official",
+      "platform": "youtube",
+      "name": "Loossemble",
+      "official": true,
+      "groupIds": [
+        "loossemble"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "Loossemble",
+        "루셈블"
+      ],
+      "platformId": "UCbTzy8kj_6Kik_LFD1XyN5g",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCbTzy8kj_6Kik_LFD1XyN5g",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCbTzy8kj_6Kik_LFD1XyN5g",
+          "https://kpop.fandom.com/wiki/Loossemble"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCbTzy8kj_6Kik_LFD1XyN5g",
+          "basis": "Group official YouTube description and matching Korean identity; topic-only channel excluded"
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@Loossemble_official",
+      "expectedHandles": [
+        "@Loossemble_official"
+      ]
+    },
+    {
+      "id": "loossemble-dump-youtube-dca1b3ab",
+      "platform": "youtube",
+      "name": "루셈블어셈블 | LOOSSEMBLE ASSEMBLE",
+      "official": true,
+      "groupIds": [
+        "loossemble"
+      ],
+      "platformId": "UCv4PaE_IPM_wlO2mkrVBmGQ",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/Loossemble",
+        "sources": [
+          "https://namu.wiki/w/Loossemble",
+          "https://www.youtube.com/channel/UCv4PaE_IPM_wlO2mkrVBmGQ"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "루셈블어셈블 | LOOSSEMBLE ASSEMBLE"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "previousGroupIds": [
+    "loona"
+  ],
+  "careerEvidence": [
+    "https://en.wikipedia.org/wiki/Loona"
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2023,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2023-09-15",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2023-09-15",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/Loossemble",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/Loossemble",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/Loossemble"
+  ],
+  "memberRoster": {
+    "current": [
+      "현진",
+      "여진",
+      "비비",
+      "고원",
+      "혜주"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/Loossemble",
+    "formerEvidenceUrl": "https://namu.wiki/w/Loossemble",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-8ba7931c791a7788",
+        "name": "현진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-c4444f0ef4ea326a",
+        "name": "여진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-2bcd73e04ace2548",
+        "name": "비비",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-8e99ce6b1c052a80",
+        "name": "고원",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-897304d1e3afc053",
+        "name": "혜주",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/Loossemble",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-88772e20ab2572a1",
+      "name": "CTDENM",
+      "sourceDocumentTitle": "CTDENM",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2023-08-02",
+      "endDate": "2024-11-29",
+      "sourceUrl": "https://namu.wiki/w/Loossemble",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

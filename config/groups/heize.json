@@ -1,0 +1,261 @@
+{
+  "id": "heize",
+  "name": "헤이즈",
+  "aliases": [
+    "헤이즈",
+    "Heize"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "heize-official",
+      "platform": "youtube",
+      "name": "Heize official",
+      "official": true,
+      "groupIds": [
+        "heize"
+      ],
+      "collectionEnabled": true,
+      "platformId": "UCsXigGjbC_l4ttk-oahTfVg",
+      "expectedChannelNames": [
+        "Heize official",
+        "헤이즈"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCsXigGjbC_l4ttk-oahTfVg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCsXigGjbC_l4ttk-oahTfVg",
+          "https://www.wikidata.org/wiki/Q24855768",
+          "https://kprofiles.com/heize-profile-facts/",
+          "https://kpop.fandom.com/wiki/Heize"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCsXigGjbC_l4ttk-oahTfVg",
+          "basis": "Dedicated artist channel; primary publisher identity reviewed, API title check required."
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@Heizeofficial",
+      "expectedHandles": [
+        "@Heizeofficial"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "verified",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1991-08-09",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ]
+    },
+    "birthDate": "1991-08-09",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "p-nation",
+        "name": "P NATION",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "합포고등학교",
+        "schoolType": "고등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%97%A4%EC%9D%B4%EC%A6%88"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "부경대학교",
+        "schoolType": "대학",
+        "educationStatus": null,
+        "details": "경영학사",
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%97%A4%EC%9D%B4%EC%A6%88"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "마산제일여자중학교",
+        "schoolType": "중학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%97%A4%EC%9D%B4%EC%A6%88"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "무학초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%ED%97%A4%EC%9D%B4%EC%A6%88"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ]
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-01-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "soloDebutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-01-17",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "agencyStatus": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": {
+          "role": "agency",
+          "status": "independent",
+          "name": "무소속",
+          "agencyId": null,
+          "startDate": null,
+          "endDate": null
+        },
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-01-17",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "soloDebutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "soloDebutDate": "2014-01-17",
+  "agencyHistory": [
+    {
+      "agencyId": "p-nation",
+      "name": "P NATION",
+      "sourceDocumentTitle": "P NATION",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2020-09-16",
+      "endDate": "2026-06-30",
+      "sourceUrl": "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%97%A4%EC%9D%B4%EC%A6%88"
+  ]
+}

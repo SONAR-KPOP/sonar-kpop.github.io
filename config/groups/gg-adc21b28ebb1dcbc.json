@@ -1,0 +1,83 @@
+{
+  "id": "gg-adc21b28ebb1dcbc",
+  "name": "ねえ、聴いてる ?",
+  "nameKo": null,
+  "nameEn": null,
+  "aliases": [
+    "ねえ、聴いてる ?"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2019,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2019,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2019-04-27",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2019-04-27",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-adc21b28ebb1dcbc",
+      "channelUrl": "https://www.youtube.com/channel/UCmCiWgHfTAfQUbhRv01dpXA",
+      "sourceUrl": "https://namu.wiki/w/%E3%81%AD%E3%81%88%E3%80%81%E8%81%B4%E3%81%84%E3%81%A6%E3%82%8B%20%3F",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "To Hermitage",
+      "channelId": "UCmCiWgHfTAfQUbhRv01dpXA",
+      "lastCheckedAt": "2026-11-15T17:12:02.549446Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ]
+}

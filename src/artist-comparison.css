@@ -1,0 +1,68 @@
+.artist-comparison {
+ display:grid;
+ gap:.8rem;
+ margin:0 0 1.25rem;
+ padding:clamp(.75rem,3vw,1.5rem);
+ border:1px solid color-mix(in srgb,currentColor 22%,transparent);
+ border-radius:1rem;
+ background:color-mix(in srgb,currentColor 4%,transparent);
+}
+.artist-comparison header,.artist-comparison-controls,.artist-relations {
+ display:flex;
+ flex-wrap:wrap;
+ gap:.65rem;
+}
+.artist-comparison header {justify-content:space-between;align-items:center}
+.artist-comparison h3 {font-size:1.1rem;font-weight:700}
+.artist-comparison h3 span {margin-inline-start:.5rem}
+.artist-comparison-controls label {display:grid;gap:.2rem;min-width:0}
+.artist-comparison-controls select {max-width:min(18rem,75vw)}
+.artist-analysis-columns {
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);
+ gap:1rem;
+}
+.artist-analysis-card {
+ display:grid;
+ align-content:start;
+ min-width:0;
+ gap:.65rem;
+ padding:clamp(.65rem,2vw,1rem);
+ border:1px solid color-mix(in srgb,currentColor 18%,transparent);
+ border-radius:.75rem;
+}
+.artist-analysis-card .artist-relations {display:grid}
+.artist-analysis-card .artist-relations li {border-inline-start:2px solid color-mix(in srgb,currentColor 24%,transparent);padding-inline-start:.7rem}
+@media(max-width:700px){.artist-analysis-columns {grid-template-columns:minmax(0,1fr)}}
+.artist-comparison button,.artist-comparison select {
+ padding:.32rem .65rem;
+ border:1px solid color-mix(in srgb,currentColor 26%,transparent);
+ border-radius:.5rem;
+ color:inherit;
+}
+.artist-comparison button,.artist-shared-videos summary {cursor:pointer}
+.artist-comparison :is(button,select):focus-visible {outline:2px solid currentColor;outline-offset:2px}
+.artist-comparison button[aria-pressed="true"] {background:color-mix(in srgb,currentColor 13%,transparent)}
+.artist-relations li {display:flex;align-items:end;gap:.35rem}
+.artist-relations li div {display:grid;gap:.2rem}
+.artist-comparison-table {width:100%;table-layout:fixed;border-collapse:collapse}
+.artist-comparison-table caption {text-align:start;font-weight:700;margin:.4rem 0}
+.artist-comparison-table :is(th,td) {
+ padding:.35rem;
+ border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);
+ overflow-wrap:anywhere;
+ text-align:center;
+}
+.artist-comparison-table th:first-child {text-align:start}
+.artist-comparison-table small {display:block;font-weight:400}
+.artist-shared-videos ul {display:grid;gap:.4rem;margin-top:.65rem}
+.artist-shared-videos button {max-width:100%;text-align:start;overflow-wrap:anywhere}
+
+.artist-network-svg{touch-action:none;user-select:none}.artist-network-node{cursor:grab}.artist-network-node:active{cursor:grabbing}.artist-network-node:focus-visible circle{stroke:#e4a153;stroke-width:3}
+
+.artist-network-scroll{overflow:auto;max-width:100%;max-height:75vh;border:1px solid var(--border,#385569);border-radius:10px}.artist-network-svg{display:block;width:100%;min-width:720px;touch-action:none;user-select:none}.artist-network-node{cursor:grab}.artist-network-node:active{cursor:grabbing}.artist-network-node:focus-visible circle{stroke:#e4a153;stroke-width:3}.artist-network-person text{fill:currentColor;font-size:12px}.artist-network-legend{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0;font-size:12px}.artist-network-legend span{display:inline-flex;align-items:center;gap:6px}.artist-network-legend i{display:inline-block;width:22px;height:3px;background:#929aa5}.artist-network-legend i.lineage{background:#3987dc}.artist-network-legend i.solo{background:#cf82a8}@media(max-width:600px){.artist-network-scroll{max-height:65vh}.artist-network-svg{min-width:640px}}
+
+.artist-network-legend i.agency{background:#8b70cc}.artist-network-legend i.school{background:#d69a36}.artist-network-legend i.region{background:#24a58a}.artist-network-legend i.program{background:#cf82a8}.artist-network-context text{font-size:11px;fill:currentColor;opacity:.9}
+
+.artist-context-detail{margin:12px 0;padding:12px;border:1px solid var(--border,#385569);border-radius:10px}.artist-context-detail>div{display:flex;align-items:center;justify-content:space-between;gap:12px}.artist-context-detail button{border:0;background:transparent;font-size:20px;cursor:pointer}.artist-context-detail p{margin:6px 0;font-size:13px}
+.artist-network-edge{cursor:pointer}.artist-network-edge:focus-visible{outline:2px solid #e4a153}.artist-network-hit{pointer-events:all}.artist-network-node:focus-visible .artist-network-hit{stroke:#e4a153;stroke-width:2}.artist-network-node text{paint-order:stroke;stroke:var(--surface,#f3f7fa);stroke-width:2.4;stroke-linejoin:round;pointer-events:none}[data-theme=dark] .artist-network-node text{stroke:#172938}

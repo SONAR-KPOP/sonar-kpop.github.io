@@ -1,0 +1,37 @@
+# Regression checks and independent GitLab Pages recovery preview.
+stages: [test, deploy]
+local-algorithm-regression:
+  stage: test
+  image: python:3.12-slim
+  before_script:
+    - apt-get update && apt-get install -y --no-install-recommends git
+  script:
+    - python -B -m unittest discover -s tests -p 'test_activity*.py'
+    - python -B -m unittest discover -s tests -p 'test_analysis_activity.py'
+    - python -B -m unittest discover -s tests -p 'test_content*.py'
+    - python -B -m unittest discover -s tests -p 'test_person_identity.py'
+    - python -B -m unittest discover -s tests -p 'test_source_policy.py'
+    - python -B -m unittest discover -s tests -p 'test_local_backup.py'
+    - python -B -m unittest discover -s tests -p 'test_artist_incremental.py'
+
+# Only publish existing public service data; do not collect YouTube or alter Cloudflare.
+sonar-pages:
+  stage: deploy
+  image: node:24-bookworm-slim
+  resource_group: sonar-pages
+  variables:
+    BASE_PATH: "./"
+  script:
+    - node --test tests/pages-data.test.js
+    - node scripts/prepare-pages-data.mjs
+    - node scripts/check-service-data.mjs
+    - npm install --global pnpm@11.25.0
+    - pnpm install --frozen-lockfile
+    - pnpm build
+    - test -s dist/index.html
+    - test -s dist/data/catalog.json
+    - test -s dist/data/latest.json
+  pages:
+    publish: dist
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web")'

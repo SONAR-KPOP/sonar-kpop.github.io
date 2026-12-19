@@ -1,0 +1,103 @@
+{
+  "id": "gg-a414169e5c214892",
+  "name": "플라이위드미",
+  "nameKo": "플라이위드미",
+  "nameEn": null,
+  "aliases": [
+    "플라이위드미"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2018,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2018,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2018-06-27",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2018-06-27",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-a414169e5c214892",
+      "channelUrl": "https://www.youtube.com/@dancersong",
+      "sourceUrl": "https://namu.wiki/w/%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%9C%84%EB%93%9C%EB%AF%B8",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "플윗미",
+      "channelId": "UCpONGKzPS_1vmz12PBqyHjQ",
+      "lastCheckedAt": "2026-11-15T17:11:48.466462Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day"
+}

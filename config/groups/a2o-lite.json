@@ -1,0 +1,56 @@
+{
+  "id": "a2o-lite",
+  "name": "A2O LITE",
+  "aliases": [
+    "A2O LITE",
+    "에이투오 라이트"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "a2o-lite-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "a2o-lite"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCw98hcIDLRffhOC1_ttd4Zg",
+      "name": "A2O LITE",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCw98hcIDLRffhOC1_ttd4Zg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCw98hcIDLRffhOC1_ttd4Zg",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://kprofiles.com/a2o-lite-members-profile/",
+          "https://kpop.fandom.com/wiki/A2O_LITE"
+        ]
+      },
+      "handle": "@A2OLITE",
+      "expectedHandles": [
+        "@A2OLITE"
+      ],
+      "expectedChannelNames": [
+        "A2O LITE"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending"
+}

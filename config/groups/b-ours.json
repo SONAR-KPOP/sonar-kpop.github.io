@@ -1,0 +1,43 @@
+{
+  "id": "b-ours",
+  "name": "B-OURS",
+  "aliases": [
+    "B-OURS",
+    "비아워즈"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "b-ours-official",
+      "platform": "youtube",
+      "name": "B-OURS",
+      "official": true,
+      "groupIds": [
+        "b-ours"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "B-OURS",
+        "비아워즈"
+      ],
+      "platformId": "UCsU9IdgWqoKplw6YuCvmFrA",
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCsU9IdgWqoKplw6YuCvmFrA",
+        "basis": "Exact group channel and official MV; Kprofiles official-links cross-check"
+      }
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified"
+}

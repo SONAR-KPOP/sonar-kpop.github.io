@@ -1,0 +1,53 @@
+{
+  "id": "swan",
+  "name": "수안",
+  "aliases": [
+    "수안",
+    "SWAN",
+    "퍼플키스 수안"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2023,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "purple-kiss"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "relatedMemberIds": [
+    "purple-kiss-swan"
+  ],
+  "personProfile": {
+    "nationalities": [
+      "KR"
+    ],
+    "profileSources": {
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%95%88%282003%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/%EC%88%98%EC%95%88%282003%29",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthPlace": "경기도 용인시"
+  }
+}

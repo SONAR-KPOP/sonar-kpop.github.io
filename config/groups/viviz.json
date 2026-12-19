@@ -1,0 +1,192 @@
+{
+  "id": "viviz",
+  "name": "VIVIZ",
+  "aliases": [
+    "VIVIZ",
+    "비비지"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2022,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "viviz-official",
+      "platform": "youtube",
+      "name": "VIVIZ",
+      "official": true,
+      "groupIds": [
+        "viviz"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "VIVIZ",
+        "비비지"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCWFMjDuWKlct0jy89k2kkRA",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCWFMjDuWKlct0jy89k2kkRA",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q108853211",
+          "https://kprofiles.com/viviz-members-profile/",
+          "https://kpop.fandom.com/wiki/VIVIZ"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCWFMjDuWKlct0jy89k2kkRA",
+          "basis": "Stable channel ID verified after discovering an outdated artist handle."
+        }
+      },
+      "platformId": "UCWFMjDuWKlct0jy89k2kkRA",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@viviz.official",
+      "expectedHandles": [
+        "@viviz.official"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "previousGroupIds": [
+    "gfriend"
+  ],
+  "careerEvidence": [
+    "https://www.koreajoongangdaily.com/entertainment/who-is-viviz/12756450"
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2022,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2022-02-09",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2022-02-09",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/VIVIZ",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/VIVIZ",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/VIVIZ"
+  ],
+  "memberRoster": {
+    "current": [
+      "은하",
+      "신비",
+      "엄지"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/VIVIZ",
+    "formerEvidenceUrl": "https://namu.wiki/w/VIVIZ",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-a62f6751637129dd",
+        "name": "은하",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-d0486a64061b31cd",
+        "name": "신비",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-92dca0d431ec333d",
+        "name": "엄지",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/VIVIZ",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-30d301022ec21234",
+      "name": "빅플래닛메이드엔터",
+      "sourceDocumentTitle": "빅플래닛메이드엔터",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2022-02-09",
+      "endDate": "2026-06-05",
+      "sourceUrl": "https://namu.wiki/w/VIVIZ",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

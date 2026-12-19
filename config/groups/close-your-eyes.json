@@ -1,0 +1,44 @@
+{
+  "id": "close-your-eyes",
+  "name": "CLOSE YOUR EYES",
+  "aliases": [
+    "CLOSE YOUR EYES",
+    "클로즈 유어 아이즈"
+  ],
+  "gender": "boy",
+  "artistType": "group",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "close-your-eyes-official",
+      "platform": "youtube",
+      "name": "CLOSE YOUR EYES",
+      "official": true,
+      "groupIds": [
+        "close-your-eyes"
+      ],
+      "collectionEnabled": true,
+      "handle": "@close.your.eyes.official",
+      "expectedChannelNames": [
+        "CLOSE YOUR EYES",
+        "CLOSE YOUR EYES"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/watch?v=7dVwqwzavgg",
+        "basis": "Dedicated artist channel; primary publisher identity reviewed, API title check required."
+      }
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_boy_bands",
+  "sourceReview": "verified"
+}
+

@@ -1,0 +1,131 @@
+{
+  "id": "gg-032fce3ae215e90d",
+  "name": "포켓걸스",
+  "nameKo": "포켓걸스",
+  "nameEn": null,
+  "aliases": [
+    "포켓걸스"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2015,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "ambiguousName": true,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [],
+  "registrationStatus": "namuwiki_collected",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2015,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2015-04-10",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "profileSources": {
+    "debutYear": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDate": "2015-04-10",
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "gg-032fce3ae215e90d",
+      "channelUrl": "https://www.youtube.com/@POCKETGIRLS",
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "POCKETGIRLS",
+      "channelId": "UCBD69nZPJRjgJ1QxJ2TCHVw",
+      "lastCheckedAt": "2026-11-15T17:11:43.869648Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    },
+    {
+      "groupId": "gg-032fce3ae215e90d",
+      "channelUrl": "https://www.youtube.com/@pocketgirls2",
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "LEGEND OF POCKETGIRLS",
+      "channelId": "UCrZIV3upLeEKqsan9qIpe2w",
+      "lastCheckedAt": "2026-11-15T17:11:55.532540Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-210510d8657aabb3",
+      "name": "미스디카",
+      "sourceDocumentTitle": "http://www.missdica.com/",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EA%B1%B8%EC%8A%A4",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

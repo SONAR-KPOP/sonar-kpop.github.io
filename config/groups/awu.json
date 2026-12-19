@@ -1,0 +1,55 @@
+{
+  "id": "awu",
+  "name": "AWU",
+  "aliases": [
+    "AWU",
+    "아우"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "awu-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "awu"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCY2iucz_q49yPcDAYU25ykA",
+      "name": "AWU",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/awu-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@AWUofc",
+          "https://kprofiles.com/awu-members-profile/",
+          "https://kpop.fandom.com/wiki/AWU"
+        ]
+      },
+      "handle": "@AWUofc",
+      "expectedHandles": [
+        "@AWUofc"
+      ],
+      "expectedChannelNames": [
+        "AWU"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending"
+}

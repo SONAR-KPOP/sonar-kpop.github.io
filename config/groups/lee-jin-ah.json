@@ -1,0 +1,55 @@
+{
+  "id": "lee-jin-ah",
+  "name": "이진아",
+  "aliases": [
+    "이진아",
+    "Lee Jin Ah"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2013,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "lee-jin-ah-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "lee-jin-ah"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCzEFonNtzg2oE74uqJKDApQ",
+      "name": "LEE JIN AH",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCzEFonNtzg2oE74uqJKDApQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCzEFonNtzg2oE74uqJKDApQ",
+          "https://kpop.fandom.com/wiki/Lee_Jin_Ah"
+        ]
+      },
+      "handle": "@Pinkjazzpianist",
+      "expectedHandles": [
+        "@Pinkjazzpianist"
+      ],
+      "expectedChannelNames": [
+        "LEE JIN AH"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "personProfile": {}
+}
