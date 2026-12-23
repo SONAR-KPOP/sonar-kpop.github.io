@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "companies": [
+    {
+      "id": "jyp",
+      "name": "JYP",
+      "aliases": [
+        "JYP Entertainment",
+        "제이와이피"
+      ]
+    },
+    {
+      "id": "innit",
+      "name": "INNIT",
+      "aliases": [
+        "INNIT Entertainment",
+        "이닛"
+      ]
+    },
+    {
+      "id": "cube",
+      "name": "CUBE",
+      "aliases": [
+        "Cube Entertainment",
+        "큐브",
+        "플레이큐브",
+        "엠디포"
+      ],
+      "historyNote": "2006년 엠디포 설립 → 플레이큐브 → 2011년 큐브엔터테인먼트",
+      "historySource": "https://kind.krx.co.kr/external/2026/03/19/001663/20260319006832/11011.htm"
+    },
+    {
+      "id": "s2",
+      "name": "S2",
+      "aliases": [
+        "S2엔터테인먼트",
+        "S2 Entertainment"
+      ]
+    },
+    {
+      "id": "hybe",
+      "name": "HYBE",
+      "aliases": [
+        "하이브",
+        "빅히트엔터테인먼트",
+        "Big Hit Entertainment"
+      ]
+    },
+    {
+      "id": "bighit",
+      "name": "BIGHIT MUSIC",
+      "aliases": [
+        "빅히트 뮤직"
+      ]
+    },
+    {
+      "id": "source",
+      "name": "SOURCE MUSIC",
+      "aliases": [
+        "쏘스뮤직"
+      ]
+    },
+    {
+      "id": "pledis",
+      "name": "PLEDIS",
+      "aliases": [
+        "Pledis Entertainment",
+        "플레디스"
+      ]
+    },
+    {
+      "id": "belift",
+      "name": "BELIFT LAB",
+      "aliases": [
+        "빌리프랩"
+      ]
+    },
+    {
+      "id": "ador",
+      "name": "ADOR",
+      "aliases": [
+        "어도어"
+      ]
+    },
+    {
+      "id": "koz",
+      "name": "KOZ",
+      "aliases": [
+        "KOZ Entertainment"
+      ]
+    },
+    {
+      "id": "abd",
+      "name": "ABD",
+      "aliases": []
+    },
+    {
+      "id": "yx",
+      "name": "YX LABELS",
+      "aliases": []
+    },
+    {
+      "id": "yg",
+      "name": "YG",
+      "aliases": [
+        "YG Entertainment",
+        "와이지"
+      ]
+    },
+    {
+      "id": "blacklabel",
+      "name": "THEBLACKLABEL",
+      "aliases": [
+        "더블랙레이블",
+        "The Black Label"
+      ]
+    },
+    {
+      "id": "cj",
+      "name": "CJ ENM",
+      "aliases": [
+        "CJ E&M",
+        "씨제이"
+      ]
+    },
+    {
+      "id": "mnet",
+      "name": "Mnet",
+      "aliases": [
+        "엠넷"
+      ]
+    },
+    {
+      "id": "wakeone",
+      "name": "WAKEONE",
+      "aliases": [
+        "웨이크원"
+      ]
+    },
+    {
+      "id": "kakao",
+      "name": "Kakao",
+      "aliases": [
+        "카카오"
+      ]
+    },
+    {
+      "id": "kakaoent",
+      "name": "Kakao Entertainment",
+      "aliases": [
+        "카카오엔터테인먼트"
+      ]
+    },
+    {
+      "id": "sm",
+      "name": "SM",
+      "aliases": [
+        "SM Entertainment",
+        "에스엠"
+      ]
+    },
+    {
+      "id": "starship",
+      "name": "Starship",
+      "aliases": [
+        "Starship Entertainment",
+        "스타쉽엔터테인먼트"
+      ]
+    },
+    {
+      "id": "ist",
+      "name": "IST",
+      "aliases": [
+        "IST Entertainment",
+        "IST엔터테인먼트"
+      ]
+    },
+    {
+      "id": "antenna",
+      "name": "Antenna",
+      "aliases": [
+        "안테나"
+      ]
+    },
+    {
+      "id": "edam",
+      "name": "EDAM",
+      "aliases": [
+        "이담엔터테인먼트"
+      ]
+    },
+    {
+      "id": "highup",
+      "name": "High Up",
+      "aliases": [
+        "High Up Entertainment",
+        "하이업엔터테인먼트"
+      ]
+    },
+    {
+      "id": "rbw",
+      "name": "RBW",
+      "aliases": [
+        "알비더블유"
+      ]
+    },
+    {
+      "id": "wm",
+      "name": "WM / Strange Lab",
+      "aliases": [
+        "WM엔터테인먼트",
+        "WM Entertainment",
+        "스트레인지랩"
+      ]
+    },
+    {
+      "id": "mw",
+      "name": "MW",
+      "aliases": [
+        "MW엔터테인먼트",
+        "MW Entertainment"
+      ]
+    },
+    {
+      "id": "dsp",
+      "name": "DSP Media",
+      "aliases": [
+        "DSP미디어"
+      ]
+    },
+    {
+      "id": "hmusic",
+      "name": "H music",
+      "aliases": [
+        "에이치뮤직엔터테인먼트"
+      ]
+    },
+    {
+      "id": "theent",
+      "name": "THE Entertainment",
+      "aliases": [
+        "더엔터테인먼트"
+      ]
+    },
+    {
+      "id": "ihq",
+      "name": "iHQ",
+      "aliases": [
+        "아이에이치큐"
+      ]
+    },
+    {
+      "id": "vt",
+      "name": "VT GMP",
+      "aliases": [
+        "브이티지엠피"
+      ]
+    },
+    {
+      "id": "kingkong",
+      "name": "King Kong by Starship",
+      "aliases": [
+        "킹콩엔터테인먼트"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "jyp-innit-control-2024",
+      "from": "jyp",
+      "to": "innit",
+      "type": "control",
+      "status": "current",
+      "year": 2024,
+      "description": "JYP가 설립한 자회사",
+      "sourceUrl": "https://www.jype.com/JYP"
+    },
+    {
+      "id": "jyp-cube-founder-2008",
+      "from": "jyp",
+      "to": "cube",
+      "type": "founder",
+      "status": "historical",
+      "year": 2008,
+      "description": "JYP 전 대표 홍승성이 독립하여 CUBE 설립",
+      "sourceUrl": "https://www.hankyung.com/article/2011060181441",
+      "weight": 96,
+      "founderLevel": "전 대표"
+    },
+    {
+      "id": "cube-s2-founder-2020",
+      "from": "cube",
+      "to": "s2",
+      "type": "founder",
+      "status": "historical",
+      "year": 2020,
+      "description": "CUBE 창업자 홍승성이 새 회사 S2 설립",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20200814139900005",
+      "weight": 96,
+      "founderLevel": "창업자·전 대표"
+    },
+    {
+      "id": "jyp-hybe-founder-2005",
+      "from": "jyp",
+      "to": "hybe",
+      "type": "founder",
+      "status": "historical",
+      "year": 2005,
+      "description": "JYP 출신 프로듀서 방시혁이 빅히트엔터테인먼트 설립(현 HYBE)",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20180529127400005",
+      "weight": 68,
+      "founderLevel": "프로듀서"
+    },
+    {
+      "id": "hybe-bighit-control-2021",
+      "from": "hybe",
+      "to": "bighit",
+      "type": "control",
+      "status": "current",
+      "year": 2021,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-source-control-2019",
+      "from": "hybe",
+      "to": "source",
+      "type": "control",
+      "status": "current",
+      "year": 2019,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-pledis-control-2020",
+      "from": "hybe",
+      "to": "pledis",
+      "type": "control",
+      "status": "current",
+      "year": 2020,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-belift-control-unknown",
+      "from": "hybe",
+      "to": "belift",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-ador-control-2021",
+      "from": "hybe",
+      "to": "ador",
+      "type": "control",
+      "status": "current",
+      "year": 2021,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-koz-control-unknown",
+      "from": "hybe",
+      "to": "koz",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-abd-control-unknown",
+      "from": "hybe",
+      "to": "abd",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "hybe-yx-control-unknown",
+      "from": "hybe",
+      "to": "yx",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "HYBE 공식 레이블 목록에 포함",
+      "sourceUrl": "https://hybecorp.com/ko/company/business"
+    },
+    {
+      "id": "yg-blacklabel-control-2016",
+      "from": "yg",
+      "to": "blacklabel",
+      "type": "control",
+      "status": "historical",
+      "year": 2016,
+      "description": "YG 산하 독립 레이블로 출범. 이후 독립 경영",
+      "sourceUrl": "https://yg-life.com/archives/76969?lang=en",
+      "endYear": 2020
+    },
+    {
+      "id": "yg-blacklabel-founder-2016",
+      "from": "yg",
+      "to": "blacklabel",
+      "type": "founder",
+      "status": "historical",
+      "year": 2016,
+      "description": "YG 프로듀서 TEDDY가 설립",
+      "sourceUrl": "https://yg-life.com/archives/76969?lang=en",
+      "weight": 74,
+      "founderLevel": "핵심 프로듀서"
+    },
+    {
+      "id": "yg-blacklabel-investment-2025",
+      "from": "yg",
+      "to": "blacklabel",
+      "type": "investment",
+      "status": "reported",
+      "year": 2025,
+      "description": "2025년 보도 기준 YG가 소수 지분 보유. 최신 지분율 별도 확인 필요",
+      "sourceUrl": "https://www.koreaherald.com/article/10542490"
+    },
+    {
+      "id": "cj-mnet-control-unknown",
+      "from": "cj",
+      "to": "mnet",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "CJ ENM 운영 음악 방송 브랜드",
+      "sourceUrl": "https://www.cjenm.com/ko/music/mnet/"
+    },
+    {
+      "id": "cj-wakeone-control-unknown",
+      "from": "cj",
+      "to": "wakeone",
+      "type": "control",
+      "status": "current",
+      "year": null,
+      "description": "CJ ENM 공식 아티스트·레이블 사업",
+      "sourceUrl": "https://www.cjenm.com/en/music/artist-and-label/"
+    },
+    {
+      "id": "kakaoent-starship-control-2024",
+      "from": "kakaoent",
+      "to": "starship",
+      "type": "control",
+      "status": "reported",
+      "year": 2024,
+      "description": "2024년 카카오엔터 공식 멀티레이블 발표에 포함",
+      "sourceUrl": "https://newsroom.kakaoent.com/news/kakao-entertainment-is-set-to-debut-new-artists-in-succession/"
+    },
+    {
+      "id": "kakaoent-ist-control-2024",
+      "from": "kakaoent",
+      "to": "ist",
+      "type": "control",
+      "status": "reported",
+      "year": 2024,
+      "description": "2024년 카카오엔터 공식 멀티레이블 발표에 포함",
+      "sourceUrl": "https://newsroom.kakaoent.com/news/kakao-entertainment-is-set-to-debut-new-artists-in-succession/"
+    },
+    {
+      "id": "kakaoent-antenna-control-2024",
+      "from": "kakaoent",
+      "to": "antenna",
+      "type": "control",
+      "status": "reported",
+      "year": 2024,
+      "description": "2024년 카카오엔터 공식 멀티레이블 발표에 포함",
+      "sourceUrl": "https://newsroom.kakaoent.com/news/kakao-entertainment-is-set-to-debut-new-artists-in-succession/"
+    },
+    {
+      "id": "kakaoent-edam-control-2024",
+      "from": "kakaoent",
+      "to": "edam",
+      "type": "control",
+      "status": "reported",
+      "year": 2024,
+      "description": "2024년 카카오엔터 공식 멀티레이블 발표에 포함",
+      "sourceUrl": "https://newsroom.kakaoent.com/news/kakao-entertainment-is-set-to-debut-new-artists-in-succession/"
+    },
+    {
+      "id": "kakao-kakaoent-control-2023",
+      "from": "kakao",
+      "to": "kakaoent",
+      "type": "control",
+      "status": "reported",
+      "year": 2023,
+      "description": "카카오 계열사",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20230328005100320"
+    },
+    {
+      "id": "kakao-sm-investment-2023",
+      "from": "kakao",
+      "to": "sm",
+      "type": "investment",
+      "status": "reported",
+      "year": 2023,
+      "description": "카카오 및 카카오엔터가 공개매수로 합산 지분 약 40% 확보",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20230328005100320"
+    },
+    {
+      "id": "kakaoent-highup-investment-2021",
+      "from": "kakaoent",
+      "to": "highup",
+      "type": "investment",
+      "status": "reported",
+      "year": 2021,
+      "description": "40% 지분 취득 및 최대주주 이력. SM 거래에 따른 변경 예정",
+      "sourceUrl": "https://mbiz.heraldcorp.com/article/10955915"
+    },
+    {
+      "id": "sm-highup-acquisition-2026",
+      "from": "sm",
+      "to": "highup",
+      "type": "acquisition",
+      "status": "announced",
+      "year": 2026,
+      "description": "2026-12-01 지분 74.6% 취득 계획 발표. 완료 미확인",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261201012100315"
+    },
+    {
+      "id": "rbw-wm-acquisition-2021",
+      "from": "rbw",
+      "to": "wm",
+      "type": "acquisition",
+      "status": "reported",
+      "year": 2021,
+      "description": "WM 인수. 2026년 7월 스트레인지랩으로 사명 변경",
+      "sourceUrl": "https://financialfilings.com/filings/rbw-inc/interim-quarterly-report/2026/59760400/"
+    },
+    {
+      "id": "rbw-dsp-acquisition-2022",
+      "from": "rbw",
+      "to": "dsp",
+      "type": "acquisition",
+      "status": "reported",
+      "year": 2022,
+      "description": "DSP미디어 인수",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20220126153000005"
+    },
+    {
+      "id": "wm-mw-founder-2026",
+      "from": "wm",
+      "to": "mw",
+      "type": "founder",
+      "status": "historical",
+      "year": 2026,
+      "description": "WM 전 대표 이원민이 기존 임직원들과 MW 설립",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20260107033600005",
+      "weight": 94,
+      "founderLevel": "전 대표·임직원 동반"
+    },
+    {
+      "id": "wm-dsp-cooperation-2026",
+      "from": "wm",
+      "to": "dsp",
+      "type": "cooperation",
+      "status": "reported",
+      "year": 2026,
+      "description": "오마이걸 프로듀싱 및 매니지먼트 사업 DSP 이관",
+      "sourceUrl": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05618646645546336"
+    },
+    {
+      "id": "starship-hmusic-founder-2025",
+      "from": "starship",
+      "to": "hmusic",
+      "type": "founder",
+      "status": "historical",
+      "year": 2025,
+      "description": "스타쉽 17년 재직 경력의 김강효 대표가 H music에서 HITGS 제작",
+      "sourceUrl": "https://www.chosun.com/entertainments/music/2025/04/01/SGULIUJVCTEEXHSI6K5ITGWM3M/",
+      "weight": 46,
+      "founderLevel": "장기 재직 직원 출신 대표"
+    },
+    {
+      "id": "starship-theent-founder-2024",
+      "from": "starship",
+      "to": "theent",
+      "type": "founder",
+      "status": "historical",
+      "year": 2024,
+      "description": "스타쉽 전 부사장 김강효가 THE Entertainment 설립",
+      "sourceUrl": "https://news.tf.co.kr/read/entertain/2090879.htm",
+      "weight": 84,
+      "founderLevel": "전 부사장"
+    },
+    {
+      "id": "ihq-cube-acquisition-2013",
+      "from": "ihq",
+      "to": "cube",
+      "type": "acquisition",
+      "status": "historical",
+      "year": 2013,
+      "description": "iHQ가 CUBE 지분 인수. 이후 최대주주 변경",
+      "sourceUrl": "https://www.newsis.com/view/NISX20130917_0012367352",
+      "endYear": 2020
+    },
+    {
+      "id": "vt-cube-acquisition-2020",
+      "from": "vt",
+      "to": "cube",
+      "type": "acquisition",
+      "status": "historical",
+      "year": 2020,
+      "description": "2020년 VT GMP의 CUBE 인수 이력",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20200814139900005"
+    },
+    {
+      "id": "starship-kingkong-acquisition-2015",
+      "from": "starship",
+      "to": "kingkong",
+      "type": "acquisition",
+      "status": "historical",
+      "year": 2015,
+      "description": "2015년 지분 인수 후 2017년 합병",
+      "sourceUrl": "https://www.soompi.com/article/932825wpp/starship-entertainment-king-kong-entertainment-officially-merge",
+      "endYear": 2017
+    },
+    {
+      "id": "cj-belift-investment-2018",
+      "from": "cj",
+      "to": "belift",
+      "type": "investment",
+      "status": "historical",
+      "year": 2018,
+      "endYear": 2023,
+      "description": "CJ ENM과 빅히트의 합작 레이블. 2023년 HYBE가 CJ ENM 보유 지분 51.5% 인수 계약 발표",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20230810098751002"
+    },
+    {
+      "id": "cj-highup-cooperation-2017",
+      "from": "cj",
+      "to": "highup",
+      "type": "cooperation",
+      "status": "historical",
+      "year": 2017,
+      "description": "블랙아이드필승과 CJ E&M이 하이업 설립에 협력",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20171228005900315"
+    }
+  ]
+}
