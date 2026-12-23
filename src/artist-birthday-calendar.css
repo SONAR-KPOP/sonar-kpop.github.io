@@ -1,0 +1,134 @@
+.artist-birthday-calendar {
+  --birthday-accent: var(--dir-accent, #62b6cf);
+  --birthday-line: var(--dir-line, #d3e2e9);
+  --birthday-text: var(--dir-text, inherit);
+  --birthday-muted: var(--dir-muted, #647989);
+  color: var(--birthday-text);
+}
+
+.artist-birthday-toolbar,
+.artist-birthday-navigation,
+.artist-birthday-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.artist-birthday-toolbar {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.artist-birthday-navigation h3,
+.artist-birthday-people h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.artist-birthday-toolbar .directory-control[aria-pressed="true"] {
+  border-color: var(--birthday-accent);
+}
+
+.artist-birthday-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(190px, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.artist-birthday-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.artist-birthday-weekday {
+  padding: 5px 0 8px;
+  color: var(--birthday-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.artist-birthday-day {
+  display: flex;
+  min-height: 46px;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid var(--birthday-line);
+  border-radius: 6px;
+  background: var(--dir-surface, var(--surface));
+  color: inherit;
+  cursor: pointer;
+}
+
+.artist-birthday-day[aria-current="date"] span {
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.artist-birthday-day:hover,
+.artist-birthday-day[aria-pressed="true"] {
+  border-color: var(--birthday-accent);
+  background: color-mix(in srgb, var(--birthday-accent) 14%, var(--dir-surface, var(--surface)));
+}
+
+.artist-birthday-day small {
+  min-width: 15px;
+  padding: 0 3px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--birthday-accent) 25%, transparent);
+  font-size: 10px;
+  line-height: 15px;
+}
+
+.artist-birthday-people {
+  padding: 13px 14px;
+  border: 1px solid var(--birthday-line);
+  border-radius: 8px;
+}
+
+.artist-birthday-people p {
+  margin: 11px 0 0;
+  color: var(--birthday-muted);
+  font-size: 13px;
+}
+
+.artist-birthday-people ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.artist-birthday-people li + li {
+  border-top: 1px solid var(--birthday-line);
+}
+
+.artist-birthday-people li button {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 0;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.artist-birthday-people li button:hover strong {
+  text-decoration: underline;
+}
+
+.artist-birthday-people li small {
+  color: var(--birthday-muted);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 880px) {
+  .artist-birthday-layout { grid-template-columns: 1fr; }
+}
