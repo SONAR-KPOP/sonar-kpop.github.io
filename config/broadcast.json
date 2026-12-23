@@ -1,0 +1,21 @@
+{
+  "channelIds": [
+    "kbs-kpop",
+    "kbs-world",
+    "m2",
+    "mnet-kpop",
+    "mbc-kpop",
+    "mbc-musiccore",
+    "sbs-kpop",
+    "sbs-inkigayo",
+    "the-kpop",
+    "sbs-mtv",
+    "arirang-kpop",
+    "simply-kpop",
+    "allthekpop",
+    "ena-kpopup",
+    "kfn-wimun"
+  ],
+  "varietyPattern": "핑크\\s*캐비[닛넷]|pink\\s*cabinet|인터뷰|interview|대기실|waiting\\s*room|출근길|퇴근길|behind|비하인드|making|메이킹|리액션|reaction|variety|게임|토크|talk|돌박이일|리무진\\s*서비스|leemujin\\s*service|팅글|tingle|릴레이\\s*댄스|relay\\s*dance|챌린지|challenge|teaser|티저|예고|하이라이트|highlight|컴백\\s*스포|엔딩요정\\s*인터뷰|MC\\s*(?:cut|컷|인사|토크)|오프닝\\s*멘트|엔딩\\s*멘트|순위\\s*발표|1위\\s*(?:소감|인터뷰|발표)|V\\+\\s*(?:\\uc74c\\uc545\\uc911\\uc2ec|Music\\s*Core)|\\ube0c\\uc774\\ud50c\\ub7ec\\uc2a4\\s*\\uc74c\\uc545\\uc911\\uc2ec",
+  "stagePattern": "위문열차|케이팝업차쇼|k-?pop\\s*up\\s*chart\\s*show|MPD|뮤직\\s*뱅크|music\\s*bank|음악\\s*중심|music\\s*core|show!?\\s*music|인기가요|inkigayo|엠카운트다운|m\\s*countdown|simply\\s*k-?pop|쇼\\s*챔피언|show\\s*champion|더\\s*쇼|the\\s*show|MPD\\s*직캠|MPD\\s*FanCam|K-?Fancam|K-?Choreo|얼빡\\s*직캠|세로\\s*직캠|입덕\\s*직캠|페이스캠|face\\s*cam|풀캠|full\\s*cam|안방1열|항공캠|스카이캠|sky\\s*cam|스브스케이팝\\s*직캠|직캠|fancam"
+}
