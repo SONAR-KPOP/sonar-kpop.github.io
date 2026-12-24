@@ -1,0 +1,305 @@
+{
+  "id": "artms",
+  "name": "ARTMS",
+  "aliases": [
+    "ARTMS",
+    "아르테미스"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "artms-heejin",
+      "groupId": "artms",
+      "name": "희진",
+      "aliases": [
+        "희진",
+        "HEEJIN"
+      ],
+      "nationalities": [
+        "KR"
+      ],
+      "profileSources": {
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9D%AC%EC%A7%84",
+          "verificationStatus": "namuwiki_collected",
+          "sourceType": "namuwiki-dump",
+          "checkedAt": "2026-11-16"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%9D%AC%EC%A7%84",
+          "verificationStatus": "namuwiki_collected",
+          "sourceType": "namuwiki-dump",
+          "checkedAt": "2026-11-16"
+        },
+        "birthDate": {
+          "sourceUrl": "https://www.koreanwave.pe.kr/korea/artist_view.php?id=5255&name=%ED%9D%AC%EC%A7%84",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2000-10-19",
+          "sourceUrls": [
+            "https://www.koreanwave.pe.kr/korea/artist_view.php?id=5255&name=%ED%9D%AC%EC%A7%84",
+            "https://kpopping.com/profiles/idol/HeeJin"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://www.koreanwave.pe.kr/korea/artist_view.php?id=5255&name=%ED%9D%AC%EC%A7%84",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2000-10-19",
+          "sourceUrls": [
+            "https://www.koreanwave.pe.kr/korea/artist_view.php?id=5255&name=%ED%9D%AC%EC%A7%84",
+            "https://kpopping.com/profiles/idol/HeeJin"
+          ]
+        }
+      },
+      "birthPlace": "대전광역시 서구 관저동",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-fedd2b7e780862a3",
+          "name": "모드하우스",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%9D%AC%EC%A7%84",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-9d17b12ee0a5a50e",
+          "name": "블록베리크리에이티브",
+          "status": "former",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%ED%9D%AC%EC%A7%84",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDate": "2000-10-19",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://www.koreanwave.pe.kr/korea/artist_view.php?id=5255&name=%ED%9D%AC%EC%A7%84",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2000-10-19"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/idol/HeeJin",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2000-10-19"
+          }
+        ]
+      }
+    }
+  ],
+  "channels": [
+    {
+      "id": "artms-official",
+      "platform": "youtube",
+      "name": "Official ARTMS",
+      "official": true,
+      "groupIds": [
+        "artms"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "ARTMS",
+        "아르테미스",
+        "Official ARTMS"
+      ],
+      "handle": "@official_artms",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@official_artms",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@official_artms",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://kprofiles.com/artms-members-profile/",
+          "https://kpop.fandom.com/wiki/ARTMS",
+          "https://www.zaikei.co.jp/releases/3574833/"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.zaikei.co.jp/releases/3574833/",
+          "basis": "The Orchard Japan artist press release explicitly links official YouTube"
+        }
+      },
+      "platformId": "UChXC6ok0LaZIpf-50SIFf0Q",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@official_artms"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "previousGroupIds": [
+    "loona"
+  ],
+  "careerEvidence": [
+    "https://www.dynamictalent.com/artists/artms/"
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2024,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-05-31",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2024-05-31",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/ARTMS",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/ARTMS",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/ARTMS"
+  ],
+  "memberRoster": {
+    "current": [
+      "희진",
+      "하슬",
+      "김립",
+      "진솔",
+      "최리"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/ARTMS",
+    "formerEvidenceUrl": "https://namu.wiki/w/ARTMS",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "loona-heejin",
+        "name": "희진",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-4ecac3b112d89433",
+        "name": "하슬",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-95d5214420c6d71a",
+        "name": "김립",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-e4699425a14e4b75",
+        "name": "진솔",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-9c6a1c729a5a077f",
+        "name": "최리",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/ARTMS",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-fedd2b7e780862a3",
+      "name": "모드하우스",
+      "sourceDocumentTitle": "모드하우스",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/ARTMS",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

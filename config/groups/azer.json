@@ -1,0 +1,1096 @@
+{
+  "id": "azer",
+  "name": "Azer",
+  "aliases": [
+    "Azer",
+    "아제르"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2021,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "azer-member-youkyung",
+      "groupId": "azer",
+      "name": "유경",
+      "aliases": [
+        "유경",
+        "Youkyung"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "강유경",
+              "ko-Latn": "Kang Youkyung"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-05-25"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "강유경",
+        "ko-Latn": "Kang Youkyung"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2000-05-25",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-soyeon",
+      "groupId": "azer",
+      "name": "소연",
+      "aliases": [
+        "소연",
+        "Soyeon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박소연",
+              "ko-Latn": "Park Soyeon"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1998-09-29"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박소연",
+        "ko-Latn": "Park Soyeon"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1998-09-29",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-juyeon",
+      "groupId": "azer",
+      "name": "주연",
+      "aliases": [
+        "주연",
+        "Juyeon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "장주연",
+              "ko-Latn": "Jang Juyeon"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-02-16"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "장주연",
+        "ko-Latn": "Jang Juyeon"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2000-02-16",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-mijeong",
+      "groupId": "azer",
+      "name": "미정",
+      "aliases": [
+        "미정",
+        "Mijeong"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "남미정",
+              "ko-Latn": "Nam Mijeong"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-03-25"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "남미정",
+        "ko-Latn": "Nam Mijeong"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2000-03-25",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-jaein",
+      "groupId": "azer",
+      "name": "재인",
+      "aliases": [
+        "재인",
+        "Jaein"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이재인",
+              "ko-Latn": "Lee Jaein"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-05-29"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이재인",
+        "ko-Latn": "Lee Jaein"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2000-05-29",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-minseo",
+      "groupId": "azer",
+      "name": "민서",
+      "aliases": [
+        "민서",
+        "Minseo"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "김민서",
+              "ko-Latn": "Kim Minseo"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-10-11"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "김민서",
+        "ko-Latn": "Kim Minseo"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2000-10-11",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "azer-member-yujin",
+      "groupId": "azer",
+      "name": "유진",
+      "aliases": [
+        "유진",
+        "Yujin",
+        "Eugene"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "azer",
+          "status": "unknown",
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "최유진",
+              "ko-Latn": "Choi Yujin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2001-02-16"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/azer-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "최유진",
+        "ko-Latn": "Choi Yujin"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2001-02-16",
+      "birthDatePrecision": "day"
+    }
+  ],
+  "channels": [
+    {
+      "id": "azer-dump-youtube-1430b99b",
+      "platform": "youtube",
+      "name": "AZER",
+      "official": true,
+      "groupIds": [
+        "azer"
+      ],
+      "platformId": "UCxp1T34OW4aLe08pGqL50Kg",
+      "collectionEnabled": false,
+      "verificationStatus": "SUPPORTED",
+      "verification": {
+        "checkedAt": "2026-11-15",
+        "evidenceUrl": "https://namu.wiki/w/Azer",
+        "sources": [
+          "https://namu.wiki/w/Azer",
+          "https://www.youtube.com/channel/UCxp1T34OW4aLe08pGqL50Kg"
+        ],
+        "basis": "Dump profile channel link and live YouTube channel metadata agree on dedicated artist identity; no official-site cross-link verification performed."
+      },
+      "expectedChannelNames": [
+        "AZER"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Azer",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2021,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/Azer",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2021-03-04",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2021-03-04",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/Azer",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/Azer",
+    "https://www.kmib.co.kr/article/20210310500365",
+    "https://kprofiles.com/azer-members-profile/",
+    "https://www.kmib.co.kr/article/20210310500365"
+  ],
+  "memberRoster": {
+    "current": [],
+    "former": [],
+    "linked": [
+      "유경",
+      "소연",
+      "주연",
+      "미정",
+      "재인",
+      "민서",
+      "유진"
+    ],
+    "evidenceUrl": "https://www.kmib.co.kr/article/20210310500365",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "azer-member-youkyung",
+        "name": "유경",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-soyeon",
+        "name": "소연",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-juyeon",
+        "name": "주연",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-mijeong",
+        "name": "미정",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-jaein",
+        "name": "재인",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-minseo",
+        "name": "민서",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "azer-member-yujin",
+        "name": "유진",
+        "status": "linked",
+        "sourceUrl": "https://www.kmib.co.kr/article/20210310500365",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      }
+    ],
+    "hasUnverifiedChanges": false
+  }
+}

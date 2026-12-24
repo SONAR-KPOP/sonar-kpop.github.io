@@ -1,0 +1,1205 @@
+{
+  "id": "babymonster",
+  "name": "BABYMONSTER",
+  "aliases": [
+    "BABYMONSTER",
+    "베이비몬스터"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2024,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "babymonster-member-10c14c0afce5",
+      "groupId": "babymonster",
+      "name": "루카",
+      "aliases": [
+        "루카",
+        "RUKA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "RUKA",
+      "birthDate": "2002-03-20",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2002-03-20",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "河 井 瑠 花 (카와이 루카, Kawai Ruka)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A3%A8%EC%B9%B4%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "야마구치현 오시마군 스오오시마초",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "河 井 瑠 花 (카와이 루카, Kawai Ruka)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "야마구치현 오시마군 스오오시마초"
+    },
+    {
+      "id": "babymonster-member-089d921bb8a2",
+      "groupId": "babymonster",
+      "name": "파리타",
+      "aliases": [
+        "파리타",
+        "PHARITA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "PHARITA",
+      "birthDate": "2005-08-26",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2005-08-26",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "ภริตา บุญภักดีทวียศ (파리따 분팍디타위욧, Pharita Boonpakdeethaveeyod)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "TH"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "방콕",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "ภริตา บุญภักดีทวียศ (파리따 분팍디타위욧, Pharita Boonpakdeethaveeyod)"
+      },
+      "nationalities": [
+        "TH"
+      ],
+      "birthPlace": "방콕",
+      "educationHistory": [
+        {
+          "schoolName": "Ruamrudee International School",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%ED%8C%8C%EB%A6%AC%ED%83%80"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "babymonster-member-541fa7e802ba",
+      "groupId": "babymonster",
+      "name": "아사",
+      "aliases": [
+        "아사",
+        "ASA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "ASA",
+      "birthDate": "2006-04-17",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "ambiguousAliases": [
+        "ASA"
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2006-04-17",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "榎 並 杏 紗 (에나미 아사, Enami Asa)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "JP"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%EC%82%AC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "도쿄도",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "榎 並 杏 紗 (에나미 아사, Enami Asa)"
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "birthPlace": "도쿄도"
+    },
+    {
+      "id": "babymonster-member-fe9de00d97af",
+      "groupId": "babymonster",
+      "name": "아현",
+      "aliases": [
+        "아현",
+        "AHYEON"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "AHYEON",
+      "birthDate": "2007-04-11",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2007-04-11",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "정아현 (鄭雅譞, Jung Ahyeon)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%95%84%ED%98%84",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "강원도 춘천시 동면 만천리 (現 강원특별자치도 춘천시 동면 만천리)",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "정아현 (鄭雅譞, Jung Ahyeon)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "강원도 춘천시 동면 만천리 (現 강원특별자치도 춘천시 동면 만천리)",
+      "educationHistory": [
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴 · 실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "대룡중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "성림초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%95%84%ED%98%84"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "babymonster-member-ca1a331f18f1",
+      "groupId": "babymonster",
+      "name": "라미",
+      "aliases": [
+        "라미",
+        "RAMI"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "RAMI",
+      "birthDate": "2007-10-17",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2007-10-17",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "신하람 (申厦藍, Shin Haram)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "서울특별시 중랑구 상봉동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "신하람 (申厦藍, Shin Haram)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "서울특별시 중랑구 상봉동",
+      "educationHistory": [
+        {
+          "schoolName": "한림연예예술고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴 · 실용음악과",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "장안중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울중흥초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%9D%BC%EB%AF%B8%28BABYMONSTER%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "babymonster-member-96f22b173d89",
+      "groupId": "babymonster",
+      "name": "로라",
+      "aliases": [
+        "로라",
+        "RORA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "RORA",
+      "birthDate": "2008-08-14",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2008-08-14",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "이다인 (李茶仁, Lee Dain)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EB%9D%BC%28BABYMONSTER%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "강원도 강릉시 내곡동 (現 강원특별자치도 강릉시 내곡동 )",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "이다인 (李茶仁, Lee Dain)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "강원도 강릉시 내곡동 (現 강원특별자치도 강릉시 내곡동 )"
+    },
+    {
+      "id": "babymonster-member-5d0635122ece",
+      "groupId": "babymonster",
+      "name": "치키타",
+      "aliases": [
+        "치키타",
+        "CHIQUITA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "babymonster",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+          "sourceCheckedAt": "2026-11-08",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "nameEn": "CHIQUITA",
+      "birthDate": "2009-02-17",
+      "birthDatePrecision": "day",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "nameEn": {
+          "sourceUrl": "https://yg-babymonster-official.jp/profile/",
+          "checkedAt": "2026-11-14",
+          "sourceType": "official-profile"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "2009-02-17",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "ริรชา พรเดชาพิพัฒ (리라차 펀데샤피팟, Riracha Pondechaphiphat)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "TH"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%B9%98%ED%82%A4%ED%83%80",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "나콘랏차시마주",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "legalNames": {
+        "und": "ริรชา พรเดชาพิพัฒ (리라차 펀데샤피팟, Riracha Pondechaphiphat)"
+      },
+      "nationalities": [
+        "TH"
+      ],
+      "birthPlace": "나콘랏차시마주"
+    }
+  ],
+  "channels": [
+    {
+      "id": "babymonster-official",
+      "platform": "youtube",
+      "name": "BABYMONSTER",
+      "official": true,
+      "groupIds": [
+        "babymonster"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "BABYMONSTER",
+        "베이비몬스터"
+      ],
+      "handle": "@BABYMONSTER",
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/@BABYMONSTER",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/@BABYMONSTER",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q115967938",
+          "https://kprofiles.com/babymonster-members-profile/",
+          "https://kpop.fandom.com/wiki/BABYMONSTER",
+          "https://world.kbs.co.kr/service/contents_view.htm?board_seq=451341&id=&lang=j&menu_cate=artist&page=2"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=451341&id=&lang=j&menu_cate=artist&page=2",
+          "basis": "KBS artist profile official channel link; YG official reports cross-check"
+        }
+      },
+      "platformId": "UCqwUnggBBct-AY2lAdI88jQ",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "expectedHandles": [
+        "@BABYMONSTER"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "verified",
+  "memberRoster": {
+    "current": [
+      "루카",
+      "파리타",
+      "아사",
+      "아현",
+      "라미",
+      "로라",
+      "치키타"
+    ],
+    "former": [],
+    "evidenceUrl": "https://ygfamily.com/jp/artists/babymonster/profile",
+    "checkedAt": "2026-11-08",
+    "entrySources": [
+      {
+        "memberId": "babymonster-member-10c14c0afce5",
+        "name": "루카",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-089d921bb8a2",
+        "name": "파리타",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-541fa7e802ba",
+        "name": "아사",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-fe9de00d97af",
+        "name": "아현",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-ca1a331f18f1",
+        "name": "라미",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-96f22b173d89",
+        "name": "로라",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "babymonster-member-5d0635122ece",
+        "name": "치키타",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDate": "2024-04-01",
+  "debutDateSources": [
+    {
+      "sourceUrl": "https://ygfamily.com/en/artists/babymonster/profile",
+      "checkedAt": "2026-11-14",
+      "sourceType": "official-profile"
+    }
+  ],
+  "agencyHistory": [
+    {
+      "agencyId": "yg-entertainment",
+      "name": "YG Entertainment",
+      "status": "current",
+      "sourceUrl": "https://ygfamily.com/en/artists/babymonster/profile",
+      "sourceType": "official-artist-roster",
+      "verificationStatus": "VERIFIED",
+      "checkedAt": "2026-11-15",
+      "evidence": [
+        {
+          "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "role": "agency"
+    }
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2024,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2024-04-01",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/BABYMONSTER"
+  ],
+  "debutDatePrecision": "day",
+  "profileSources": {
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/BABYMONSTER",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "id": "awu",
+  "name": "AWU",
+  "aliases": [
+    "AWU",
+    "아우"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "awu-member-lola",
+      "groupId": "awu",
+      "name": "로라",
+      "aliases": [
+        "로라",
+        "Lola"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "awu",
+          "status": "current",
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "최유정",
+              "ko-Latn": "Choi Yujeong"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2001-02-22"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "최유정",
+        "ko-Latn": "Choi Yujeong"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2001-02-22",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "awu-member-dia",
+      "groupId": "awu",
+      "name": "디아",
+      "aliases": [
+        "디아",
+        "Dia"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "awu",
+          "status": "current",
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "최은지",
+              "ko-Latn": "Choi Eunji"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2001-07-16"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "최은지",
+        "ko-Latn": "Choi Eunji"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2001-07-16",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "awu-member-uchae",
+      "groupId": "awu",
+      "name": "유채",
+      "aliases": [
+        "유채",
+        "U_Chae"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "awu",
+          "status": "current",
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "정다정",
+              "ko-Latn": "Jung Dajeong"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2003-07-31"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "정다정",
+        "ko-Latn": "Jung Dajeong"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2003-07-31",
+      "birthDatePrecision": "day"
+    }
+  ],
+  "channels": [
+    {
+      "id": "awu-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "awu"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCY2iucz_q49yPcDAYU25ykA",
+      "name": "AWU",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/awu-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/@AWUofc",
+          "https://kprofiles.com/awu-members-profile/",
+          "https://kpop.fandom.com/wiki/AWU"
+        ]
+      },
+      "handle": "@AWUofc",
+      "expectedHandles": [
+        "@AWUofc"
+      ],
+      "expectedChannelNames": [
+        "AWU"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "memberRoster": {
+    "current": [
+      "로라",
+      "디아",
+      "유채"
+    ],
+    "former": [],
+    "linked": [],
+    "evidenceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "awu-member-lola",
+        "name": "로라",
+        "status": "current",
+        "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "awu-member-dia",
+        "name": "디아",
+        "status": "current",
+        "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "awu-member-uchae",
+        "name": "유채",
+        "status": "current",
+        "sourceUrl": "https://deadrhetoric.com/features/awu-united-in-charm/",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      }
+    ],
+    "hasUnverifiedChanges": false
+  },
+  "sourceDocuments": [
+    "https://deadrhetoric.com/features/awu-united-in-charm/",
+    "https://kprofiles.com/awu-members-profile/"
+  ],
+  "debutDate": "2026-04-09",
+  "debutDatePrecision": "day",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+      "sourceType": "secondary-profile",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+      "sourceType": "secondary-profile",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+        "sourceType": "secondary-profile",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "2026-04-09"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+        "sourceType": "secondary-profile",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "day"
+      }
+    ]
+  },
+  "agencyHistory": [
+    {
+      "agencyId": null,
+      "name": "무소속",
+      "role": "agency",
+      "status": "independent",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://kprofiles.com/awu-members-profile/",
+      "sourceType": "secondary-profile",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  ]
+}
