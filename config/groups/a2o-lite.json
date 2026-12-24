@@ -1,0 +1,1643 @@
+{
+  "id": "a2o-lite",
+  "name": "A2O LITE",
+  "aliases": [
+    "A2O LITE",
+    "에이투오 라이트"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "a2o-lite-member-young",
+      "groupId": "a2o-lite",
+      "name": "영",
+      "aliases": [
+        "영",
+        "Young"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2008-10-27"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "정시영",
+              "ko-Latn": "Jeong Si-young"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2008-10-27",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "정시영",
+        "ko-Latn": "Jeong Si-young"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-oa",
+      "groupId": "a2o-lite",
+      "name": "오아",
+      "aliases": [
+        "오아",
+        "Oa"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%EC%98%A4%EC%95%84",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": "2013-02-08"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%EC%98%A4%EC%95%84",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%EC%98%A4%EC%95%84",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": [
+              "JP",
+              "US"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%EC%98%A4%EC%95%84",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": {
+              "en": "Olivia Angel",
+              "ko": "올리비아 에인절"
+            }
+          },
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "en": "Olivia Angel",
+              "ko": "올리비아 엔젤"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EC%98%A4%EC%95%84",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%EC%98%A4%EC%95%84",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2013-02-08",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "JP",
+        "US"
+      ],
+      "legalNames": {
+        "en": "Olivia Angel",
+        "ko": "올리비아 에인절"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-ayune",
+      "groupId": "a2o-lite",
+      "name": "아윤",
+      "aliases": [
+        "아윤",
+        "Ayune"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2013-01-29"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "심아윤",
+              "ko-Latn": "Shim Ah-yun"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2013-01-29",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "심아윤",
+        "ko-Latn": "Shim Ah-yun"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-aijing",
+      "groupId": "a2o-lite",
+      "name": "아이찡",
+      "aliases": [
+        "아이찡",
+        "Aijing"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2013-04-24"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "CN"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "zh-Hans": "盛艾敬",
+              "zh-Latn": "Shèng Àijìng",
+              "ko": "셩아이징"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2013-04-24",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "CN"
+      ],
+      "legalNames": {
+        "zh-Hans": "盛艾敬",
+        "zh-Latn": "Shèng Àijìng",
+        "ko": "셩아이징"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-himeki",
+      "groupId": "a2o-lite",
+      "name": "히메키",
+      "aliases": [
+        "히메키",
+        "Himeki"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "https://kprofiles.com/a2o-lite-members-profile/"
+          ]
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": "2009-10-05"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": [
+              "JP"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "conflict_detected",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%9E%88%EB%A9%94%ED%82%A4",
+              "https://kprofiles.com/a2o-lite-members-profile/"
+            ],
+            "value": {
+              "ja": "山本姫絹",
+              "ja-Hira": "やまもと ひめき",
+              "ja-Latn": "Yamamoto Himeki",
+              "ko": "야마모토 히메키"
+            }
+          },
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "conflict_detected",
+            "value": {
+              "ja": "山本姫希",
+              "ja-Latn": "Yamamoto Himeki",
+              "ko": "야마모토 히메키"
+            }
+          }
+        ]
+      },
+      "birthDate": "2009-10-05",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "JP"
+      ],
+      "legalNameStatus": "unconfirmed"
+    },
+    {
+      "id": "a2o-lite-member-rada",
+      "groupId": "a2o-lite",
+      "name": "라다",
+      "aliases": [
+        "라다",
+        "Rada"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2011-04-11"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "TH"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "th": "รดา กาญจนพฤกษ์",
+              "th-Latn": "Rada Kanjanapruk",
+              "ko": "라다 깐짜나프륵"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2011-04-11",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "TH"
+      ],
+      "legalNames": {
+        "th": "รดา กาญจนพฤกษ์",
+        "th-Latn": "Rada Kanjanapruk",
+        "ko": "라다 깐짜나프륵"
+      },
+      "legalNameStatus": "registered",
+      "legalNameHistory": [
+        {
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "value": "ธนันต์รดา ธนชัยมงคลศิริ",
+          "language": "th"
+        },
+        {
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "value": "Tananrada Tanachaimongkolsiri",
+          "language": "th-Latn"
+        },
+        {
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "value": "타난라다 타나차이몽콘시리",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "a2o-lite-member-xili",
+      "groupId": "a2o-lite",
+      "name": "시리",
+      "aliases": [
+        "시리",
+        "Xili"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2010-11-06"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "CN"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "zh-Hans": "梁淅沥",
+              "zh-Latn": "Liáng Xīlì",
+              "ko": "량시리"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2010-11-06",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "CN"
+      ],
+      "legalNames": {
+        "zh-Hans": "梁淅沥",
+        "zh-Latn": "Liáng Xīlì",
+        "ko": "량시리"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-vora",
+      "groupId": "a2o-lite",
+      "name": "보라",
+      "aliases": [
+        "보라",
+        "Vora"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2010-02-10"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이은지",
+              "ko-Latn": "Lee Eun-ji"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2010-02-10",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이은지",
+        "ko-Latn": "Lee Eun-ji"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "a2o-lite-member-merci",
+      "groupId": "a2o-lite",
+      "name": "메르시",
+      "aliases": [
+        "메르시",
+        "Merci"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "a2o-lite",
+          "status": "current",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+            "https://namu.moe/w/A2O%20LITE"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=5217450",
+              "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+              "https://namu.moe/w/A2O%20LITE"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2011-05-31"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "CN"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "zh-Hans": "马西桐",
+              "zh-Latn": "Mǎ Xītóng",
+              "ko": "마시퉁"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/a2o-lite-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2011-05-31",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "CN"
+      ],
+      "legalNames": {
+        "zh-Hans": "马西桐",
+        "zh-Latn": "Mǎ Xītóng",
+        "ko": "마시퉁"
+      },
+      "legalNameStatus": "registered"
+    }
+  ],
+  "channels": [
+    {
+      "id": "a2o-lite-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "a2o-lite"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCw98hcIDLRffhOC1_ttd4Zg",
+      "name": "A2O LITE",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCw98hcIDLRffhOC1_ttd4Zg",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCw98hcIDLRffhOC1_ttd4Zg",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://kprofiles.com/a2o-lite-members-profile/",
+          "https://kpop.fandom.com/wiki/A2O_LITE"
+        ]
+      },
+      "handle": "@A2OLITE",
+      "expectedHandles": [
+        "@A2OLITE"
+      ],
+      "expectedChannelNames": [
+        "A2O LITE"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "memberRoster": {
+    "current": [
+      "영",
+      "오아",
+      "아윤",
+      "아이찡",
+      "히메키",
+      "라다",
+      "시리",
+      "보라",
+      "메르시"
+    ],
+    "former": [],
+    "linked": [],
+    "evidenceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "a2o-lite-member-young",
+        "name": "영",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-oa",
+        "name": "오아",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-ayune",
+        "name": "아윤",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-aijing",
+        "name": "아이찡",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-himeki",
+        "name": "히메키",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-rada",
+        "name": "라다",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-xili",
+        "name": "시리",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-vora",
+        "name": "보라",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      },
+      {
+        "memberId": "a2o-lite-member-merci",
+        "name": "메르시",
+        "status": "current",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=5217450",
+          "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+          "https://namu.moe/w/A2O%20LITE"
+        ]
+      }
+    ],
+    "hasUnverifiedChanges": false
+  },
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "2026-10-13"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "day"
+      }
+    ]
+  },
+  "debutDate": "2026-10-13",
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-ae5334a103a84cd5",
+      "name": "A2O엔터테인먼트",
+      "sourceDocumentTitle": "A2O엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=5217450",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  ],
+  "sourceDocuments": [
+    "https://www.melon.com/artist/detail.htm?artistId=5217450",
+    "https://www.soompi.com/article/1878391wpp/lee-soo-mans-new-groups-a2o-lite-and-a2o-soul-unveil-profile-photos",
+    "https://namu.moe/w/A2O%20LITE"
+  ]
+}

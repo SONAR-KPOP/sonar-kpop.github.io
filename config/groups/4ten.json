@@ -1,0 +1,1210 @@
+{
+  "id": "4ten",
+  "name": "4TEN",
+  "aliases": [
+    "4TEN",
+    "포텐"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "4ten-member-hyeji",
+      "groupId": "4ten",
+      "name": "혜지",
+      "aliases": [
+        "혜지",
+        "Hyeji"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1992-04-02"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "정혜지",
+              "ko-Latn": "Jung Hye-ji"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1992-04-02",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "정혜지",
+        "ko-Latn": "Jung Hye-ji"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-hyejin",
+      "groupId": "4ten",
+      "name": "혜진",
+      "aliases": [
+        "혜진",
+        "Hyejin"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1996-11-21"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "백혜진",
+              "ko-Latn": "Baek Hye-jin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1996-11-21",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "백혜진",
+        "ko-Latn": "Baek Hye-jin"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-tem",
+      "groupId": "4ten",
+      "name": "TEM",
+      "aliases": [
+        "TEM",
+        "탬"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": "2015-06-19"
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1990-02-13"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "탬공주",
+              "en": "Esther Tham"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1990-02-13",
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "ko": "탬공주",
+        "en": "Esther Tham"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-eujin",
+      "groupId": "4ten",
+      "name": "유진",
+      "aliases": [
+        "유진",
+        "Eujin"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": "2015-06-19"
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1993-12-03"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "강유진",
+              "ko-Latn": "Kang Yoo-jin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1993-12-03",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "강유진",
+        "ko-Latn": "Kang Yoo-jin"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-heeo",
+      "groupId": "4ten",
+      "name": "히오",
+      "aliases": [
+        "히오",
+        "HeeO"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": "2015-06-19",
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1994-05-02"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "곽히오",
+              "ko-Latn": "Kwak Hee-oh"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1994-05-02",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "곽히오",
+        "ko-Latn": "Kwak Hee-oh"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-yun",
+      "groupId": "4ten",
+      "name": "윤",
+      "aliases": [
+        "윤",
+        "Yun"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": "2015-06-19",
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1994-09-23"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "허윤",
+              "ko-Latn": "Heo Yoon"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1994-09-23",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "허윤",
+        "ko-Latn": "Heo Yoon"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4ten-member-hajeong",
+      "groupId": "4ten",
+      "name": "하정",
+      "aliases": [
+        "하정",
+        "Hajeong"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4ten",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": "2015-06-19",
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "https://www.melon.com/artist/detail.htm?artistId=783364",
+            "https://en.wikipedia.org/wiki/4Ten"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+              "https://www.melon.com/artist/detail.htm?artistId=783364",
+              "https://en.wikipedia.org/wiki/4Ten"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1997-09-23"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이하정",
+              "ko-Latn": "Lee Ha-jeong"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4ten-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1997-09-23",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이하정",
+        "ko-Latn": "Lee Ha-jeong"
+      },
+      "legalNameStatus": "registered"
+    }
+  ],
+  "channels": [
+    {
+      "id": "4ten-official",
+      "platform": "youtube",
+      "name": "포텐 (4TEN)",
+      "platformId": "UCGSOr1otx1IkFFoyIPcHX9A",
+      "official": true,
+      "groupIds": [
+        "4ten"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "4TEN",
+        "포텐",
+        "포텐 (4TEN)"
+      ],
+      "expectedHandles": [
+        "@POTENjungle"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCGSOr1otx1IkFFoyIPcHX9A",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCGSOr1otx1IkFFoyIPcHX9A",
+          "https://kprofiles.com/4ten-members-profile/",
+          "https://kpop.fandom.com/wiki/4TEN"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://www.youtube.com/channel/UCGSOr1otx1IkFFoyIPcHX9A",
+          "basis": "Direct page review: Official Artist Channel label, @POTENjungle handle, description 4TEN Official YouTube Channel and original group MVs."
+        }
+      },
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@POTENjungle"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "verified",
+  "memberRoster": {
+    "current": [],
+    "former": [
+      "혜지",
+      "혜진",
+      "TEM",
+      "유진",
+      "히오",
+      "윤",
+      "하정"
+    ],
+    "linked": [],
+    "evidenceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "4ten-member-hyeji",
+        "name": "혜지",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-hyejin",
+        "name": "혜진",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-tem",
+        "name": "TEM",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-eujin",
+        "name": "유진",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-heeo",
+        "name": "히오",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-yun",
+        "name": "윤",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      },
+      {
+        "memberId": "4ten-member-hajeong",
+        "name": "하정",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+          "https://www.melon.com/artist/detail.htm?artistId=783364",
+          "https://en.wikipedia.org/wiki/4Ten"
+        ]
+      }
+    ],
+    "hasUnverifiedChanges": false,
+    "formerEvidenceUrl": "https://kprofiles.com/4ten-members-profile/"
+  },
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "2014-08-26"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "day"
+      }
+    ]
+  },
+  "debutDate": "2014-08-26",
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-90bf22e7e74fa5d5",
+      "name": "정글엔터테인먼트",
+      "sourceDocumentTitle": "정글엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2014-08-26",
+      "endDate": "2018-11-20",
+      "sourceUrl": "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.moe/w/%ED%8F%AC%ED%85%90(%EC%95%84%EC%9D%B4%EB%8F%8C)",
+    "https://www.melon.com/artist/detail.htm?artistId=783364",
+    "https://en.wikipedia.org/wiki/4Ten"
+  ]
+}

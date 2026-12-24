@@ -1,0 +1,195 @@
+{
+  "id": "3ye",
+  "name": "3YE",
+  "aliases": [
+    "3YE",
+    "써드아이"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2019,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "3ye-official",
+      "platform": "youtube",
+      "name": "3YE OFFICIAL",
+      "official": true,
+      "groupIds": [
+        "3ye"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "3YE",
+        "써드아이",
+        "3YE OFFICIAL"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCz39fXOBeGVe6OGUUL6v7Og",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCz39fXOBeGVe6OGUUL6v7Og",
+          "https://www.wikidata.org/wiki/Q65269682",
+          "https://kprofiles.com/3ye-members-profile/",
+          "https://kpop.fandom.com/wiki/3YE",
+          "https://weverse.io/3ye/highlight"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-06",
+          "evidenceUrl": "https://weverse.io/3ye/highlight",
+          "basis": "Dedicated artist channel reference; runtime API identity validation required. Agency-only sources are excluded."
+        }
+      },
+      "platformId": "UCz39fXOBeGVe6OGUUL6v7Og",
+      "verificationStatus": "VERIFIED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true,
+      "handle": "@3YEOFFICIAL",
+      "expectedHandles": [
+        "@3YEOFFICIAL"
+      ]
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "dedicated-reference",
+  "officialLinks": [
+    {
+      "platform": "weverse",
+      "url": "https://weverse.io/3ye",
+      "evidenceUrl": "https://weverse.io/3ye/highlight",
+      "checkedAt": "2026-11-06"
+    }
+  ],
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2019,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2019-05-21",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2019-05-21",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/3YE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/3YE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/3YE"
+  ],
+  "memberRoster": {
+    "current": [
+      "유림",
+      "유지",
+      "하은"
+    ],
+    "former": [],
+    "evidenceUrl": "https://namu.wiki/w/3YE",
+    "formerEvidenceUrl": "https://namu.wiki/w/3YE",
+    "checkedAt": "2026-11-16",
+    "verificationStatus": "namuwiki_collected",
+    "asOf": "2026-08-29",
+    "entrySources": [
+      {
+        "memberId": "person-84829e607f961859",
+        "name": "유림",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-905944af0ed05141",
+        "name": "유지",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "person-9d54365ec4e2eecc",
+        "name": "하은",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/3YE",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-48d48b3236cd7040",
+      "name": "GH엔터테인먼트",
+      "sourceDocumentTitle": "GH엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2019-05-21",
+      "endDate": "2024-11-15",
+      "sourceUrl": "https://namu.wiki/w/3YE",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}

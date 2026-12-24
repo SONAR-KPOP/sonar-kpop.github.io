@@ -1,0 +1,782 @@
+{
+  "id": "4l",
+  "name": "4L",
+  "aliases": [
+    "4L",
+    "포엘"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "4l-member-chany",
+      "groupId": "4l",
+      "name": "차니",
+      "aliases": [
+        "차니",
+        "Chany"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4l",
+          "status": "former",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "https://sports.donga.com/home/article/all/20140808/65655998/1",
+            "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=780354",
+              "https://sports.donga.com/home/article/all/20140808/65655998/1",
+              "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1989-02-21"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박찬희",
+              "ko-Latn": "Park Chanhee"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1989-02-21",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박찬희",
+        "ko-Latn": "Park Chanhee"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4l-member-yeseul",
+      "groupId": "4l",
+      "name": "예슬",
+      "aliases": [
+        "예슬",
+        "Yeseul"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4l",
+          "status": "former",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "https://sports.donga.com/home/article/all/20140808/65655998/1",
+            "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=780354",
+              "https://sports.donga.com/home/article/all/20140808/65655998/1",
+              "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1989-03-06"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "강예원",
+              "ko-Latn": "Kang Yewon"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1989-03-06",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "강예원",
+        "ko-Latn": "Kang Yewon"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4l-member-jayoung",
+      "groupId": "4l",
+      "name": "자영",
+      "aliases": [
+        "자영",
+        "Jayoung"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4l",
+          "status": "former",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "https://sports.donga.com/home/article/all/20140808/65655998/1",
+            "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=780354",
+              "https://sports.donga.com/home/article/all/20140808/65655998/1",
+              "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1990-06-20"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "유자영",
+              "ko-Latn": "Yoo Jayoung"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1990-06-20",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "유자영",
+        "ko-Latn": "Yoo Jayoung"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "4l-member-jna",
+      "groupId": "4l",
+      "name": "제이나",
+      "aliases": [
+        "제이나",
+        "J-NA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "4l",
+          "status": "former",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "sourceType": "music-directory",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "https://sports.donga.com/home/article/all/20140808/65655998/1",
+            "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+            "sourceType": "music-directory",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.melon.com/artist/detail.htm?artistId=780354",
+              "https://sports.donga.com/home/article/all/20140808/65655998/1",
+              "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1988-09-01"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "정진화",
+              "ko-Latn": "Jung Jinhwa"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/4l-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1988-09-01",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "정진화",
+        "ko-Latn": "Jung Jinhwa"
+      },
+      "legalNameStatus": "registered"
+    }
+  ],
+  "channels": [
+    {
+      "id": "4l-official",
+      "platform": "youtube",
+      "name": "4L",
+      "official": true,
+      "groupIds": [
+        "4l"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "4L",
+        "Four Ladies",
+        "official4Ladies",
+        "포엘"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://kprofiles.com/4l-members-profile/",
+        "basis": "Dedicated artist channel reference; runtime API identity validation required. Agency-only sources are excluded."
+      },
+      "handle": "@official4Ladies"
+    }
+  ],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "dedicated-reference",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2014,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2014-08-04",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2014-08-04",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+    "https://www.melon.com/artist/detail.htm?artistId=780354",
+    "https://sports.donga.com/home/article/all/20140808/65655998/1",
+    "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "4l",
+      "channelUrl": "https://www.youtube.com/user/official4Ladies",
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "Four Ladies",
+      "channelId": "UCsN1jD8ENkcbpVeaFgSdwlQ",
+      "lastCheckedAt": "2026-11-15T17:12:05.825557Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-85424d7c6e77593a",
+      "name": "제이드콘텐츠미디어",
+      "sourceDocumentTitle": "제이드콘텐츠미디어",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-12-21",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected",
+      "sourceUrls": [
+        "https://namu.wiki/w/%ED%8F%AC%EC%97%98",
+        "https://kprofiles.com/4l-members-profile/"
+      ]
+    }
+  ],
+  "memberRoster": {
+    "current": [],
+    "former": [
+      "차니",
+      "예슬",
+      "자영",
+      "제이나"
+    ],
+    "linked": [],
+    "evidenceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "4l-member-chany",
+        "name": "차니",
+        "status": "former",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "https://sports.donga.com/home/article/all/20140808/65655998/1",
+          "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+        ]
+      },
+      {
+        "memberId": "4l-member-yeseul",
+        "name": "예슬",
+        "status": "former",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "https://sports.donga.com/home/article/all/20140808/65655998/1",
+          "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+        ]
+      },
+      {
+        "memberId": "4l-member-jayoung",
+        "name": "자영",
+        "status": "former",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "https://sports.donga.com/home/article/all/20140808/65655998/1",
+          "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+        ]
+      },
+      {
+        "memberId": "4l-member-jna",
+        "name": "제이나",
+        "status": "former",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=780354",
+        "sourceType": "music-directory",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.melon.com/artist/detail.htm?artistId=780354",
+          "https://sports.donga.com/home/article/all/20140808/65655998/1",
+          "https://namu.moe/w/%ED%8F%AC%EC%97%98"
+        ]
+      }
+    ],
+    "hasUnverifiedChanges": false,
+    "formerEvidenceUrl": "https://kprofiles.com/4l-members-profile/"
+  }
+}
