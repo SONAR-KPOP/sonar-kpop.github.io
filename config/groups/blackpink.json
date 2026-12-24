@@ -1,0 +1,953 @@
+{
+  "id": "blackpink",
+  "name": "BLACKPINK",
+  "aliases": [
+    "BLACKPINK",
+    "블랙핑크"
+  ],
+  "gender": "girl",
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "bp-jisoo",
+      "groupId": "blackpink",
+      "name": "지수",
+      "aliases": [
+        "JISOO",
+        "지수"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "blackpink",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/blackpink/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1995-01-03",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김지수 (金智秀, Kim Jisoo)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 군포시 산본동",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1995-01-03",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "김지수 (金智秀, Kim Jisoo)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 군포시 산본동",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-8e63aaf1a9c1d6fd",
+          "name": "BLISSOO",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-1e69f1d1c1d09c6f",
+          "name": "워너 레코드",
+          "status": "current",
+          "role": "label",
+          "sourceUrl": "https://namu.wiki/w/%EC%A7%80%EC%88%98%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "과천중앙고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%EC%88%98%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "용호중학교",
+          "schoolType": "중학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%EC%88%98%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "과천중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%EC%88%98%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "태을초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A7%80%EC%88%98%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "bp-jennie",
+      "groupId": "blackpink",
+      "name": "제니",
+      "aliases": [
+        "JENNIE",
+        "제니"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "blackpink",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/blackpink/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1996-01-16",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "김제니 (金제니, Kim Jennie)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "경기도 성남시 분당구 야탑동 분당차병원",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1996-01-16",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "김제니 (金제니, Kim Jennie)"
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "birthPlace": "경기도 성남시 분당구 야탑동 분당차병원",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-20b436ab16415f66",
+          "name": "OA",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-35fad9c3a0aaf959",
+          "name": "Columbia Records UK",
+          "status": "current",
+          "role": "label",
+          "sourceUrl": "https://namu.wiki/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "청담고등학교",
+          "schoolType": "고등학교",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "Waikowhai Intermediate School",
+          "schoolType": "단계 미확인",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "ACG Parnell College",
+          "schoolType": "대학",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "청담중학교",
+          "schoolType": "중학교",
+          "educationStatus": "졸업",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        },
+        {
+          "schoolName": "서울청담초등학교",
+          "schoolType": "초등학교",
+          "educationStatus": "전학",
+          "details": null,
+          "evidenceUrls": [
+            "https://namu.moe/w/%EC%A0%9C%EB%8B%88%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "bp-rose",
+      "groupId": "blackpink",
+      "name": "로제",
+      "aliases": [
+        "ROSÉ",
+        "로제"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "blackpink",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/blackpink/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1997-02-11",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "박채영 (朴彩英, Park Chaeyoung)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "KR",
+              "NZ"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "뉴질랜드 오클랜드 지방 오클랜드",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1997-02-11",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "박채영 (朴彩英, Park Chaeyoung)"
+      },
+      "nationalities": [
+        "KR",
+        "NZ"
+      ],
+      "birthPlace": "뉴질랜드 오클랜드 지방 오클랜드",
+      "agencyHistory": [
+        {
+          "agencyId": "the-black-label",
+          "name": "THEBLACKLABEL",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-4ad47d44ef37db7b",
+          "name": "Atlantic Records UK",
+          "status": "current",
+          "role": "label",
+          "sourceUrl": "https://namu.wiki/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "Canterbury Girls' Secondary College",
+          "schoolType": "대학",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A1%9C%EC%A0%9C%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    },
+    {
+      "id": "bp-lisa",
+      "groupId": "blackpink",
+      "name": "리사",
+      "aliases": [
+        "LISA",
+        "리사"
+      ],
+      "membershipHistory": [
+        {
+          "groupId": "blackpink",
+          "status": "current",
+          "sourceUrl": "https://ygfamily.com/jp/artists/blackpink/profile",
+          "sourceCheckedAt": null,
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "1997-03-27",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "day",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": {
+              "und": "ลลิษา มโนบาล (라리사 마노반, Lalisa Manobal)"
+            },
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": [
+              "TH"
+            ],
+            "verificationStatus": "namuwiki_collected"
+          }
+        ],
+        "birthPlace": [
+          {
+            "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+            "dumpDate": "2026-08-29",
+            "checkedAt": "2026-11-16",
+            "sourceType": "namuwiki-dump",
+            "independenceKey": "namuwiki-2026-08-29",
+            "value": "태국 부리람주 사특군",
+            "verificationStatus": "namuwiki_collected"
+          }
+        ]
+      },
+      "birthDate": "1997-03-27",
+      "profileSources": {
+        "birthDate": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "legalNames": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "nationalities": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        "birthPlace": {
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-16",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      },
+      "birthDatePrecision": "day",
+      "legalNames": {
+        "und": "ลลิษา มโนบาล (라리사 마노반, Lalisa Manobal)"
+      },
+      "nationalities": [
+        "TH"
+      ],
+      "birthPlace": "태국 부리람주 사특군",
+      "agencyHistory": [
+        {
+          "agencyId": "namu-company-b59b845a4573cbd2",
+          "name": "LLOUD",
+          "status": "current",
+          "role": "agency",
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        },
+        {
+          "agencyId": "namu-company-b5bc5bf232810668",
+          "name": "RCA Label Group UK",
+          "status": "current",
+          "role": "label",
+          "sourceUrl": "https://namu.wiki/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "educationHistory": [
+        {
+          "schoolName": "Praphamontree 2 School",
+          "schoolType": "단계 미확인",
+          "educationStatus": null,
+          "details": "중퇴",
+          "evidenceUrls": [
+            "https://namu.moe/w/%EB%A6%AC%EC%82%AC%28BLACKPINK%29"
+          ],
+          "verificationStatus": "public_source"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "bp-official",
+      "platform": "youtube",
+      "handle": "@BLACKPINK",
+      "name": "BLACKPINK",
+      "official": true,
+      "groupIds": [
+        "blackpink"
+      ],
+      "collectionEnabled": true,
+      "expectedChannelNames": [
+        "BLACKPINK",
+        "블랙핑크"
+      ],
+      "platformId": "UCOmHUn--16B90oW2L6FRR3A",
+      "verificationStatus": "VERIFIED",
+      "expectedHandles": [
+        "@BLACKPINK"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCOmHUn--16B90oW2L6FRR3A",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCOmHUn--16B90oW2L6FRR3A",
+          "https://kpopdiscover.com/ja/official-links/",
+          "https://www.wikidata.org/wiki/Q25056945",
+          "https://kpop.fandom.com/wiki/BLACKPINK"
+        ],
+        "previousReview": {
+          "checkedAt": "2026-11-08",
+          "evidenceUrl": "https://www.youtube.com/channel/UCOmHUn--16B90oW2L6FRR3A",
+          "supportingEvidenceUrl": "https://ygfamily.com/en/artists/blackpink/main",
+          "basis": "Dedicated artist YouTube identity cross-checked with its official artist site."
+        }
+      },
+      "channelType": "group_official",
+      "isOfficialArtistChannel": true
+    }
+  ],
+  "debutYear": 2016,
+  "memberRoster": {
+    "current": [
+      "지수",
+      "제니",
+      "로제",
+      "리사"
+    ],
+    "former": [],
+    "evidenceUrl": "https://ygfamily.com/jp/artists/blackpink/profile",
+    "entrySources": [
+      {
+        "memberId": "bp-jisoo",
+        "name": "지수",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "bp-jennie",
+        "name": "제니",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "bp-rose",
+        "name": "로제",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "memberId": "bp-lisa",
+        "name": "리사",
+        "status": "current",
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "hasUnverifiedChanges": true
+  },
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2016,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2016-08-08",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2016-08-08",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/BLACKPINK"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "yg-entertainment",
+      "name": "YG Entertainment",
+      "sourceDocumentTitle": "YG엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-dcce46e4cbab6cbb",
+      "name": "The Orchard",
+      "sourceDocumentTitle": "The Orchard",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-a44325ba3edf4cf3",
+      "name": "폴리도르 레코드",
+      "sourceDocumentTitle": "폴리도르 레코드",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-8947ef5d8afc98cd",
+      "name": "YGEX",
+      "sourceDocumentTitle": "YGEX",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/BLACKPINK",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ]
+}
