@@ -1,0 +1,1365 @@
+{
+  "id": "botopass",
+  "name": "BOTOPASS",
+  "aliases": [
+    "BOTOPASS",
+    "보토패스"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "botopass-member-seoyoon",
+      "groupId": "botopass",
+      "name": "서윤",
+      "aliases": [
+        "서윤",
+        "Seoyoon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1995-01-26"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "김수영",
+              "ko-Latn": "Kim Su Young"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1995-01-26",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "김수영",
+        "ko-Latn": "Kim Su Young"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-cuixiang",
+      "groupId": "botopass",
+      "name": "최상",
+      "aliases": [
+        "최상",
+        "Cui Xiang"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1995-01-26"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "CN"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "zh-Hans": "崔翔",
+              "zh-Latn": "Cuī Xiáng",
+              "ko": "추이샹"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1995-01-26",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "CN"
+      ],
+      "legalNames": {
+        "zh-Hans": "崔翔",
+        "zh-Latn": "Cuī Xiáng",
+        "ko": "추이샹"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-jiwon",
+      "groupId": "botopass",
+      "name": "지원",
+      "aliases": [
+        "지원",
+        "Jiwon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1997-03-17"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박지원",
+              "ko-Latn": "Park Ji Won"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1997-03-17",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박지원",
+        "ko-Latn": "Park Ji Won"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-ria",
+      "groupId": "botopass",
+      "name": "리아",
+      "aliases": [
+        "리아",
+        "Ria"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1998-02-03"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "JP"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ja": "桑山莉綾",
+              "ja-Latn": "Kuwayama Ria",
+              "ko": "쿠와야마 리아"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1998-02-03",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "JP"
+      ],
+      "legalNames": {
+        "ja": "桑山莉綾",
+        "ja-Latn": "Kuwayama Ria",
+        "ko": "쿠와야마 리아"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-mihee",
+      "groupId": "botopass",
+      "name": "미희",
+      "aliases": [
+        "미희",
+        "Mihee"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-08-24"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이미희",
+              "ko-Latn": "Lee Mi Hee"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2000-08-24",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이미희",
+        "ko-Latn": "Lee Mi Hee"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-harin",
+      "groupId": "botopass",
+      "name": "하린",
+      "aliases": [
+        "하린",
+        "Harin"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2000-12-07"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "서하린",
+              "ko-Latn": "Seo Ha Rin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2000-12-07",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "서하린",
+        "ko-Latn": "Seo Ha Rin"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-shiho",
+      "groupId": "botopass",
+      "name": "시호",
+      "aliases": [
+        "시호",
+        "Shiho"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2001-08-22"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "권수빈",
+              "ko-Latn": "Kwon Su Bin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2001-08-22",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "권수빈",
+        "ko-Latn": "Kwon Su Bin"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "botopass-member-ahyoon",
+      "groupId": "botopass",
+      "name": "아윤",
+      "aliases": [
+        "아윤",
+        "Ahyoon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "botopass",
+          "status": "former",
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+            "https://zh.wikipedia.org/wiki/BOTOPASS"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+              "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+              "https://zh.wikipedia.org/wiki/BOTOPASS"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2004-10-23"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "최수빈",
+              "ko-Latn": "Choi Su Bin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "2004-10-23",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "최수빈",
+        "ko-Latn": "Choi Su Bin"
+      },
+      "legalNameStatus": "registered"
+    }
+  ],
+  "channels": [],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "memberRoster": {
+    "current": [],
+    "former": [
+      "서윤",
+      "최상",
+      "지원",
+      "리아",
+      "미희",
+      "하린",
+      "시호",
+      "아윤"
+    ],
+    "linked": [],
+    "evidenceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "botopass-member-seoyoon",
+        "name": "서윤",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-cuixiang",
+        "name": "최상",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-jiwon",
+        "name": "지원",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-ria",
+        "name": "리아",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-mihee",
+        "name": "미희",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-harin",
+        "name": "하린",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-shiho",
+        "name": "시호",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      },
+      {
+        "memberId": "botopass-member-ahyoon",
+        "name": "아윤",
+        "status": "former",
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+          "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+          "https://zh.wikipedia.org/wiki/BOTOPASS"
+        ]
+      }
+    ],
+    "hasUnverifiedChanges": false,
+    "formerEvidenceUrl": "https://kprofiles.com/botopass-members-profile/"
+  },
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "2020-08-26"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "day"
+      }
+    ]
+  },
+  "debutDate": "2020-08-26",
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-8016ca7d3a3a756f",
+      "name": "WKS ENE",
+      "sourceDocumentTitle": "WKS ENE",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": "2022-08-25",
+      "sourceUrl": "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    {
+      "agencyId": "namu-company-b6abf0ce30f81491",
+      "name": "XX Entertainment",
+      "sourceDocumentTitle": "XX Entertainment",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://kprofiles.com/botopass-members-profile/",
+      "sourceType": "public-reference",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  ],
+  "sourceDocuments": [
+    "https://music.bugs.co.kr/musicpost/OYT9SV4TG45AG0AL5VSU?wl_ref=list_sp_03",
+    "https://www.soompi.com/article/1542265wpp/botopass-announces-disbandment",
+    "https://zh.wikipedia.org/wiki/BOTOPASS"
+  ]
+}

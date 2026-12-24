@@ -1,0 +1,305 @@
+{
+  "id": "boa",
+  "name": "BoA",
+  "aliases": [
+    "BoA",
+    "보아"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2000,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "boa-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "boa"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCYPtgd76D-o15reXD94BIoQ",
+      "name": "BoA",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCYPtgd76D-o15reXD94BIoQ",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCYPtgd76D-o15reXD94BIoQ",
+          "https://www.wikidata.org/wiki/Q232449",
+          "https://kpop.fandom.com/wiki/BoA"
+        ]
+      },
+      "handle": "@BoA",
+      "expectedHandles": [
+        "@BoA"
+      ],
+      "expectedChannelNames": [
+        "BoA"
+      ]
+    }
+  ],
+  "directorySource": "Artist release profiles; user-requested female solo/pop expansion, 2026-11-06",
+  "sourceReview": "needs-review",
+  "personProfile": {
+    "fieldEvidence": {
+      "birthDate": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "1986-11-05",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "birthDatePrecision": [
+        {
+          "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+          "dumpDate": "2026-08-29",
+          "checkedAt": "2026-11-17",
+          "sourceType": "namuwiki-dump",
+          "independenceKey": "namuwiki-2026-08-29",
+          "value": "day",
+          "verificationStatus": "namuwiki_collected"
+        }
+      ],
+      "legalNames": [
+        {
+          "sourceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+          "sourceUrls": [
+            "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+            "https://cine21.com/db/person/info/?person_id=59416"
+          ],
+          "sourceType": "reviewed-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": {
+            "ko": "권보아"
+          }
+        }
+      ],
+      "legalNameStatus": [
+        {
+          "sourceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+          "sourceUrls": [
+            "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+            "https://cine21.com/db/person/info/?person_id=59416"
+          ],
+          "sourceType": "reviewed-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "confirmed"
+        }
+      ]
+    },
+    "birthDate": "1986-11-05",
+    "profileSources": {
+      "birthDate": {
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "birthDatePrecision": {
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "verificationStatus": "namuwiki_collected"
+      },
+      "legalNames": {
+        "sourceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+        "sourceUrls": [
+          "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+          "https://cine21.com/db/person/info/?person_id=59416"
+        ],
+        "sourceType": "reviewed-profile",
+        "checkedAt": "2026-12-22",
+        "verificationStatus": "public_source"
+      },
+      "legalNameStatus": {
+        "sourceUrl": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+        "sourceUrls": [
+          "https://world.kbs.co.kr/service/contents_view.htm?board_seq=389895&id=&lang=k&menu_cate=",
+          "https://cine21.com/db/person/info/?person_id=59416"
+        ],
+        "sourceType": "reviewed-profile",
+        "checkedAt": "2026-12-22",
+        "verificationStatus": "public_source"
+      }
+    },
+    "birthDatePrecision": "day",
+    "agencyHistory": [
+      {
+        "agencyId": "namu-company-1610cacda16e3add",
+        "name": "베이팔 엔터테인먼트 (BApal Entertainment)",
+        "status": "current",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "sm-entertainment",
+        "name": "SM Entertainment",
+        "status": "former",
+        "role": "agency",
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "verificationStatus": "namuwiki_collected"
+      },
+      {
+        "agencyId": "namu-company-95841ac4eba0ec19",
+        "name": "Avex Trax",
+        "status": "current",
+        "role": "label",
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "educationHistory": [
+      {
+        "schoolName": "한국켄트외국인학교",
+        "schoolType": "단계 미확인",
+        "educationStatus": null,
+        "details": "중퇴 · 고등부",
+        "evidenceUrls": [
+          "https://namu.moe/w/%EB%B3%B4%EC%95%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "서울삼육중학교[수석입학]",
+        "schoolType": "중학교",
+        "educationStatus": "전학",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EB%B3%B4%EC%95%84"
+        ],
+        "verificationStatus": "public_source"
+      },
+      {
+        "schoolName": "남양주양정초등학교",
+        "schoolType": "초등학교",
+        "educationStatus": "졸업",
+        "details": null,
+        "evidenceUrls": [
+          "https://namu.moe/w/%EB%B3%B4%EC%95%84"
+        ],
+        "verificationStatus": "public_source"
+      }
+    ],
+    "legalNames": {
+      "ko": "권보아"
+    },
+    "legalNameStatus": "confirmed"
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2000-08-25",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2000-08-25",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-1610cacda16e3add",
+      "name": "베이팔 엔터테인먼트 (BApal Entertainment)",
+      "sourceDocumentTitle": "베이팔 엔터테인먼트 (BApal Entertainment)",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "sm-entertainment",
+      "name": "SM Entertainment",
+      "sourceDocumentTitle": "SM엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2000-08-25",
+      "endDate": "2025-12-31",
+      "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    {
+      "agencyId": "namu-company-95841ac4eba0ec19",
+      "name": "Avex Trax",
+      "sourceDocumentTitle": "에이벡스 그룹",
+      "role": "label",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%B3%B4%EC%95%84",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%B3%B4%EC%95%84"
+  ]
+}

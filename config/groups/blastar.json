@@ -1,0 +1,847 @@
+{
+  "id": "blastar",
+  "name": "블레스타",
+  "aliases": [
+    "블레스타",
+    "Blastar"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2020,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "blastar-member-jinsil",
+      "groupId": "blastar",
+      "name": "진실",
+      "aliases": [
+        "진실",
+        "Jinsil"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "blastar",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "문진실",
+              "ko-Latn": "Moon Jinsil"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1991-01-08"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "문진실",
+        "ko-Latn": "Moon Jinsil"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1991-01-08",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "blastar-member-gahee",
+      "groupId": "blastar",
+      "name": "가희",
+      "aliases": [
+        "가희",
+        "Gahee"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "blastar",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이가희",
+              "ko-Latn": "Lee Gahee"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "conflict_detected",
+            "value": "08-11"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이가희",
+        "ko-Latn": "Lee Gahee"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "blastar-member-donga",
+      "groupId": "blastar",
+      "name": "동아",
+      "aliases": [
+        "동아",
+        "Donga"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "blastar",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "김동아",
+              "ko-Latn": "Kim Donga"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1994"
+          },
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "conflict_detected",
+            "value": "1994-01-15"
+          },
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "conflict_detected",
+            "value": "1994-12-15"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "year"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "김동아",
+        "ko-Latn": "Kim Donga"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1994",
+      "birthDatePrecision": "year"
+    },
+    {
+      "id": "blastar-member-on",
+      "groupId": "blastar",
+      "name": "온",
+      "aliases": [
+        "온",
+        "On"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "blastar",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "최온",
+              "ko-Latn": "Choi On"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1997-05-11"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "최온",
+        "ko-Latn": "Choi On"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1997-05-11",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "blastar-member-seowoo",
+      "groupId": "blastar",
+      "name": "서우",
+      "aliases": [
+        "서우",
+        "Seowoo"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "blastar",
+          "status": "former",
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+          "sourceType": "namuwiki-live-mirror",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/cleari-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/cleari-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+            "sourceType": "namuwiki-live-mirror",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/cleari-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박예진",
+              "ko-Latn": "Park Yejin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/cleari-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2002-06-13"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/blastar-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박예진",
+        "ko-Latn": "Park Yejin"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2002-06-13",
+      "birthDatePrecision": "day"
+    }
+  ],
+  "channels": [
+    {
+      "id": "blastar-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "blastar"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCj4knzGMQqGNQOyXfcozJRw",
+      "name": "BLASTAR OFFICIAL",
+      "verificationStatus": "SUPPORTED",
+      "channelType": "group_official",
+      "isOfficialArtistChannel": false,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://kprofiles.com/blastar-members-profile/",
+        "basis": "YouTube channel metadata and artist-specific ownership context; independent profile/database link(s) and channel self-identification/name.",
+        "sources": [
+          "https://www.youtube.com/channel/UCj4knzGMQqGNQOyXfcozJRw",
+          "https://kprofiles.com/blastar-members-profile/",
+          "https://kpop.fandom.com/wiki/Blastar"
+        ]
+      },
+      "handle": "@blastarofficial3514",
+      "expectedHandles": [
+        "@blastarofficial3514"
+      ],
+      "expectedChannelNames": [
+        "BLASTAR OFFICIAL"
+      ]
+    }
+  ],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2020,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2020-08-26",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2020-08-26",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+    "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+    "https://kprofiles.com/blastar-members-profile/"
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-0547556e6ba33705",
+      "name": "VH엔터테인먼트",
+      "sourceDocumentTitle": "VH엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-12-21",
+      "sourceType": "namuwiki-live-mirror",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "source_verified"
+    }
+  ],
+  "memberRoster": {
+    "current": [],
+    "former": [
+      "진실",
+      "가희",
+      "동아",
+      "온",
+      "서우"
+    ],
+    "linked": [],
+    "evidenceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "blastar-member-jinsil",
+        "name": "진실",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "sourceType": "namuwiki-live-mirror",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "blastar-member-gahee",
+        "name": "가희",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "sourceType": "namuwiki-live-mirror",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "blastar-member-donga",
+        "name": "동아",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "sourceType": "namuwiki-live-mirror",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "blastar-member-on",
+        "name": "온",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "sourceType": "namuwiki-live-mirror",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "blastar-member-seowoo",
+        "name": "서우",
+        "status": "former",
+        "sourceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80",
+        "sourceType": "namuwiki-live-mirror",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      }
+    ],
+    "hasUnverifiedChanges": false,
+    "formerEvidenceUrl": "https://namu.moe/w/%EB%B8%94%EB%A0%88%EC%8A%A4%ED%83%80"
+  }
+}

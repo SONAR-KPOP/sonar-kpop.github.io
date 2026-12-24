@@ -1,0 +1,912 @@
+{
+  "id": "bulldok",
+  "name": "BULLDOK",
+  "aliases": [
+    "BULLDOK",
+    "불독"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2016,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "bulldok-member-kimi",
+      "groupId": "bulldok",
+      "name": "키미",
+      "aliases": [
+        "키미",
+        "Kimi"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "bulldok",
+          "status": "former",
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.etnews.com/20161020000185",
+            "https://www.melon.com/artist/detail.htm?artistId=868212",
+            "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.etnews.com/20161020000185",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.etnews.com/20161020000185",
+              "https://www.melon.com/artist/detail.htm?artistId=868212",
+              "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1993-01-20"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "김민지",
+              "ko-Latn": "Kim Min Ji"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1993-01-20",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "김민지",
+        "ko-Latn": "Kim Min Ji"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "bulldok-member-genie",
+      "groupId": "bulldok",
+      "name": "지니",
+      "aliases": [
+        "지니",
+        "Genie"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "bulldok",
+          "status": "former",
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.etnews.com/20161020000185",
+            "https://www.melon.com/artist/detail.htm?artistId=868212",
+            "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.etnews.com/20161020000185",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.etnews.com/20161020000185",
+              "https://www.melon.com/artist/detail.htm?artistId=868212",
+              "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1991-08-28"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이진희",
+              "ko-Latn": "Lee Jin Hee"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1991-08-28",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이진희",
+        "ko-Latn": "Lee Jin Hee"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "bulldok-member-say",
+      "groupId": "bulldok",
+      "name": "세이",
+      "aliases": [
+        "세이",
+        "Say"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "bulldok",
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": "2017-10-22"
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.etnews.com/20161020000185",
+            "https://www.melon.com/artist/detail.htm?artistId=868212",
+            "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.etnews.com/20161020000185",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.etnews.com/20161020000185",
+              "https://www.melon.com/artist/detail.htm?artistId=868212",
+              "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1993-05-17"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박세희",
+              "ko-Latn": "Park Se Hee"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1993-05-17",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박세희",
+        "ko-Latn": "Park Se Hee"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "bulldok-member-sora",
+      "groupId": "bulldok",
+      "name": "소라",
+      "aliases": [
+        "소라",
+        "Sora"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "bulldok",
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": "2017-09-04"
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.etnews.com/20161020000185",
+            "https://www.melon.com/artist/detail.htm?artistId=868212",
+            "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.etnews.com/20161020000185",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.etnews.com/20161020000185",
+              "https://www.melon.com/artist/detail.htm?artistId=868212",
+              "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1992-06-29"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "박소라",
+              "ko-Latn": "Park So Ra"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1992-06-29",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "박소라",
+        "ko-Latn": "Park So Ra"
+      },
+      "legalNameStatus": "registered"
+    },
+    {
+      "id": "bulldok-member-hyungeun",
+      "groupId": "bulldok",
+      "name": "형은",
+      "aliases": [
+        "형은",
+        "Hyungeun"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "bulldok",
+          "status": "former",
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": "2017-05-18"
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.etnews.com/20161020000185",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "sourceUrls": [
+            "https://www.etnews.com/20161020000185",
+            "https://www.melon.com/artist/detail.htm?artistId=868212",
+            "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+          ]
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.etnews.com/20161020000185",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "sourceUrls": [
+              "https://www.etnews.com/20161020000185",
+              "https://www.melon.com/artist/detail.htm?artistId=868212",
+              "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+            ],
+            "value": "f"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1994-09-28"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "김형은",
+              "ko-Latn": "Kim Hyung Eun"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/bulldok-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ]
+      },
+      "birthDate": "1994-09-28",
+      "birthDatePrecision": "day",
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "김형은",
+        "ko-Latn": "Kim Hyung Eun"
+      },
+      "legalNameStatus": "registered"
+    }
+  ],
+  "channels": [],
+  "directorySource": "https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups",
+  "sourceReview": "needs-review",
+  "fieldEvidence": {
+    "debutYear": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": 2016,
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDate": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-16",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "2016-10-20",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+        "dumpDate": "2026-08-29",
+        "checkedAt": "2026-11-17",
+        "sourceType": "namuwiki-dump",
+        "independenceKey": "namuwiki-2026-08-29",
+        "value": "day",
+        "verificationStatus": "namuwiki_collected"
+      }
+    ]
+  },
+  "debutDate": "2016-10-20",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-16",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  },
+  "sourceDocuments": [
+    "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+    "https://www.etnews.com/20161020000185",
+    "https://www.melon.com/artist/detail.htm?artistId=868212",
+    "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+  ],
+  "youtubeCandidates": [
+    {
+      "groupId": "bulldok",
+      "channelUrl": "https://www.youtube.com/channel/UCWY8s4O-K7x69QYalZYjjKg",
+      "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "verificationStatus": "UNVERIFIED",
+      "observedName": "KCONIC entertainment",
+      "channelId": "UCWY8s4O-K7x69QYalZYjjKg",
+      "lastCheckedAt": "2026-11-15T17:12:00.793505Z",
+      "reason": "YouTube title does not establish this artist identity; may be shared, renamed or unrelated."
+    }
+  ],
+  "debutDatePrecision": "day",
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-5e0087e9d7f55fe8",
+      "name": "케이코닉엔터테인먼트",
+      "sourceDocumentTitle": "케이코닉엔터테인먼트",
+      "role": "agency",
+      "status": "former",
+      "startDate": "2016-10-20",
+      "endDate": null,
+      "sourceUrl": "https://namu.wiki/w/%EB%B6%88%EB%8F%85%28%EC%95%84%EC%9D%B4%EB%8F%8C%29",
+      "dumpDate": "2026-08-29",
+      "checkedAt": "2026-11-17",
+      "sourceType": "namuwiki-dump",
+      "independenceKey": "namuwiki-2026-08-29",
+      "verificationStatus": "namuwiki_collected"
+    }
+  ],
+  "memberRoster": {
+    "current": [],
+    "former": [
+      "키미",
+      "지니",
+      "세이",
+      "소라",
+      "형은"
+    ],
+    "linked": [],
+    "evidenceUrl": "https://www.etnews.com/20161020000185",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "bulldok-member-kimi",
+        "name": "키미",
+        "status": "former",
+        "sourceUrl": "https://www.etnews.com/20161020000185",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.etnews.com/20161020000185",
+          "https://www.melon.com/artist/detail.htm?artistId=868212",
+          "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+        ]
+      },
+      {
+        "memberId": "bulldok-member-genie",
+        "name": "지니",
+        "status": "former",
+        "sourceUrl": "https://www.etnews.com/20161020000185",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.etnews.com/20161020000185",
+          "https://www.melon.com/artist/detail.htm?artistId=868212",
+          "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+        ]
+      },
+      {
+        "memberId": "bulldok-member-say",
+        "name": "세이",
+        "status": "former",
+        "sourceUrl": "https://www.etnews.com/20161020000185",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.etnews.com/20161020000185",
+          "https://www.melon.com/artist/detail.htm?artistId=868212",
+          "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+        ]
+      },
+      {
+        "memberId": "bulldok-member-sora",
+        "name": "소라",
+        "status": "former",
+        "sourceUrl": "https://www.etnews.com/20161020000185",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.etnews.com/20161020000185",
+          "https://www.melon.com/artist/detail.htm?artistId=868212",
+          "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+        ]
+      },
+      {
+        "memberId": "bulldok-member-hyungeun",
+        "name": "형은",
+        "status": "former",
+        "sourceUrl": "https://www.etnews.com/20161020000185",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "sourceUrls": [
+          "https://www.etnews.com/20161020000185",
+          "https://www.melon.com/artist/detail.htm?artistId=868212",
+          "https://www.starnewskorea.com/music/2016/10/20/2016102011073934443"
+        ]
+      }
+    ],
+    "hasUnverifiedChanges": false,
+    "formerEvidenceUrl": "https://kprofiles.com/bulldok-members-profile/"
+  }
+}
