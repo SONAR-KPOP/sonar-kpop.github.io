@@ -1,0 +1,87 @@
+{
+  "id": "cl",
+  "name": "CL",
+  "aliases": [
+    "CL",
+    "씨엘"
+  ],
+  "gender": "girl",
+  "artistType": "solo",
+  "debutYear": 2013,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [],
+  "channels": [
+    {
+      "id": "cl-official",
+      "platform": "youtube",
+      "official": true,
+      "groupIds": [
+        "cl"
+      ],
+      "collectionEnabled": true,
+      "isPrimary": true,
+      "platformId": "UCuX8lXIexG8dRXFx54CVm2Q",
+      "name": "CL Official Channel",
+      "verificationStatus": "VERIFIED",
+      "channelType": "solo_official",
+      "isOfficialArtistChannel": true,
+      "verification": {
+        "checkedAt": "2026-11-14",
+        "evidenceUrl": "https://www.youtube.com/channel/UCuX8lXIexG8dRXFx54CVm2Q",
+        "basis": "YouTube channel metadata and artist-specific ownership context; official artist badge in this channel header.",
+        "sources": [
+          "https://www.youtube.com/channel/UCuX8lXIexG8dRXFx54CVm2Q",
+          "https://www.wikidata.org/wiki/Q483683",
+          "https://kprofiles.com/cl-profile-facts/",
+          "https://kpop.fandom.com/wiki/CL"
+        ]
+      },
+      "handle": "@chaelincl",
+      "expectedHandles": [
+        "@chaelincl"
+      ],
+      "expectedChannelNames": [
+        "CL Official Channel"
+      ]
+    }
+  ],
+  "directorySource": "Artist solo-release profiles and parent-group credits; dates denote solo career launch",
+  "sourceReview": "needs-review",
+  "relatedGroupIds": [
+    "2ne1"
+  ],
+  "displayCategories": [
+    "girl",
+    "duo-solo"
+  ],
+  "ambiguousName": true,
+  "relatedMemberIds": [
+    "2ne1-cl"
+  ],
+  "personProfile": {
+    "nationalities": [
+      "KR"
+    ],
+    "profileSources": {
+      "nationalities": {
+        "sourceUrl": "https://namu.wiki/w/CL",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      },
+      "birthPlace": {
+        "sourceUrl": "https://namu.wiki/w/CL",
+        "verificationStatus": "namuwiki_collected",
+        "sourceType": "namuwiki-dump",
+        "checkedAt": "2026-11-16"
+      }
+    },
+    "birthPlace": "서울특별시 강남구 자곡동 못골마을"
+  }
+}
