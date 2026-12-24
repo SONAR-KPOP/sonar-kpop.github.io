@@ -1,0 +1,226 @@
+{
+  "id": "akmu",
+  "name": "AKMU",
+  "aliases": [
+    "AKMU",
+    "악뮤",
+    "악동뮤지션"
+  ],
+  "gender": "mixed",
+  "artistType": "duo",
+  "debutYear": 2014,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": true,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "akmu-member-8054f063e22b",
+      "groupId": "akmu",
+      "name": "이찬혁",
+      "aliases": [
+        "이찬혁"
+      ],
+      "gender": "m",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://www.stagepick.co.kr/artists/detail/A32gsJYEJ4z2WgUv",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "1996-09-12",
+          "sourceUrls": [
+            "https://www.stagepick.co.kr/artists/detail/A32gsJYEJ4z2WgUv",
+            "https://karchives.com/akmu/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://www.stagepick.co.kr/artists/detail/A32gsJYEJ4z2WgUv",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "1996-09-12",
+          "sourceUrls": [
+            "https://www.stagepick.co.kr/artists/detail/A32gsJYEJ4z2WgUv",
+            "https://karchives.com/akmu/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "akmu",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "1996-09-12",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://www.stagepick.co.kr/artists/detail/A32gsJYEJ4z2WgUv",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "1996-09-12"
+          },
+          {
+            "sourceUrl": "https://karchives.com/akmu/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "1996-09-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akmu-member-0a557c7eeb53",
+      "groupId": "akmu",
+      "name": "이수현",
+      "aliases": [
+        "이수현"
+      ],
+      "gender": "f",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712454",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "1999-05-04",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=712454",
+            "https://cine21.com/db/person/info/?person_id=103964"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712454",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "1999-05-04",
+          "sourceUrls": [
+            "https://www.melon.com/artist/detail.htm?artistId=712454",
+            "https://cine21.com/db/person/info/?person_id=103964"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "akmu",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "1999-05-04",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712454",
+            "sourceType": "music-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "1999-05-04"
+          },
+          {
+            "sourceUrl": "https://cine21.com/db/person/info/?person_id=103964",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "1999-05-04"
+          }
+        ]
+      }
+    }
+  ],
+  "channels": [
+    {
+      "id": "akmu-official",
+      "platform": "youtube",
+      "name": "AKMU",
+      "official": true,
+      "groupIds": [
+        "akmu"
+      ],
+      "collectionEnabled": true,
+      "platformId": "UCIcXK1CI8URMIqNO_1cehiQ",
+      "expectedChannelNames": [
+        "AKMU",
+        "AKMU",
+        "악뮤",
+        "악동뮤지션"
+      ],
+      "verification": {
+        "checkedAt": "2026-11-06",
+        "evidenceUrl": "https://www.youtube.com/channel/UCIcXK1CI8URMIqNO_1cehiQ",
+        "basis": "Legacy username replaced by verified stable channel ID."
+      }
+    }
+  ],
+  "profileSources": {
+    "gender": {
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+      "sourceType": "music-profile",
+      "checkedAt": "2026-12-20",
+      "verificationStatus": "public_source"
+    }
+  },
+  "memberRoster": {
+    "current": [],
+    "former": [],
+    "linked": [
+      "이찬혁",
+      "이수현"
+    ],
+    "evidenceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+    "checkedAt": "2026-12-20",
+    "verificationStatus": "public_source",
+    "entrySources": [
+      {
+        "memberId": "akmu-member-8054f063e22b",
+        "name": "이찬혁",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      },
+      {
+        "memberId": "akmu-member-0a557c7eeb53",
+        "name": "이수현",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=712452",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      }
+    ]
+  }
+}

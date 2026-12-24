@@ -1,0 +1,635 @@
+{
+  "id": "alice-syndrome",
+  "name": "앨리스신드롬",
+  "aliases": [
+    "앨리스신드롬",
+    "Alice Syndrome"
+  ],
+  "gender": "girl",
+  "artistType": "group",
+  "debutYear": 2026,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "alice-syndrome-member-sebeen",
+      "groupId": "alice-syndrome",
+      "name": "세빈",
+      "aliases": [
+        "세빈",
+        "Sebeen"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "alice-syndrome",
+          "status": "current",
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "이세빈",
+              "ko-Latn": "Lee Sebeen"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1998-12-13"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "이세빈",
+        "ko-Latn": "Lee Sebeen"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1998-12-13",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "alice-syndrome-member-jeongmin",
+      "groupId": "alice-syndrome",
+      "name": "정민",
+      "aliases": [
+        "정민",
+        "Jeongmin"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "alice-syndrome",
+          "status": "current",
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "오정민",
+              "ko-Latn": "Oh Jeongmin"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "1998"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "year"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "오정민",
+        "ko-Latn": "Oh Jeongmin"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "1998",
+      "birthDatePrecision": "year"
+    },
+    {
+      "id": "alice-syndrome-member-taira",
+      "groupId": "alice-syndrome",
+      "name": "타이라",
+      "aliases": [
+        "타이라",
+        "TAIRA"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "alice-syndrome",
+          "status": "current",
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "JP"
+            ]
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "unconfirmed"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2002"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "year"
+          }
+        ]
+      },
+      "nationalities": [
+        "JP"
+      ],
+      "legalNameStatus": "unconfirmed",
+      "birthDate": "2002",
+      "birthDatePrecision": "year"
+    },
+    {
+      "id": "alice-syndrome-member-awon",
+      "groupId": "alice-syndrome",
+      "name": "아원",
+      "aliases": [
+        "아원",
+        "Awon"
+      ],
+      "taggingPolicy": "explicit-group-context",
+      "registrationStatus": "source_verified",
+      "gender": "f",
+      "membershipHistory": [
+        {
+          "groupId": "alice-syndrome",
+          "status": "current",
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceCheckedAt": "2026-12-21",
+          "verificationStatus": "source_verified",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+          "sourceType": "public-reference",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "nationalities": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNames": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "legalNameStatus": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+          "sourceType": "secondary-profile",
+          "checkedAt": "2026-12-21",
+          "verificationStatus": "source_verified"
+        }
+      },
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+            "sourceType": "public-reference",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "f"
+          }
+        ],
+        "nationalities": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": [
+              "KR"
+            ]
+          }
+        ],
+        "legalNames": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": {
+              "ko": "전예원",
+              "ko-Latn": "Jeon Yewon"
+            }
+          }
+        ],
+        "legalNameStatus": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "registered"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "2006-08-11"
+          }
+        ],
+        "birthDatePrecision": [
+          {
+            "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+            "sourceType": "secondary-profile",
+            "checkedAt": "2026-12-21",
+            "verificationStatus": "source_verified",
+            "value": "day"
+          }
+        ]
+      },
+      "nationalities": [
+        "KR"
+      ],
+      "legalNames": {
+        "ko": "전예원",
+        "ko-Latn": "Jeon Yewon"
+      },
+      "legalNameStatus": "registered",
+      "birthDate": "2006-08-11",
+      "birthDatePrecision": "day"
+    }
+  ],
+  "channels": [],
+  "directorySource": "user-supplied NamuWiki list, 2026-11-05",
+  "sourceReview": "pending",
+  "memberRoster": {
+    "current": [
+      "세빈",
+      "정민",
+      "타이라",
+      "아원"
+    ],
+    "former": [],
+    "linked": [],
+    "evidenceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+    "checkedAt": "2026-12-21",
+    "verificationStatus": "source_verified",
+    "entrySources": [
+      {
+        "memberId": "alice-syndrome-member-sebeen",
+        "name": "세빈",
+        "status": "current",
+        "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "alice-syndrome-member-jeongmin",
+        "name": "정민",
+        "status": "current",
+        "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "alice-syndrome-member-taira",
+        "name": "타이라",
+        "status": "current",
+        "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      },
+      {
+        "memberId": "alice-syndrome-member-awon",
+        "name": "아원",
+        "status": "current",
+        "sourceUrl": "https://rollingstone.co.kr/music/music-interview/24903",
+        "sourceType": "public-reference",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified"
+      }
+    ],
+    "hasUnverifiedChanges": false
+  },
+  "sourceDocuments": [
+    "https://rollingstone.co.kr/music/music-interview/24903",
+    "https://kprofiles.com/alice-syndrome-members-profile/"
+  ],
+  "debutDate": "2026-07-25",
+  "debutDatePrecision": "day",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+      "sourceType": "secondary-profile",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    },
+    "debutDatePrecision": {
+      "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+      "sourceType": "secondary-profile",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  },
+  "fieldEvidence": {
+    "debutDate": [
+      {
+        "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+        "sourceType": "secondary-profile",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "2026-07-25"
+      }
+    ],
+    "debutDatePrecision": [
+      {
+        "sourceUrl": "https://kprofiles.com/alice-syndrome-members-profile/",
+        "sourceType": "secondary-profile",
+        "checkedAt": "2026-12-21",
+        "verificationStatus": "source_verified",
+        "value": "day"
+      }
+    ]
+  },
+  "agencyHistory": [
+    {
+      "agencyId": "namu-company-9859e72aea077e59",
+      "name": "디네이션 엔터테인먼트",
+      "role": "agency",
+      "status": "current",
+      "startDate": null,
+      "endDate": null,
+      "sourceUrl": "https://namu.moe/w/%EC%95%A8%EB%A6%AC%EC%8A%A4%EC%8B%A0%EB%93%9C%EB%A1%AC",
+      "sourceType": "namuwiki-live-mirror",
+      "checkedAt": "2026-12-21",
+      "verificationStatus": "source_verified"
+    }
+  ]
+}

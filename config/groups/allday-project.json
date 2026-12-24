@@ -1,0 +1,519 @@
+{
+  "id": "allday-project",
+  "name": "올데이 프로젝트",
+  "aliases": [
+    "올데이 프로젝트",
+    "ALLDAY PROJECT"
+  ],
+  "gender": "mixed",
+  "artistType": "group",
+  "groupStatus": "unknown",
+  "debutYear": 2025,
+  "platforms": [
+    "youtube"
+  ],
+  "supported": true,
+  "defaultSelected": false,
+  "collectionEnabled": false,
+  "sampleEnabled": false,
+  "members": [
+    {
+      "id": "allday-project-member-71be92cbdfe9",
+      "groupId": "allday-project",
+      "name": "ANNIE",
+      "aliases": [
+        "ANNIE"
+      ],
+      "gender": "f",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2002-01-23",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2002-01-23",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "allday-project",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "2002-01-23",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-01-23"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-01-23"
+          },
+          {
+            "sourceUrl": "https://dbkpop.com/group/allday-project/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-01-23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allday-project-member-6f3f00eb9f41",
+      "groupId": "allday-project",
+      "name": "TARZZAN",
+      "aliases": [
+        "TARZZAN"
+      ],
+      "gender": "m",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceType": "manual-admin",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "manual_reviewed",
+          "locked": true,
+          "ownerDecisionRef": "reports/identity-owner-decisions-20261222.json"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2002-09-27",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2002-09-27",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "allday-project",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "fieldEvidence": {
+        "gender": [
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+            "sourceType": "music-profile",
+            "checkedAt": "2026-12-20",
+            "verificationStatus": "public_source",
+            "value": "m"
+          },
+          {
+            "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+            "sourceType": "manual-admin",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "manual_reviewed",
+            "locked": true,
+            "ownerDecisionRef": "reports/identity-owner-decisions-20261222.json",
+            "value": "m"
+          }
+        ],
+        "birthDate": [
+          {
+            "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-09-27"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-09-27"
+          },
+          {
+            "sourceUrl": "https://dbkpop.com/group/allday-project/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2002-09-27"
+          }
+        ]
+      },
+      "birthDate": "2002-09-27",
+      "birthDatePrecision": "day"
+    },
+    {
+      "id": "allday-project-member-299d6631d639",
+      "groupId": "allday-project",
+      "name": "BAILEY",
+      "aliases": [
+        "BAILEY"
+      ],
+      "gender": "f",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2004-02-24",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2004-02-24",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "allday-project",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "2004-02-24",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2004-02-24"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2004-02-24"
+          },
+          {
+            "sourceUrl": "https://dbkpop.com/group/allday-project/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2004-02-24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allday-project-member-423598a3237e",
+      "groupId": "allday-project",
+      "name": "WOOCHAN",
+      "aliases": [
+        "WOOCHAN"
+      ],
+      "gender": "m",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2005-01-20",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2005-01-20",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "allday-project",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "2005-01-20",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-01-20"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-01-20"
+          },
+          {
+            "sourceUrl": "https://dbkpop.com/group/allday-project/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-01-20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allday-project-member-1928b6eb3ce1",
+      "groupId": "allday-project",
+      "name": "YOUNGSEO",
+      "aliases": [
+        "YOUNGSEO"
+      ],
+      "gender": "f",
+      "profileSources": {
+        "gender": {
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceType": "music-profile",
+          "checkedAt": "2026-12-20",
+          "verificationStatus": "public_source"
+        },
+        "birthDate": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2005-11-13",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        },
+        "birthDatePrecision": {
+          "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+          "sourceType": "public-profile",
+          "checkedAt": "2026-12-22",
+          "verificationStatus": "public_source",
+          "value": "2005-11-13",
+          "sourceUrls": [
+            "https://kpopofficial.com/allday-project-official-accounts/",
+            "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "https://dbkpop.com/group/allday-project/"
+          ]
+        }
+      },
+      "taggingPolicy": "explicit-group-context",
+      "membershipHistory": [
+        {
+          "groupId": "allday-project",
+          "status": "linked",
+          "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+          "sourceCheckedAt": "2026-12-20",
+          "startDate": null,
+          "endDate": null,
+          "verificationStatus": "public_source"
+        }
+      ],
+      "birthDate": "2005-11-13",
+      "birthDatePrecision": "day",
+      "fieldEvidence": {
+        "birthDate": [
+          {
+            "sourceUrl": "https://kpopofficial.com/allday-project-official-accounts/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-11-13"
+          },
+          {
+            "sourceUrl": "https://kpopping.com/profiles/group/ALLDAY-PROJECT?auth=required",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-11-13"
+          },
+          {
+            "sourceUrl": "https://dbkpop.com/group/allday-project/",
+            "sourceType": "public-profile",
+            "checkedAt": "2026-12-22",
+            "verificationStatus": "public_source",
+            "value": "2005-11-13"
+          }
+        ]
+      }
+    }
+  ],
+  "channels": [],
+  "registrationStatus": "public_source",
+  "debutDate": "2025-06-23",
+  "profileSources": {
+    "debutDate": {
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+      "sourceType": "music-profile",
+      "checkedAt": "2026-12-20",
+      "verificationStatus": "public_source"
+    },
+    "gender": {
+      "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+      "sourceType": "music-profile",
+      "checkedAt": "2026-12-20",
+      "verificationStatus": "public_source"
+    }
+  },
+  "memberRoster": {
+    "current": [],
+    "former": [],
+    "linked": [
+      "ANNIE",
+      "TARZZAN",
+      "BAILEY",
+      "WOOCHAN",
+      "YOUNGSEO"
+    ],
+    "evidenceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+    "checkedAt": "2026-12-20",
+    "verificationStatus": "public_source",
+    "entrySources": [
+      {
+        "memberId": "allday-project-member-71be92cbdfe9",
+        "name": "ANNIE",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      },
+      {
+        "memberId": "allday-project-member-6f3f00eb9f41",
+        "name": "TARZZAN",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      },
+      {
+        "memberId": "allday-project-member-299d6631d639",
+        "name": "BAILEY",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      },
+      {
+        "memberId": "allday-project-member-423598a3237e",
+        "name": "WOOCHAN",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      },
+      {
+        "memberId": "allday-project-member-1928b6eb3ce1",
+        "name": "YOUNGSEO",
+        "status": "linked",
+        "sourceUrl": "https://www.melon.com/artist/detail.htm?artistId=4346804",
+        "sourceType": "music-profile",
+        "checkedAt": "2026-12-20",
+        "verificationStatus": "public_source"
+      }
+    ]
+  }
+}
