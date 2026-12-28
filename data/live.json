@@ -1,0 +1,86 @@
+{
+  "updatedAt": "2026-12-06T09:09:10.224332Z",
+  "items": [
+    {
+      "id": "youtube__lQLJNvwgKoI",
+      "platform": "youtube",
+      "platformId": "lQLJNvwgKoI",
+      "demo": false,
+      "title": "Tea Time with CHAEI🫖",
+      "description": "Tea Time with CHAEI🫖 \n\n#HEARTOFWOMAN #하트오브우먼 #HOW\n#CHAEI #채이",
+      "publishedAt": "2026-12-06T07:45:56Z",
+      "groupIds": [
+        "heart-of-woman"
+      ],
+      "memberIds": [
+        "heart-of-woman-chaei"
+      ],
+      "channelId": "heart-of-woman-official",
+      "channelName": "HEART OF WOMAN",
+      "category": "own",
+      "subtypes": [
+        "라이브"
+      ],
+      "tags": [
+        "라이브",
+        "자체 콘텐츠",
+        "기타·미분류"
+      ],
+      "format": "live",
+      "thumbnail": "https://i.ytimg.com/vi/lQLJNvwgKoI/hqdefault.jpg?v=6b151629",
+      "durationLabel": "p0d",
+      "liveStatus": "live",
+      "actualStartTime": "2026-12-06T09:03:45Z",
+      "actualEndTime": null,
+      "scheduledStartTime": "2026-12-06T09:00:00Z",
+      "source": {
+        "collectedAt": "2026-12-06T09:06:15.689943Z",
+        "adapter": "youtube-v3"
+      },
+      "memberTagging": {
+        "policy": "title-only-v1",
+        "source": "title",
+        "appearanceVerified": false
+      },
+      "appearanceLinks": [
+        {
+          "artistType": "person",
+          "artistId": "heart-of-woman-chaei",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 14,
+              "end": 19,
+              "text": "CHAEI",
+              "source": "title"
+            }
+          ]
+        }
+      ],
+      "careerGroupIds": [
+        "heart-of-woman"
+      ],
+      "displayCareerGroupIds": [
+        "heart-of-woman"
+      ],
+      "externalId": "lQLJNvwgKoI",
+      "sourceUrl": "https://www.youtube.com/watch?v=lQLJNvwgKoI",
+      "contentTypes": [
+        "own"
+      ],
+      "ownType": "other",
+      "contentTabs": [
+        "home",
+        "own",
+        "live"
+      ],
+      "musicType": "",
+      "teaserType": "",
+      "contentLength": "live",
+      "hierarchyVersion": 2,
+      "musicBroadcast": false
+    }
+  ],
+  "stations": []
+}
