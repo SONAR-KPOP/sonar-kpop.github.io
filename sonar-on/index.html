@@ -33,7 +33,7 @@ function add(k,n,t,d='',alias=[]){
 }
 function link(a,b){if(a&&b&&a!==b){a.links.add(b);b.links.add(a)}}
 const byDate=(a,b)=>b.d.localeCompare(a.d)||a.n.localeCompare(b.n,'ko')
-function catalog(c){
+function catalog(c){graphCatalog=c;
  let mp=new Map(c.members.map(m=>[m.id,m])),visible=c.groups.filter(g=>g.directoryVisibility!=='agency-only')
  for(let g of visible){
  let x=add('g:'+g.id,g.name,g.artistType==='solo'?2:0,String(g.debutDate||g.debutYear||''),g.aliases||[])
@@ -116,7 +116,7 @@ function roster(x){
 }
 function profile(t){
  document.querySelectorAll('#content .tabs button').forEach(b=>b.classList.toggle('active',b.textContent===t))
- let e=$('#profile'),x=detail
+ let e=$('#profile'),x=detail;e.parentElement.querySelector('h2').textContent=x.n
  if(t==='산업 관계망')return industry(e,x);if(t==='관계망')return galaxy(e,x)
  e.innerHTML=t==='개요'?`<p>${esc(x.note)}</p>${x.d?'<p>데뷔 기록 · '+esc(x.d)+'</p>':''}<p>직접 연결 ${x.links.size}개</p>`:roster(x)
 }
@@ -177,41 +177,173 @@ function contents(){$('#content').innerHTML=`${sub==='콘텐츠'?'<div class="ta
  if(++tries>140){clearInterval(timer);status.innerHTML='산업 관계망을 자동으로 열지 못했습니다. <a style="color:var(--ink)" href="/#analysis" target="_blank">기존 분석에서 열기 ↗</a>';frame.style.visibility='visible'}
  },160)
 }
+function analytics(){let e=$('#content');if(sub==='산업 관계망')return industry(e);if(sub==='관계망'){galaxy(e);return}e.innerHTML='<div class="grid">'+['등록 그룹','등록 개인','콘텐츠','소속사'].map(x=>`<div class="tile"><small>${x}</small><h2>—</h2></div>`).join('')+'</div><div class="panel"><b>'+sub+'</b><p class="muted">기존 분석 엔진 연결 영역</p></div>'}
+let graphCatalog,graphDepth,stopNet
+function galaxy(e,root){
+ if(loading())return
+ if(stopNet)stopNet()
+ const host=document.createElement('div')
+ e.replaceChildren(host)
+ const shadow=host.attachShadow({mode:'open'})
+ shadow.innerHTML="<style>\n*{box-sizing:border-box}:host{margin:0;background:#09111b;color:#e1eff9;font:14px/1.55 system-ui,sans-serif;color-scheme:dark}:host>div,main{max-width:1560px;margin:auto;padding:12px 0}:host>div,.tools,.depthBtns,.swatches,.routeRow,header{display:flex;gap:7px;align-items:center;flex-wrap:wrap}strong{letter-spacing:3px;color:#a8e4ef;margin-right:15px}button,select,input{background:#101e2b;border:1px solid #2a4051;border-radius:7px;padding:8px;color:inherit;font:inherit;max-width:100%;min-width:0}button,select,summary,input{cursor:pointer}button:hover,[aria-checked=true],[aria-pressed=true]{color:#acedea;background:#183847;border-color:#538897}main{padding-top:0;display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px}.panel,aside{min-width:0;background:#101b28;border:1px solid #233644;border-radius:15px;padding:16px;align-self:start}.panel{position:sticky;top:10px}.spacer{flex:1}#gal{width:100%;height:clamp(350px,57vh,770px);display:block;touch-action:none;border-radius:10px;margin:12px 0;cursor:grab}button,select,small,span{font-size:12px}small,span{color:#9db4c9}header{font-weight:700;justify-content:space-between}summary{padding:12px 0;color:#bce3ea}details{border-top:1px solid #293744}label{display:grid;grid-template-columns:116px 1fr 44px;align-items:center;font-size:13px;min-height:34px}input[type=range]{width:100%;padding:0;accent-color:#8ddce2}output{text-align:right;color:#98dadf;font-variant-numeric:tabular-nums;font-size:12px}.swatches label{display:flex;gap:5px;font-size:12px}input[type=color]{padding:1px;width:22px;height:22px}.depthBtns,.routeRow,#tuning,.knobs,.swatches{margin:10px 0}#graphTitle{font-size:18px}#neighbors{max-height:95px;overflow:auto}#pairStats{display:block;margin:9px 0}#routeSelect{max-width:220px}#neighbors button{padding:4px 9px}p{margin:8px 0}#find{width:175px}#quick{color:#95dede}\n@container(max-width:900px){main{grid-template-columns:1fr}.panel{position:static}aside{display:contents}main{gap:6px}#tuning,.adjust,.swatches,header{padding:6px 12px;margin:0}.panel{padding:10px}#gal{height:43vh}:host>div{gap:5px}strong{width:100%}.depthBtns b{display:none}#find{width:145px}}\n#tuning b{display:block;color:#90ccd5;margin:12px 0 3px;font-size:12px}.sky{position:relative}.camera{position:absolute;right:9px;bottom:8px;display:flex;align-items:center;gap:3px;background:#0b1521ec;border-radius:9px;padding:3px}.camera button{padding:5px 9px}.camera output{width:45px;text-align:center;font-size:11px}#gal{height:clamp(380px,61vh,840px)}#hopSummary{display:block;margin:6px 0}.routeRow{margin:6px 0}#corpHint{color:#84b8c7;font-size:11px}button:disabled{opacity:.52} @media(max-width:780px){#gal{height:54vh}.camera{right:4px;bottom:5px}}:host{display:block;container-type:inline-size;min-width:0;background:transparent}#quick{display:flex;flex-wrap:wrap;gap:4px}#quick button{padding:5px 7px}main{max-width:none}.panel{top:0}main,aside,header{box-sizing:border-box}#quick:empty{display:none}</style><div><strong>◉ SONAR <small> / STELLAR LAB X</small></strong><form><input type=search list=groups id=find placeholder=\"그룹명 검색\" required><datalist id=groups></datalist> <button>이동</button></form><span id=quick></span></div><main></main><div><small>SONAR 공개 카탈로그 · <span style=\"color:#74d6ec\">⬢ 소속사</span>　<span style=\"color:#74d6ec\">⬢ 레이블</span>　◆ 프로젝트　● 그룹 / 유닛 / 개인 / 가상 그룹　·　유통·발매 관계는 탐색에서 제외됩니다. 공통 연결별 배율은 이 창에서만 유지됩니다.</small></div>"
+ const initial=root||db[focusId]||ids.get('g:izone')
+ const depth=graphDepth;graphDepth=null
+ const title=root?e.parentElement.querySelector('h2'):null
+ const syncTitle=x=>{
+ if(!root){if(ids.has(x.k))focusId=ids.get(x.k).i;return}
+ if(title)title.textContent=root.n===x.n?x.n:root.n+' → '+x.n
+ }
+ stopNet=mountNetwork(shadow,graphCatalog,initial?.k,depth,syncTitle)
+}
+function mountNetwork(shadow,data,key,depth,syncTitle){
+const $=s=>shadow.querySelector(s),loading=()=>false;
+const db=[],ids=new Map,lists=[[],[],[],[]],pool=[],stars=new Map;
+let ready=false,failed=false,mode=0,filter='',term='',sortDir=-1,year='',focusId=null;
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const norm=x=>String(x).toLowerCase().replace(/\s/g,'')
+function add(k,n,t,d='',alias=[]){
+ if(ids.has(k))return ids.get(k)
+ let x={i:db.length,k,n,t,d,links:new Set,aliases:[n,...alias],former:new Set,level:0}
+ db.push(x);ids.set(k,x);lists[[0,0,1,2,3][t]].push(x);return x
+}
+function link(a,b){if(a&&b&&a!==b){a.links.add(b);b.links.add(a)}}
+const byDate=(a,b)=>b.d.localeCompare(a.d)||a.n.localeCompare(b.n,'ko')
+// Catalog v1 mixes record deals and organizational labels. Keep ambiguous credits as metadata.
+const orgLabels=new Set(['HYBE LABELS','KAWAII LAB.','RBW','4X4 CREW'])
+function creditType(g,a){
+ if(['distribution','distributor','release'].includes(a.role))return '유통·발매'
+ if(a.role!=='label')return null
+ if(g.agencyHistory.some(z=>z.role==='agency'&&(z.agencyId&&z.agencyId===a.agencyId||norm(z.name)===norm(a.name))))return '소속사와 중복'
+ if(orgLabels.has(a.name))return null
+ return '음반·유통 또는 소속 미확인'
+}
+function catalog(c){
+ let mp=new Map(c.members.map(m=>[m.id,m])),visible=c.groups.filter(g=>g.directoryVisibility!=='agency-only')
+ // Use catalog identities only. Never merge by stage name.
+ const person=new Map(c.members.map(m=>[m.id,m.sonarId||m.sonar_id||m.id]))
+ for(let g of visible)if(g.artistType==='solo'&&g.relatedMemberIds?.length){
+ let key=g.sonarId||g.sonar_id||person.get(g.relatedMemberIds[0])||g.relatedMemberIds[0]
+ for(let id of g.relatedMemberIds)person.set(id,key)
+ }
+ // The IZ*ONE roster and solo record refer to the same member via different legacy IDs.
+ const eunbi=person.get('person-eb73497ae0cc470f')
+ if(eunbi)person.set('izone-kwon-eun-bi',eunbi)
+ for(let g of visible){
+ const solo=g.artistType==='solo'&&g.relatedMemberIds?.length
+ let x=add(solo?'p:'+person.get(g.relatedMemberIds[0]):'g:'+g.id,g.name,g.artistType==='solo'?2:0,String(g.debutDate||g.debutYear||''),g.aliases||[])
+ if(solo){ids.set("g:"+g.id,x);x.solo=true;if(g.id==='kwon-eun-bi')x.n=g.name;x.aliases.push(g.name,...g.aliases||[])}
+ x.level=({SURGE:4,SAILING:3,COASTING:2,ANCHORED:1})[g.youtubeActivity?.activity_status]||0
+ x.raw=g
+ for(let a of g.agencyHistory||[])if(a.name&&[ "agency","label","distribution","distributor","release" ].includes(a.role)){
+ const reason=creditType(g,a)
+ if(reason){
+ if(reason!=='소속사와 중복')(x.credits??=new Set()).add(a.name)
+ continue
+ }
+ const isKE=['namu-company-7dffe3079c5943fd','namu-company-7e67133e84aa3030'].includes(a.agencyId)
+ let y=isKE?add('a:namu-company-7dffe3079c5943fd','카카오엔터테인먼트',3):add((a.role==='label'?'l:':'a:')+(a.agencyId||a.name),a.name,3)
+ if(isKE){y.dual=true;(y.roles??=new Map()).set(x,a.role)}
+ y.label=!isKE&&a.role==='label';link(x,y);if(a.role==='agency'){
+ const active=x.activeAgencies??=new Set()
+ if(a.status==='current'){active.add(y);x.former.delete(y);y.former.delete(x)}
+ else if(a.status==='former'&&!active.has(y)){x.former.add(y);y.former.add(x)}
+ }
+ }
+ let roster=g.memberRoster||{},entries=roster.entrySources||[]
+ for(let e of entries){
+ if(!e.memberId||!e.name||x.t===2)continue
+ let m=mp.get(e.memberId);if(g.id==='feverse'&&(!m||m.name==='카쥬'||m.name===e.name)){let role=add('character:'+g.id+':'+e.memberId,e.name,2);role.character=true;link(x,role);continue}let y=add('p:'+(person.get(e.memberId)||e.memberId),g.id==='feverse'?m.name:e.name,2,'',m?.aliases||[])
+ y.raw=m;y.aliases.push(e.name,...Object.values(m?.legalNames||{}).flat().filter(z=>typeof z==='string'))
+ if(x.d&&(!y.d||y.d>x.d))y.d=x.d
+ if(g.id==='feverse'){
+ let v=add('character:'+g.id+':'+e.memberId,e.name,2)
+ v.character=true;link(x,v)
+ link(v,y)
+ }else link(x,y);if(e.status==='former'||roster.former?.includes(e.name)){x.former.add(y);y.former.add(x)}
+ }
+ }
+ // Explicit child -> parent. Either role can be the parent.
+ const family=['namu-company-f0bb9267c2c1bf9d','source-music','namu-company-3a07d1c4fa107b17','namu-company-95a565d01bc4523c','namu-company-dfb2a9665d1103bb']
+ const orgEdges=family.map(id=>['a:'+id,'l:namu-company-15ce5a5ecbee53ef'])
+ for(const [childKey,parentKey] of orgEdges){
+ let child=ids.get(childKey),parent=ids.get(parentKey)
+ if(!child||!parent)continue
+ for(let x of child.links){
+ if(x.t===3||!x.links.has(parent)||x.former.has(child))continue
+ x.links.delete(parent);parent.links.delete(x)
+ ;(x.viaOrg??=[]).push([child,parent]);(parent.viaOrg??=[]).push([child,x])
+ }
+ link(child,parent);child.parentOrg=parent
+ }
+ const high=ids.get('a:high-up-entertainment'),sm=ids.get('a:sm-entertainment')
+ const kakao=add('a:kakao','카카오',3),ke=ids.get('a:namu-company-7dffe3079c5943fd')
+ function corporate(a,b,title,plan=false){
+ if(!a||!b)return
+ const info={title,plan}
+ ;(a.corp??=new Map()).set(b,info);(b.corp??=new Map()).set(a,info)
+ }
+ corporate(high,ke,'카카오엔터의 하이업 지분 투자')
+ corporate(high,sm,'SM의 하이업 출자 결정 · 완료 미확인',true)
+ corporate(kakao,sm,'카카오의 SM 지분 보유')
+ corporate(kakao,ke,'카카오의 자회사')
+ const luna=ids.get('g:loona')
+ for(const [key,title,members,aliases] of [
+ ['third','LOONA 1/3',['loona-heejin','person-8ba7931c791a7788','person-4ecac3b112d89433','person-2bcd73e04ace2548'],['이달의 소녀 1/3']],
+ ['oec','ODD EYE CIRCLE',['person-95d5214420c6d71a','person-e4699425a14e4b75','person-9c6a1c729a5a077f'],['오드아이써클','오드아이서클']],
+ ['yyxy','LOONA yyxy',['loona-yves','loona-chuu','person-8e99ce6b1c052a80','person-897304d1e3afc053'],['이달의 소녀 yyxy','yyxy']]]){
+ let u=add('u:'+key,title,1,'',aliases);u.home=luna;link(u,luna)
+ for(let id of members)link(u,ids.get('p:'+(person.get(id)||id)))
+ }
+  for(let [title,arr] of [['퀸덤 2',['loona','wjsn','viviz','kep1er','brave-girls','hyolyn']],['소녀 리버스',['feverse']],['환불원정대',['refund-sisters']]]){
+ let p=add('project:'+title,title,4);arr.forEach(id=>link(p,ids.get('g:'+id)))
+ }
+ for(let x of db){
+ x.search=norm([...x.aliases,...[...x.links].map(y=>y.n)].join('|'))
+ x.note=[...x.links].filter(y=>x.t===2?y.t<2||y.t===3:x.t<2?y.t===3:y.t<3).map(y=>y.n).slice(0,3).join(' · ')
+ }
+}
 const virtualIds=new Set(['feverse','mave','fria','owis','refund-sisters'])
 const kinds=['그룹','유닛','개인','소속사','프로젝트','가상 그룹']
 const radiusKeys=['group','unit','person','agency','project','virtual']
 const sizeKeys=['groupSize','size','personSize','agencySize','projectSize','virtualSize']
-const palette=['#f4dfa5','#f2a9c8','#ffffff','#b9c6d4','#b69ad7','#47ead5']
+const palette=['#f4dfa5','#f2a9c8','#ffffff','#74d6ec','#b69ad7','#47ead5','#74d6ec']
 let paint=[...palette]
-try{let stored=JSON.parse(localStorage.getItem('sonar-palette-v1'));paint=palette.map((v,i)=>/^#[0-9a-f]{6}$/i.test(stored?.[i])?stored[i]:v)}catch{}
+try{let stored=JSON.parse(localStorage.getItem('stellar-colors-v10'));paint=palette.map((v,i)=>/^#[0-9a-f]{6}$/i.test(stored?.[i])?stored[i]:v)}catch{}
 
 
 function analytics(){let e=$('#content');if(sub==='산업 관계망')return industry(e);if(sub==='관계망'){galaxy(e);return}e.innerHTML='<div class="grid">'+['등록 그룹','등록 개인','콘텐츠','소속사'].map(x=>`<div class="tile"><small>${x}</small><h2>—</h2></div>`).join('')+'</div><div class="panel"><b>'+sub+'</b><p class="muted">기존 분석 엔진 연결 영역</p></div>'}
-const defaults={agencies:1,repulsion:145,sensitivity:130,memberW:100,agencyW:35,projectW:20,unitW:120,cluster:75,satellite:65,groupSize:100,personSize:100,virtualSize:100,agencySize:100,projectSize:100,person:55,virtual:72,halo:100,line:100,alpha:100,fade:100,label:100,step:100,size:140,depth:2,gap:100,unit:38,group:66,agency:80,project:100}
+const defaults={volume:115,depthCue:90,straight:1,fan:105,outward:175,industry:1,industryW:8,deep:150,unitNear:68,stagger:70,localPush:165,localRadius:95,agencies:1,labels:1,labelSize:90,labelW:10,labelDist:122,separation:190,collision:100,perspective:80,gravity:105,glow:44,dust:70,names:1,repulsion:145,sensitivity:78,memberW:100,agencyW:15,centerSize:115,centerDist:110,personGlow:0,personLight:72,projectW:20,unitW:120,cluster:50,satellite:65,groupSize:98,personSize:75,virtualSize:99,agencySize:76,projectSize:100,person:50,virtual:72,halo:78,line:104,alpha:100,fade:103,label:96,step:100,size:172,depth:6,gap:100,unit:33,group:86,agency:140,project:100,formerW:20}
 let cfg={...defaults}
-try{let savedGraph=JSON.parse(localStorage.getItem('sonar-network-3'));for(let k in cfg)if(Number.isFinite(savedGraph?.[k])&&savedGraph[k]>=(['agencies','fade','repulsion','sensitivity','agencyW','projectW','unitW','memberW'].includes(k)?0:1)&&savedGraph[k]<=(k==='depth'?6:k==='repulsion'?300:200))cfg[k]=savedGraph[k]}catch{}
-function persistGraph(){try{localStorage.setItem('sonar-network-3',JSON.stringify(cfg))}catch{}}
+try{let savedGraph=JSON.parse(localStorage.getItem('stellar-lab-v10'));for(let k in cfg)if(Number.isFinite(savedGraph?.[k])&&savedGraph[k]>=(['formerW','volume','depthCue','straight','industry','outward','industryW','stagger','localPush','personGlow','labels','names','dust','perspective','glow','labelW','agencies','fade','repulsion','sensitivity','agencyW','projectW','unitW','memberW'].includes(k)?0:1)&&savedGraph[k]<=(k==='depth'?6:k==='project'?200:k==='separation'?350:['localPush','centerDist','centerSize','repulsion'].includes(k)?300:200))cfg[k]=savedGraph[k]}catch{}
+function persistGraph(){try{localStorage.setItem('stellar-lab-v10',JSON.stringify(cfg))}catch{}}
+function previousAgency(x,y){return (x.t===3||y.t===3)&&x.former.has(y)}
 function neighborhood(root,depth){
  let dist=new Map([[root,0]]),queue=[root]
  for(let x of queue){
  let d=dist.get(x)
- if(d>=depth||(!cfg.agencies&&x.t===3))continue
- for(let y of graphLinks(x))if(!dist.has(y)){dist.set(y,d+1);queue.push(y)}
+ if(d>=depth||(!shown(x)))continue
+ for(let y of graphLinks(x,depth))if(!dist.has(y)){dist.set(y,d+1);queue.push(y)}
  }
  let nodes=queue.map(x=>({n:x.n,t:x.t===0&&virtualIds.has(x.raw?.id)?5:x.t,xref:x,hop:dist.get(x)})),index=new Map(queue.map((x,i)=>[x,i])),edges=[]
- nodes.forEach(({xref},i)=>xref.links.forEach(y=>{let j=index.get(y);if(i<j)edges.push([i,j])}))
+ nodes.forEach(({xref},i)=>graphLinks(xref,depth).forEach(y=>{let j=index.get(y);if(i<j)edges.push([i,j])}))
  return {nodes,edges}
 }
 function placeGraph(nodes,edges,fresh=true){
+ if(!fresh)for(let n of nodes)if(n.relaxed)Object.assign(n,n.relaxed)
  const pts=nodes,order=nodes.map((_,i)=>i),type=i=>nodes[i].t,group=i=>[0,1,5].includes(type(i))
  const adj=nodes.map(()=>[]),pairs=new Map(),mob=[],forces=[],linked=new Set(),total=nodes.length
  for(let [i,j] of edges){adj[i].push(j);adj[j].push(i)}
  const noise=(i,k)=>{let a=Math.sin((i+10)*17.413+k*79.17)*9271.332;return a-Math.floor(a)-.5}
+ const deep=Math.max(0,Math.min(1,Math.max(...nodes.map(n=>n.hop))-3))*(cfg.deep/100)
+ const home=(i,j)=>nodes[i].xref.home===nodes[j].xref||nodes[j].xref.home===nodes[i].xref
  const power=[cfg.memberW,cfg.agencyW,cfg.projectW,cfg.unitW].map(v=>v/100)
  const contrast=cfg.sensitivity/200,push=cfg.repulsion/100
  for(let i of order){
  let n=nodes[i],parents=adj[i].filter(j=>nodes[j].hop===n.hop-1)
+ const cost=j=>nodes[j].historyCost+(previousAgency(n.xref,nodes[j].xref)?1-cfg.formerW/100:0)
+ parents.sort((a,b)=>cost(a)-cost(b))
  n.parent=parents[0]??null
+ n.historyCost=n.parent==null?0:cost(n.parent)
  mob[i]=i===0?0:group(i)?.28:type(i)===2?1:.45
  if(fresh)for(let [k,axis] of ['x','y','z'].entries()){
  n[axis]=i?parents.reduce((a,j)=>a+nodes[j][axis],0)/parents.length+noise(i,k+1)*(group(i)?157:type(i)===2?76:140):0
@@ -221,22 +353,39 @@ function placeGraph(nodes,edges,fresh=true){
  for(let a=0;a<teams.length;a++)for(let b=a+1;b<teams.length;b++){
  let x=Math.min(teams[a],teams[b]),y=Math.max(teams[a],teams[b]),key=x*total+y
  if(!pairs.has(key))pairs.set(key,{a:x,b:y,via:[],score:0})
- let p=pairs.get(key);p.via.push(i);p.score+=power[n.t-2]*(pairFactors.get(factorKey(nodes,p,i))??1)
+ let p=pairs.get(key);p.via.push(i)
+ const history=[x,y].reduce((w,j)=>w*(previousAgency(n.xref,nodes[j].xref)?cfg.formerW/100:1),1)
+ p.score+=history*((n.xref.label||[x,y].some(j=>n.xref.roles?.get(nodes[j].xref)==='label'))?cfg.labelW/100:power[n.t-2])*(pairFactors.get(factorKey(nodes,p,i))??1)
  }
  }
  }
  function connect(a,b,len,k){forces.push([a,b,len,k]);linked.add(Math.min(a,b)*total+Math.max(a,b))}
  for(let [a,b] of edges){
- let k=[a,b].find(v=>!group(v)),idx=k===undefined?3:type(k)-2
- let weight=power[idx],size=[cfg.cluster/100*cfg.person/55,cfg.agency/80,cfg.project/100,cfg.unit/38][idx]
+ const corporate=nodes[a].xref.corp?.get(nodes[b].xref)
+ if(corporate){
+ let w=cfg.industryW/100*(corporate.plan?.55:1)
+ connect(a,b,Math.min(490,120*Math.pow(1.15/(.1+w),.52)),.05+.65*w);continue
+ }
+ if(home(a,b)){connect(a,b,60*cfg.unitNear/100*cfg.unit/33,.88);continue}
+ if(type(a)===3&&type(b)===3){connect(a,b,88*cfg.labelDist/122*(1+.15*deep),.45);continue}
+ let k=[a,b].find(v=>type(v)===4)??[a,b].find(v=>type(v)===3)??[a,b].find(v=>!group(v)),idx=k===undefined?3:type(k)-2
+ let weight=power[idx],size=[cfg.cluster/100*cfg.person/55,cfg.agency/80,1,cfg.unit/38][idx]
+ if(k!==undefined&&(nodes[k].xref.label||nodes[k].xref.roles?.get(nodes[k===a?b:a].xref)==='label')){weight=cfg.labelW/100;size=cfg.labelDist/80}
  if(nodes[a].xref.character||nodes[b].xref.character)weight=type(a)===5||type(b)===5?.9:.8
- let len=Math.max(20,Math.min(205,49*size*Math.pow(1.15/(.15+weight),contrast)))
- connect(a,b,len*(nodes[b].hop>1?cfg.step/100:1),.36+.17*weight)
+ const history=previousAgency(nodes[a].xref,nodes[b].xref)?cfg.formerW/100:1
+ weight*=history
+ let len=Math.max(idx===0?10:20,Math.min(205,49*size*Math.pow(1.15/(.15+weight),contrast)))
+ if(idx===1||idx===2)len*=(1+.18*deep)*(1+.55*(1-history))
+ if(idx===0&&group(a===k?b:a)&&(a===k?b:a)!==0)len*=cfg.localRadius/100
+ connect(a,b,len*(idx!==0&&a===0&&[0,5].includes(type(0))&&idx!==3?Math.sqrt(cfg.centerDist/100):1)*(nodes[b].hop>1?cfg.step/100:1),idx===0?Math.min(.95,.53*cfg.gravity/100):(.36+.17*weight)*history)
  }
  for(let p of pairs.values()){
  let s=p.score,ratio=i=>cfg[radiusKeys[type(i)]]/defaults[radiusKeys[type(i)]]
- p.goal=Math.min(235,22+72*Math.pow(1.15/(s+.15),contrast))*Math.sqrt(ratio(p.a)*ratio(p.b))
- if(s>0)connect(p.a,p.b,p.goal,.71*s/(s+.26))
+ const centered=p.a===0&&[0,5].includes(type(0))&&[0,5].includes(type(p.b))
+ p.goal=(centered?cfg.centerDist/100:1)*cfg.separation/100*Math.min(310,30+72*Math.pow(1.15/(s+.15),contrast))*Math.sqrt(ratio(p.a)*ratio(p.b))
+ if(home(p.a,p.b)){p.goal=60*cfg.unitNear/100*cfg.unit/33;continue}
+ p.goal*=1+.27*deep
+ if(s>0)connect(p.a,p.b,p.goal,(centered?.88:.71)*s/(s+.26))
  }
  function move(i,j,r,k){
  let a=pts[i],b=pts[j],x=b.x-a.x,y=b.y-a.y,z=b.z-a.z,d=Math.sqrt(x*x+y*y+z*z)||.01
@@ -244,19 +393,37 @@ function placeGraph(nodes,edges,fresh=true){
  a.x+=x*t*mob[i];a.y+=y*t*mob[i];a.z+=z*t*mob[i]
  b.x-=x*t*mob[j];b.y-=y*t*mob[j];b.z-=z*t*mob[j]
  }
- let loops=order.length>200?(fresh?28:9):(fresh?94:28)
+ const unitBonds=forces.filter(([i,j])=>home(i,j))
+ // Per-branch minimum radial progress. Shared teams with strong ties stay nearer.
+ const outward=cfg.outward/100
+ const branches=order.filter(i=>i&&[0,5].includes(type(i))).map(i=>{
+ let best=0
+ for(let j of adj[i])if(nodes[j].hop<nodes[i].hop){
+ let via=nodes[j].parent
+ if(via!=null)best=Math.max(best,pairs.get(Math.min(via,i)*total+Math.max(via,i))?.score||0)
+ }
+ let floor=Math.sqrt(cfg.separation/190)*(60+nodes[i].hop*48)*(1+.14*deep)*Math.pow(1+best,-.57)
+ return [i,floor]
+ })
+ let loops=order.length>460?(fresh?20:6):order.length>200?(fresh?28:9):(fresh?94:28)
  let charge=order.map(i=>group(i)?1.45:type(i)===2?.65:1)
+ const gs=order.map(group),big=order.length>180
  const density=Math.max(1,Math.sqrt(order.length/75))
  for(let t=0;t<loops;t++){
- for(let a=0;a<order.length;a++){
- let i=order[a],p=pts[i]
- for(let b=0;b<a;b++){
- let j=order[b],v=pts[j],dx=p.x-v.x
+ // Sweep along X for large scenes. Distant individual pairs exert negligible force.
+ const scan=big?order.slice().sort((a,b)=>pts[a].x-pts[b].x):order
+ for(let a=0;a<scan.length;a++){
+ let i=scan[a],p=pts[i]
+ for(let b=a-1;b>=0;b--){
+ let j=scan[b],v=pts[j],dx=p.x-v.x
+ if(big&&dx>196)break
  let dy=p.y-v.y,dz=p.z-v.z,d2=dx*dx+dy*dy+dz*dz
- let min=(group(i)?17:8)+(group(j)?17:8)
+ if(big&&d2>38000)continue
+ let min=cfg.collision/100*((gs[i]?17:6)+(gs[j]?17:6))
+ if(deep&&gs[i]&&gs[j]&&type(i)!==1&&type(j)!==1)min+=deep*58
  if(d2<min*min)move(i,j,min,.49)
  if(push===0)continue
- let force=push*charge[a]*charge[b]*1950/((d2+180)*density)
+ let force=push*charge[i]*charge[j]*1950/((d2+180)*density)
  if(d2<65000&&linked.has(Math.min(i,j)*total+Math.max(i,j)))force*=.055
  let s=Math.min(3,force)/Math.sqrt(d2+1)
  p.x+=dx*s*mob[i];p.y+=dy*s*mob[i];p.z+=dz*s*mob[i]
@@ -264,13 +431,164 @@ function placeGraph(nodes,edges,fresh=true){
  }
  }
  for(let f of forces)move(...f)
+ if(outward)for(let [i,floor] of branches){
+ let p=pts[i],r=Math.hypot(p.x,p.y,p.z)||1
+ let moveBy=Math.min(14,Math.max(0,floor*outward*.8-r)*outward*.12)/r
+ if(moveBy){
+ let dx=p.x*moveBy,dy=p.y*moveBy,dz=p.z*moveBy
+ p.x+=dx;p.y+=dy;p.z+=dz
+ for(let j of adj[i])if(j&&adj[j].length===1&&type(j)===2){pts[j].x+=dx;pts[j].y+=dy;pts[j].z+=dz}
+ }
+ }
+ for(let [i,j,d,k] of unitBonds)move(i,j,d,.93)
  }
 
+
+ // Relax angular separation independently from each team's radial spring.
+ for(let n of nodes)n.anchor=null
+ for(let i of order){
+ if(!group(i))continue
+ const c=nodes[i],kids=adj[i].filter(j=>type(j)===2)
+ if(!kids.length)continue
+ let vectors=kids.map(j=>{
+ let n=nodes[j],x=n.x-c.x,y=n.y-c.y,z=n.z-c.z,d=Math.hypot(x,y,z)||1
+ let free=j!==0&&adj[j].length===1
+ if(free)n.anchor=i
+ return {n,x:x/d,y:y/d,z:z/d,free,r:d}
+ })
+ if(!vectors.length)continue
+ const gain=cfg.localPush/100
+ for(let pass=0;pass<24&&gain>0;pass++){
+ for(let a of vectors){
+ if(!a.free)continue
+ let x=0,y=0,z=0
+ for(let b of vectors){
+ if(a===b)continue
+ let dx=a.x-b.x,dy=a.y-b.y,dz=a.z-b.z
+ let f=1/Math.pow(.08+dx*dx+dy*dy+dz*dz,1.5)
+ x+=dx*f;y+=dy*f;z+=dz*f
+ }
+ const k=.32*gain/Math.max(3,vectors.length)
+ x=a.x+k*x;y=a.y+k*y;z=a.z+k*z
+ let norm=Math.hypot(x,y,z)||1
+ a.next=[x/norm,y/norm,z/norm]
+ }
+ for(let a of vectors)if(a.free)[a.x,a.y,a.z]=a.next
+ }
+ for(let a of vectors)if(a.free){
+ let radius=Math.max(10,49*cfg.cluster/100*cfg.person/55*Math.pow(1.15/(.15+power[0]),contrast))*(i?cfg.localRadius/100:1)*(a.n.hop>1?cfg.step/100:1)
+ let r=a.r+(radius-a.r)*.78*Math.min(1,cfg.gravity/105)
+ a.n.x=c.x+r*a.x;a.n.y=c.y+r*a.y;a.n.z=c.z+r*a.z
+ }
+ }
+ // Bend the shortest-path tree outwards while retaining weighted edge lengths.
+ for(let n of nodes)n.relaxed={x:n.x,y:n.y,z:n.z}
+ if(outward){
+ const mix=Math.min(1,outward/1.65)
+ const off=order.map(i=>nodes[i].relaxed)
+ const branches=order.map(()=>[])
+ const unit=(x,y,z)=>{let r=Math.hypot(x,y,z)||1;return [x/r,y/r,z/r]}
+ const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a]
+ function frame(i){
+ const a=nodes[i],b=nodes[a.parent]||a
+ let radial=unit(a.x,a.y,a.z),incoming=unit(a.x-b.x,a.y-b.y,a.z-b.z)
+ let axis=unit(...radial.map((v,k)=>.62*v+.38*incoming[k]))
+ let u=unit(...cross(Math.abs(axis[2])<.93?[0,0,1]:[0,1,0],axis))
+ return [axis,u,cross(axis,u)]
+ }
+ const frames=new Map()
+ 
+ const main=i=>[0,3,4,5].includes(type(i))
+ const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y,a.z-b.z)
+
+ for(let i of order)if(i&&main(i))branches[nodes[i].parent].push(i)
+ const lone=branches[0].length===1&&type(branches[0][0])===3
+ const rank=new Map()
+ for(let list of branches){
+ list.sort((i,j)=>Math.atan2(off[i].y,off[i].x)-Math.atan2(off[j].y,off[j].x))
+ list.forEach((i,j)=>rank.set(i,j))
+ }
+ for(let i of order){
+ if(!i)continue
+ let n=nodes[i],j=n.parent,p=nodes[j],a=off[i],b=off[j]
+ if(!main(i)){
+ n.x=a.x+p.x-b.x;n.y=a.y+p.y-b.y;n.z=a.z+p.z-b.z
+ continue
+ }
+ let dx=a.x-b.x,dy=a.y-b.y,dz=a.z-b.z
+ let len=Math.hypot(dx,dy,dz)||1
+ if(!j&&!lone){continue}
+ // A shared member already anchors a closely related team. Keep the strong tie short.
+ let origin=j
+ if(type(j)===2&&p.parent!=null&&group(p.parent)&&group(i)){
+ origin=p.parent
+ let u=off[origin];dx=a.x-u.x;dy=a.y-u.y;dz=a.z-u.z
+ len=Math.hypot(dx,dy,dz)||1
+ }
+ let o=nodes[origin],org=type(i)===3&&type(j)===3
+ let siblings=branches[j],count=siblings.length,k=rank.get(i)
+ if(j===0||origin!==0){
+ // Use each branch's local 3D frame. No preferred global horizontal plane.
+ let ax=.995,ay=-.06,az=.08
+ if(origin){
+ if(!frames.has(origin))frames.set(origin,frame(origin))
+ const [axis,u,v]=frames.get(origin)
+ const phase=(origin*2.399963+.65)+(count===1?i*2.399963:count<=5?k*2*Math.PI/count:k*2.399963)
+ const cone=count===1?.26+.08*noise(i,3):count<=5?.79+.18*noise(i,4):.36+.74*Math.sqrt((k+.5)/count)
+ const theta=Math.min(1.19,cone*cfg.fan/100*(1.17-.15*outward))
+ const depth=cfg.volume/100
+ const direction=axis.map((value,t)=>value*Math.cos(theta)+(u[t]*Math.cos(phase)+v[t]*Math.sin(phase))*Math.sin(theta))
+ direction[2]*=Math.pow(depth,n.hop>=4?1:.65)
+ ;[ax,ay,az]=unit(...direction)
+ }
+  let strength=mix*(org||!j?.99:count>1?.91:.79)
+ let vx=ax*strength+(1-strength)*dx/len,vy=ay*strength+(1-strength)*dy/len,vz=az*strength+(1-strength)*dz/len
+ let f=len/(Math.hypot(vx,vy,vz)||1)
+ n.x=o.x+vx*f;n.y=o.y+vy*f;n.z=o.z+vz*f
+ }
+
+ }
+ // Move single-team satellites with their host, interpolate shared identities only once.
+ for(let i of order)if(i&&type(i)===2&&nodes[i].anchor==null){
+ let teams=adj[i].filter(group)
+ if(teams.length<2)continue
+ for(let axis of ['x','y','z'])nodes[i][axis]=off[i][axis]+teams.reduce((sum,j)=>sum+nodes[j][axis]-off[j][axis],0)/teams.length
+ }
+ }
+ for(let n of nodes)n.projectBase=[n.x,n.y,n.z]
+ for(let p of pairs.values())p.baseGoal=p.goal
+ projectSpacing(nodes,[...pairs.values()])
  return [...pairs.values()].sort((x,y)=>Number(y.a===0)-Number(x.a===0)||y.score-x.score)
+}
+// Translate every descendant by the same offset, keeping its own cluster intact.
+function projectSpacing(nodes,pairs){
+ const scale=cfg.project/25,shifts=[]
+ for(let i=0;i<nodes.length;i++){
+ const n=nodes[i],j=n.parent,a=n.projectBase
+ let shift=j==null?[0,0,0]:shifts[j]
+ if(j!=null&&(n.t===4||nodes[j].t===4)){
+ let b=nodes[j].projectBase,vec=a.map((x,k)=>x-b[k]),len=Math.hypot(...vec)||1
+ let extra=scale-1
+ if(n.t===2&&nodes[j].t===4&&n.hop>1){
+ const grand=nodes[nodes[j].parent]
+ if(grand){
+ const dir=b.map((x,k)=>x-grand.projectBase[k]),d=Math.hypot(...dir)||1
+ const target=Math.max(95,len)*scale
+ const outward=dir.map((x,k)=>x/d+.48*vec[k]/len)
+ const norm=Math.hypot(...outward)||1
+ shift=shift.map((v,k)=>v+outward[k]*target/norm-vec[k])
+ }else shift=shift.map((v,k)=>v+extra*vec[k])
+ }else shift=shift.map((v,k)=>v+extra*vec[k])
+
+ }
+ shifts.push(shift)
+ n.x=a[0]+shift[0];n.y=a[1]+shift[1];n.z=a[2]+shift[2]
+ }
+ for(let p of pairs)p.goal=p.baseGoal*(p.via.every(i=>nodes[i].t===4)&&shifts[p.a]!==shifts[p.b]?scale:1)
 }
 const pairFactors=new Map()
 function factorKey(nodes,p,i){return JSON.stringify([...[nodes[p.a].xref.k,nodes[p.b].xref.k].sort(),nodes[i].xref.k])}
-function graphLinks(x){return [...x.links].filter(y=>cfg.agencies||y.t!==3)}
+function shown(x){return x.t!==3||x.dual&&!!cfg.labels||!!(x.label?cfg.labels:cfg.agencies)}function graphLinks(x,depth=cfg.depth){if(!shown(x))return [];let links=[...x.links].filter(y=>{if(!cfg.formerW&&previousAgency(x,y))return false;let role=x.roles?.get(y)||y.roles?.get(x);return shown(y)&&(!role||(role==='label'?cfg.labels:cfg.agencies))});if(depth>=5&&cfg.industry&&cfg.agencies&&x.corp)for(let y of x.corp.keys())if(shown(y)&&!links.includes(y))links.push(y);for(let [via,y] of x.viaOrg||[])if(!shown(via)&&shown(y)&&!links.includes(y))links.push(y);return links}
 function pathTo(nodes,i){
  let a=[]
  while(i!=null){a.push(i);i=nodes[i].parent}
@@ -289,22 +607,22 @@ function galaxy(e,root){
  return `<label>${label} <input type="range" data-param="${k}" min="${min}" max="${max}" value="${cfg[k]}"><output>${cfg[k]}%</output></label>`
  }
 
-e.innerHTML=`<div class="panel">${selector?`<select aria-label="관계망 중심 선택" style="max-width:100%" onchange="focusId=+this.value;analytics()">${lists.map((a,i)=>`<optgroup label="${tabs.Artists[i]}">${a.map(x=>`<option value="${x.i}" ${x===root?'selected':''}>${esc(x.n)} · ${esc(x.note)}</option>`).join('')}</optgroup>`).join('')}</select>`:''}<div class="tools"><b id="graphTitle">관계망 · ${esc(root.n)}</b><span class="spacer"></span><button onclick="go('Analytics');switchSub('산업 관계망')">산업 관계망 ↗</button><button id="resetNet">초기화</button></div>
-<div class="netControls"><div class="depthBtns"><button type="button" id="agencyToggle" role="switch" aria-label="소속사 표시"></button><b>연결 단계</b>${[1,2,3,4,5,6].map(i=>`<button data-hop="${i}" aria-pressed="${cfg.depth===i}">${i}단계</button>`).join('')}</div>
-<div id="tuning">${slider('repulsion','노드 반발력',0,300)}${slider('sensitivity','거리 민감도',0,200)}${slider('gap','전체 간격',60,150)}${slider('cluster','멤버 간격',50,150)}${slider('satellite','주변 그룹 크기',30,100)}${slider('size','유닛 크기',40,200)}</div>
-<details class="adjust"><summary>관계별 가중치</summary><div class="knobs">${slider('memberW','공통 멤버',0,200)}${slider('agencyW','같은 소속사',0,200)}${slider('unitW','유닛 소속',0,200)}${slider('projectW','공통 프로젝트',0,200)}</div><div id="weightsPanel"></div></details><div class="swatches">${kinds.map((n,i)=>`<label><input type="color" aria-label="${n} 색상" data-color="${i}" value="${paint[i]}">${n}</label>`).join('')}</div>
-<details class="adjust"><summary>유형별 크기 · 거리</summary><div class="knobs">${kinds.map((n,i)=>`<div><b>${n}</b>${slider(sizeKeys[i],'크기',40,200)}${slider(radiusKeys[i],'거리',20,140)}</div>`).join('')}</div></details>
-<details class="adjust"><summary>광원 · 연결선 · 이름</summary><div class="knobs">${slider('halo','광원 범위',50,200)}${slider('line','선 두께',20,200)}${slider('alpha','선 밝기',10,200)}${slider('fade','거리 감쇠',0,200)}${slider('label','이름 크기',70,160)}${slider('step','단계별 간격',40,160)}</div></details>
+e.innerHTML=`<div class="panel">${selector?`<select aria-label="관계망 중심 선택" style="max-width:100%" onchange="focusId=+this.value;analytics()">${lists.map((a,i)=>`<optgroup label="${tabs.Artists[i]}">${a.map(x=>`<option value="${x.i}" ${x===root?'selected':''}>${esc(x.n)} · ${esc(x.note)}</option>`).join('')}</optgroup>`).join('')}</select>`:''}<div class="tools"><b id="graphTitle">관계망 · ${esc(root.n)}</b><span class="spacer"></span><button id="names">이름</button><button id="resetNet">초기화</button></div>
+<div class="netControls"><div class="depthBtns"><button type="button" id="agencyToggle" role="switch" aria-label="소속사 표시"></button><button role="switch" id="labels"></button><button id="corpSwitch" role="switch" aria-label="산업 연결"></button><b>연결 단계</b>${[1,2,3,4,5,6].map(i=>`<button data-hop="${i}" aria-pressed="${cfg.depth===i}">${i}단계</button>`).join('')}</div>
+<div id="tuning"><b>그룹</b>${slider('centerSize','중심 그룹 크기',40,250)}${slider('satellite','주변 그룹 크기',20,150)}${slider('centerDist','중심 ↔ 주변 거리',40,250)}${slider('size','유닛 크기',40,200)}${slider('separation','성단 간 거리',50,350)}${slider('project','프로젝트 거리',10,200)}<small>100% = v9의 400% · 25% = v9의 100%</small>${slider('deep','4–6단계 분산',50,200)}${slider('unitNear','본그룹 ↔ 유닛',30,160)}${slider('outward','바깥 방향 힘',0,200)}${slider('fan','가지 펼침',40,150)}<b>입체감</b>${slider('volume','앞뒤 분산',0,200)}${slider('depthCue','거리별 명암',0,180)}${slider('perspective','원근감',0,180)}<small>앞뒤 분산은 3D 배치를 바꿉니다. 거리별 명암과 원근감은 화면에만 적용됩니다.</small>${slider('industryW','산업 연결 가중치',0,40)}<b>멤버 분포</b>${slider('stagger','엇갈림',0,100)}${slider('localPush','그룹 내 반발력',0,300)}${slider('localRadius','주변 팀 반경',50,180)}${slider('cluster','멤버 간격',25,150)}<small>엇갈림을 높이면 같은 거리의 멤버도 앞뒤로 비껴 보입니다. 0%는 기존 배치입니다.</small><b>개인 · 소속사</b>${slider('personLight','개인 밝기',10,100)}${slider('personGlow','개인 광원',0,100)}${slider('agencyW','소속사 가중치',0,200)}${slider('formerW','이전 소속사',0,100)}<small>현재 소속사 대비 비율입니다. 0%면 과거 소속 경로를 제외합니다.</small><b>공간</b>${slider('gravity','멤버 인력',10,175)}${slider('collision','최소 간격',20,200)}${slider('repulsion','노드 반발력',0,300)}${slider('sensitivity','거리 민감도',0,200)}${slider('gap','전체 간격',60,150)}</div>
+<details class="adjust"><summary>관계별 가중치</summary><div class="knobs">${slider('memberW','공통 멤버',0,200)}${slider('labelW','같은 레이블',0,200)}${slider('labelSize','레이블 크기',40,200)}${slider('labelDist','레이블 거리',40,200)}${slider('agencyW','같은 소속사',0,200)}${slider('unitW','유닛 소속',0,200)}${slider('projectW','공통 프로젝트',0,200)}</div><div id="weightsPanel"></div></details><div class="swatches">${[...kinds,'레이블'].map((n,i)=>`<label><input type="color" aria-label="${n} 색상" data-color="${i}" value="${paint[i]}">${n}</label>`).join('')}</div>
+<details class="adjust"><summary>유형별 크기 · 거리</summary><div class="knobs">${kinds.map((n,i)=>`<div><b>${n}</b>${slider(sizeKeys[i],'크기',40,200)}${i===4?'':slider(radiusKeys[i],'거리',20,140)}</div>`).join('')}</div></details>
+<details class="adjust"><summary>광원 · 연결선 · 이름</summary><div class="knobs">${slider('halo','광원 범위',50,200)}${slider('glow','광원 세기',0,200)}${slider('dust','배경 별',0,200)}${slider('line','선 두께',20,200)}${slider('alpha','선 밝기',10,200)}${slider('fade','거리 감쇠',0,200)}${slider('label','이름 크기',70,160)}${slider('step','단계별 간격',40,160)}</div></details>
 
-<small id="hopSummary"></small><div class="routeRow"><select aria-label="연결 경로 확인" id="routeSelect"></select><span id="routeText" aria-live="polite"></span></div></div>
-<canvas id="gal"></canvas><small>드래그 회전 · 휠 확대 · 클릭 강조 · 더블클릭 중심 이동</small><p id="info"></p><div id="neighbors" class="tools"></div></div>`
+<small id="corpHint" style="display:block"></small><small id="hopSummary"></small><div class="routeRow"><button id="straight" aria-pressed="true">경로 정렬</button><select aria-label="연결 경로 확인" id="routeSelect"></select><span id="routeText" aria-live="polite"></span></div></div>
+<small id="routeDistance" style="display:block;color:#91d9e3"></small><div class="sky"><canvas id="gal"></canvas><div class="camera"><button id="sideView" aria-label="시점 90도 회전">옆면</button><button id="fitAll">화면 맞춤</button><button id="panMode" aria-pressed="false">이동</button><button id="minus" aria-label="축소">−</button><output id="zoomPct"></output><button id="plus" aria-label="확대">+</button></div></div><small>드래그 회전 · 이동 버튼 또는 Shift+드래그 · 휠/핀치 확대 · 클릭 강조 · 더블클릭 중심 이동</small><p id="info"></p><div id="neighbors" class="tools"></div><details id="credits" hidden><summary id="creditTitle"></summary><small id="creditList"></small><p><small>음반·유통 또는 소속 여부가 불분명한 레이블입니다. 연결 단계와 거리 계산에서 제외했습니다.</small></p></details></div>`
  
- let pairs=[],scheduled=0
+ let box=document.createElement('aside');box.innerHTML='<header>조절판 <small>실시간 반영</small></header>';for(let r of e.querySelectorAll('#tuning,.adjust,.swatches'))box.append(r);e.append(box);let pairs=[],scheduled=0,fit=0
  function showPair(){
  let selPair=$('#pairSelect'),p=pairs[+selPair.value||0]
  if(!p)return
  let a=nodes[p.a],b=nodes[p.b]
- $('#pairStats').textContent='연결 강도 '+p.score.toFixed(2)+' · 3D 거리 '+Math.hypot(a.x-b.x,a.y-b.y,a.z-b.z).toFixed(1)
+ $('#pairStats').textContent='연결 강도 '+p.score.toFixed(2)+' · 목표 '+p.goal.toFixed(1)+' · 3D 거리 '+Math.hypot(a.x-b.x,a.y-b.y,a.z-b.z).toFixed(1)
  }
  function pairControls(){
  let el=$('#weightsPanel')
@@ -322,30 +640,48 @@ e.innerHTML=`<div class="panel">${selector?`<select aria-label="관계망 중심
  function settle(){
  cancelAnimationFrame(scheduled);scheduled=requestAnimationFrame(()=>{if(!cv.isConnected)return
  let next=placeGraph(nodes,edges,false),map=new Map(next.map(p=>[p.a+':'+p.b,p]))
- pairs=pairs.map(p=>map.get(p.a+':'+p.b));if(pairs.length)showPair();draw()})
+ pairs=pairs.map(p=>map.get(p.a+':'+p.b));if(pairs.length)showPair();routeMetrics(Math.max(0,sel));draw()})
  }
- $('#agencyToggle').onclick=()=>{cfg.agencies=cfg.agencies?0:1;rebuild()}
+ for(let k of ['labels','names'])$('#'+k).onclick=()=>{cfg[k]=+!cfg[k];rebuild()};$('#agencyToggle').onclick=()=>{cfg.agencies=cfg.agencies?0:1;rebuild()}
  
+ $('#straight').onclick=()=>{cfg.straight=+!cfg.straight;persistGraph();draw()}
+ function routeMetrics(i){
+ const el=$('#routeDistance')
+ if(!i){el.textContent='';return}
+ const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y,a.z-b.z)
+ let path=pathTo(nodes,i)
+ el.textContent='중심에서의 3D 거리　'+path.map(j=>nodes[j].n+' '+dist(nodes[j],nodes[0]).toFixed(0)).join(' → ')+'　·　마지막 연결 길이 '+dist(nodes[i],nodes[nodes[i].parent]).toFixed(1)
+ }
  function describe(i){
+ routeMetrics(i)
  let path=pathTo(nodes,i)
  $('#routeSelect').value=i
- $('#routeText').textContent=nodes.length===1?(!cfg.agencies?'소속사를 제외한 연결이 없습니다.':'등록된 연결이 없습니다.'):i?nodes[i].hop+'단계 · '+path.map(j=>nodes[j].n).join(' → '):'노드를 선택하면 최단 연결 경로가 표시됩니다.'
+ $('#routeText').textContent=nodes.length===1?(!cfg.agencies?'소속사를 제외한 연결이 없습니다.':'등록된 연결이 없습니다.'):i?nodes[i].hop+'단계 · '+path.map((j,k)=>(k&&nodes[path[k-1]].xref.corp?.get(nodes[j].xref)?.plan?'[출자 결정 · 완료 미확인] ':k&&previousAgency(nodes[path[k-1]].xref,nodes[j].xref)?'[이전 소속] ':'')+nodes[j].n).join(' → '):'노드를 선택하면 최단 연결 경로가 표시됩니다.'
  let x=nodes[i].xref
  $('#graphTitle').textContent='관계망 · '+nodes[center].n
- $('#info').textContent=x.n+' · 직접 연결 '+(x.t===3&&!cfg.agencies?0:graphLinks(x).length)+'개'
- $('#neighbors').innerHTML=(x.t===3&&!cfg.agencies?[]:graphLinks(x)).map(y=>`<button data-id="${y.i}">${esc(y.n)}${x.former.has(y)?' · 이전':''}</button>`).join('')
+ $('#info').textContent=x.n+' · 직접 연결 '+(!shown(x)?0:graphLinks(x).length)+'개'
+ const credits=[...x.credits||[]]
+ $('#credits').hidden=!credits.length
+ $('#creditTitle').textContent='연결에서 제외한 음반·레이블 정보 · '+credits.length+'건'
+ $('#creditList').textContent=credits.join(' · ')
+ $('#neighbors').innerHTML=(!shown(x)?[]:graphLinks(x)).map(y=>`<button data-id="${y.i}">${esc(y.n)}${x.corp?.has(y)?' · '+esc(x.corp.get(y).title):''}${x.former.has(y)?' · 이전':''}</button>`).join('')
  $('#neighbors').querySelectorAll('button').forEach(b=>b.onclick=()=>{let id=+b.dataset.id;if(selector){focusId=id;analytics()}else{openItem(id);profile('관계망')}})
  }
 
-let cv=$('#gal'),ctx=cv.getContext('2d');let yaw=0,pitch=0,zoom=1,center=0,sel=-1,drag=null,screen=[]
+let cv=$('#gal'),ctx=cv.getContext('2d');let savedView=null,panX=0,panY=0,panning=false,yaw=0,pitch=0,zoom=1,center=0,sel=-1,drag=null,screen=[]
  function layout(){
  let enabled=!!cfg.agencies
- cv.style.display=!enabled&&root.t===3?'none':''
+ let ready=enabled&&cfg.depth>=5,active=ready&&cfg.industry
+ let ctl=$('#corpSwitch');ctl.disabled=!ready;ctl.textContent=ready?'산업 연결 '+(active?'켜짐':'꺼짐'):'산업 연결 · 5단계부터'
+ ctl.setAttribute('aria-checked',!!active)
+ $('#corpHint').textContent=active?'산업 연결 포함 · 파란 선은 지분 관계, 주황 점선은 출자 결정(완료 미확인) · 단계는 최단 경로 기준':''
+ 
+ for(let k of ['labels','names']){$('#'+k).textContent=(k==='labels'?'레이블':'이름')+(cfg[k]?' 켜짐':' 꺼짐');$('#'+k).setAttribute('aria-checked',!!cfg[k])}
  let toggle=$('#agencyToggle')
  toggle.setAttribute('aria-checked',enabled)
  toggle.textContent='소속사 '+(enabled?'켜짐':'꺼짐')
- e.querySelectorAll('[data-param="agencyW"],[data-param="agency"],[data-param="agencySize"],[data-color="3"]').forEach(r=>{r.disabled=!enabled;r.parentElement.style.opacity=enabled?1:.42})
- pairs=placeGraph(nodes,edges)
+ e.querySelectorAll('[data-param="formerW"],[data-param="agencyW"],[data-param="agency"],[data-param="agencySize"],[data-color="3"]').forEach(r=>{r.disabled=!enabled;r.parentElement.style.opacity=enabled?1:.42})
+ savedView=null;panX=panY=0;zoom=1;fit=0;pairs=placeGraph(nodes,edges)
  pairControls()
   $('#routeSelect').innerHTML=nodes.map((n,i)=>'<option value="'+i+'">'+(i?n.hop+'단계 · '+esc(n.n):'연결 경로 확인')+'</option>').join('')
  $('#routeSelect').onchange=ev=>{sel=+ev.target.value||-1;describe(Math.max(sel,0));draw()}
@@ -358,26 +694,234 @@ let cv=$('#gal'),ctx=cv.getContext('2d');let yaw=0,pitch=0,zoom=1,center=0,sel=-
  layout();describe(0);draw();persistGraph()
  }
  e.querySelectorAll('[data-hop]').forEach(b=>b.onclick=()=>{cfg.depth=+b.dataset.hop;rebuild()})
- e.querySelectorAll('[data-color]').forEach(r=>r.oninput=()=>{paint[r.dataset.color]=r.value;draw();try{localStorage.setItem('sonar-palette-v1',JSON.stringify(paint))}catch{}})
- e.querySelectorAll('[data-param]').forEach(r=>r.oninput=()=>{cfg[r.dataset.param]=+r.value;e.querySelectorAll('[data-param]').forEach(s=>{if(s.dataset.param===r.dataset.param){s.value=r.value;s.nextElementSibling.textContent=r.value+'%'}});if(['repulsion','sensitivity','cluster','step',...radiusKeys].includes(r.dataset.param)||r.dataset.param.endsWith('W'))settle();else draw();persistGraph()})
- $('#resetNet').onclick=()=>{pairFactors.clear();cfg={...defaults};paint=[...palette];try{localStorage.removeItem('sonar-palette-v1')}catch{};e.querySelectorAll('[data-color]').forEach(r=>r.value=paint[r.dataset.color]);zoom=1;yaw=pitch=0;e.querySelectorAll('[data-param]').forEach(r=>{r.value=cfg[r.dataset.param];r.nextElementSibling.textContent=r.value+'%'});rebuild()}
+ e.querySelectorAll('[data-color]').forEach(r=>r.oninput=()=>{paint[r.dataset.color]=r.value;draw();try{localStorage.setItem('stellar-colors-v10',JSON.stringify(paint))}catch{}})
+ e.querySelectorAll('[data-param]').forEach(r=>r.oninput=()=>{cfg[r.dataset.param]=+r.value;e.querySelectorAll('[data-param]').forEach(s=>{if(s.dataset.param===r.dataset.param){s.value=r.value;s.nextElementSibling.textContent=r.value+'%'}});if(r.dataset.param==='formerW'){
+ cancelAnimationFrame(scheduled)
+ scheduled=requestAnimationFrame(()=>{if(!cv.isConnected)return
+ const selected=nodes[sel]?.xref,oldView=[yaw,pitch,zoom,panX,panY]
+ rebuild();[yaw,pitch,zoom,panX,panY]=oldView
+ sel=selected?nodes.findIndex(v=>v.xref===selected):-1;describe(Math.max(0,sel));draw()})
+ }else if(r.dataset.param==='project'){projectSpacing(nodes,pairs);if(pairs.length)showPair();routeMetrics(Math.max(0,sel));draw()}else if(['volume','fan','outward','deep','unitNear','localPush','localRadius','centerDist','labelDist','separation','gravity','collision','repulsion','sensitivity','cluster','step',...radiusKeys].includes(r.dataset.param)||r.dataset.param.endsWith('W'))settle();else draw();persistGraph()})
+ $('#resetNet').onclick=()=>{pairFactors.clear();cfg={...defaults};paint=[...palette];try{localStorage.removeItem('stellar-colors-v10')}catch{};e.querySelectorAll('[data-color]').forEach(r=>r.value=paint[r.dataset.color]);zoom=1;yaw=pitch=0;e.querySelectorAll('[data-param]').forEach(r=>{r.value=cfg[r.dataset.param];r.nextElementSibling.textContent=r.value+'%'});rebuild()}
  layout()
  function draw(){let W=cv.clientWidth,H=cv.clientHeight;if(!W)return;let dpi=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*dpi)||cv.height!==Math.round(H*dpi)){cv.width=W*dpi;cv.height=H*dpi}ctx.setTransform(dpi,0,0,dpi,0,0);ctx.fillStyle='#050609';ctx.fillRect(0,0,W,H)
  let extent=Math.max(98,...nodes.map(n=>Math.hypot(n.x,n.y,n.z)))
- let base=Math.min(W*.414,H*.423)/extent*zoom*cfg.gap/100
- const pair=nodes.length<32&&nodes.some(v=>v.hop===2&&v.t===0&&nodes[v.parent].t===3)
- if(pair)base=Math.max(.3,Math.min((W-80)/(extent*1.5),(H-65)/(extent*1.5)))*zoom*cfg.gap/100
- screen=nodes.map((n,i)=>{
+ let base=1,scale=Math.pow(zoom,.26),densityScale=Math.max(.67,Math.min(1,Math.sqrt(W*H/Math.max(1,nodes.length)/2300)))
+ $('#sideView').textContent=savedView?'복귀':'옆면'
+ $('#sideView').setAttribute('aria-label',savedView?'기존 시점으로 복귀':'시점 90도 회전')
+ $('#zoomPct').textContent=Math.round(zoom*100)+'%'
+  // Apply a stable angular offset only in the view. Preserve the simulated radii.
+ let skew=cfg.stagger/100
+ screen=nodes.map((point,i)=>{
+ let n=point
+ if(skew&&point.anchor!=null){
+ let c=nodes[point.anchor],dx=n.x-c.x,dy=n.y-c.y,dz=n.z-c.z
+ let radius=Math.hypot(dx,dy,dz)
+ let seed=71
+ for(let ch of n.xref.k)seed=Math.imul(seed^ch.charCodeAt(0),16777619)
+ function shift(){seed=Math.imul(seed,1664525)+1013904223|0;return seed/2147483648*radius*skew*.38}
+ dx+=shift();dy+=shift();dz+=shift()
+ let f=radius/(Math.hypot(dx,dy,dz)||1)
+ n={...point,x:c.x+dx*f,y:c.y+dy*f,z:c.z+dz*f}
+ }
+
  let x=n.x*Math.cos(yaw)-n.z*Math.sin(yaw),z=n.x*Math.sin(yaw)+n.z*Math.cos(yaw),y=n.y*Math.cos(pitch)-z*Math.sin(pitch);z=n.y*Math.sin(pitch)+z*Math.cos(pitch)
- let projection=1/(1+.5*z/extent);x*=projection;y*=projection;let s=zoom*projection*(1-.07*Math.max(0,n.hop-1))
- let groupNode=n.t===0||n.t===5;let factor=groupNode?(n.hop?cfg.satellite/100*(1-.04*Math.max(0,n.hop-1)):1):1;if(groupNode)s=zoom
- return{x:W/2+x*base,y:H/2+y*base,r:Math.max(1.8,[12,4.5,2.65,7,6,12][n.t]*s*factor*cfg[sizeKeys[n.t]]/100),z,i}
+ let projection=1/(1+.004*cfg.perspective*z/extent);x*=projection;y*=projection;let s=scale*Math.min(1.32,projection)*(1-.07*Math.max(0,n.hop-1))
+ let groupNode=n.t===0||n.t===5;let factor=groupNode?(n.hop?cfg.satellite/100*(1-.04*Math.max(0,n.hop-1)):cfg.centerSize/100):1;if(groupNode)s=scale*(i?Math.max(.74,Math.min(1.32,Math.pow(projection,.85))):1);if(i&&n.t!==2)s*=densityScale
+ return{x:W/2+x*base,y:H/2+y*base,r:Math.max(1.8,[12,4.5,2.65,7,6,12][n.t]*s*factor*(n.xref.label?cfg.labelSize:cfg[sizeKeys[n.t]])/100),z,i}
  })
  
-if(pair){let midX=(Math.min(...screen.map(t=>t.x))+Math.max(...screen.map(t=>t.x)))/2,midY=(Math.min(...screen.map(t=>t.y))+Math.max(...screen.map(t=>t.y)))/2;for(let t of screen){t.x+=W/2-midX;t.y+=H/2-midY}}
-let route=sel<0?[]:pathTo(nodes,sel),near=new Set(route);edges.forEach(([a,b])=>{if(a===sel)near.add(b);if(b===sel)near.add(a)});edges.forEach(([a,b])=>{let A=screen[a],B=screen[b],onPath=route.includes(a)&&route.includes(b)&&Math.abs(nodes[a].hop-nodes[b].hop)===1,hi=a===sel||b===sel||onPath;ctx.strokeStyle=`rgba(190,205,220,${hi?Math.min(1,.85*cfg.alpha/100):Math.min(1,cfg.alpha/100*Math.max(.055,.42*Math.exp(-Math.hypot(A.x-B.x,A.y-B.y)*cfg.fade/25000)/Math.max(nodes[a].hop,nodes[b].hop)))})`;if(onPath)ctx.strokeStyle="#96e3e6";ctx.lineWidth=(onPath?1.3:hi?.8:.5)*cfg.line/100;ctx.beginPath();ctx.moveTo(A.x,A.y);ctx.lineTo(B.x,B.y);ctx.stroke()});[...screen].sort((a,b)=>b.z-a.z).forEach(p=>{let n=nodes[p.i],r=p.r,col=n.xref.character?'#bca7ff':paint[n.t];ctx.globalAlpha=(sel<0||near.has(p.i)?1:.26)/(1+.23*Math.max(0,n.hop-1));if(n.t<3||n.t===5){let g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r*2.4*cfg.halo/100);g.addColorStop(0,'#ffffff');g.addColorStop(.3,col);g.addColorStop(.6,col+'44');g.addColorStop(1,col+'00');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,r*2.4*cfg.halo/100,0,7);ctx.fill()}else{ctx.fillStyle=col;ctx.beginPath();if(n.t===3)ctx.rect(p.x-r,p.y-r,r*2,r*2);else{ctx.moveTo(p.x,p.y-r);ctx.lineTo(p.x+r,p.y);ctx.lineTo(p.x,p.y+r);ctx.lineTo(p.x-r,p.y);ctx.closePath()}ctx.fill()}if(near.has(p.i)||p.i===center||n.hop===1&&nodes.length<28||n.hop<=3&&n.t!==2){ctx.fillStyle='#e5e9ef';ctx.font=(11*cfg.label/100)+'px system-ui';let w=ctx.measureText(n.n).width,owner=screen[n.parent],member=n.t===2&&owner,ty=n.t===3?p.y-r-10:member&&Math.abs(p.x-owner.x)<9?p.y+(p.y>owner.y?16:-8):p.y+4,tx=n.t===3||n.hop===0||[0,5].includes(n.t)&&nodes.length<32?p.x-w/2:member?p.x+(p.x<owner.x?-w-r-4:r+4):p.x+w+r+5>W?p.x-w-r-4:p.x+r+4;if(n.hop===0||[0,5].includes(n.t)&&nodes.length<32){ty=p.y+r+15;if(n.hop>0)ty=p.y+r+11;}ctx.fillText(n.n,Math.max(4,Math.min(W-w-4,tx)),Math.max(12,Math.min(H-4,ty)))}ctx.globalAlpha=1})}function hit(ev){let b=cv.getBoundingClientRect();let found=-1,dist=Infinity;for(let p of screen){let d=Math.hypot(p.x-ev.clientX+b.left,p.y-ev.clientY+b.top);if(d<Math.max(10,p.r+5)&&d<dist){found=p.i;dist=d}}return found}let pointers=new Map(),pinch=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);drag=[e.clientX,e.clientY,0]};cv.onpointermove=e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size===2){let [a,b]=[...pointers.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoom=Math.max(.3,Math.min(4,zoom*d/pinch));pinch=d}else if(drag){let dx=e.clientX-drag[0],dy=e.clientY-drag[1];yaw+=dx*.008;pitch+=dy*.008;drag=[e.clientX,e.clientY,drag[2]+Math.abs(dx)+Math.abs(dy)]}draw()};cv.onpointerup=e=>{pointers.delete(e.pointerId);if(drag&&drag[2]<5&&!pinch){sel=hit(e);$('#info').textContent=sel<0?'선택 해제':nodes[sel].n+' · 직접 연결 '+edges.filter(x=>x.includes(sel)).length+'개';describe(sel<0?center:sel);draw()}drag=null;if(!pointers.size)pinch=0};cv.ondblclick=e=>{let i=hit(e);if(i>=0){let id=nodes[i].xref.i;if(selector){focusId=id;analytics()}else{openItem(id);profile('관계망')}}};cv.onwheel=e=>{e.preventDefault();zoom=Math.max(.3,Math.min(4,zoom*Math.exp(-e.deltaY*.001)));draw()};describe(0);new ResizeObserver(()=>{if(cv.isConnected)draw()}).observe(cv);draw()}
+ // Fit projected bounds, not the most distant 3D point. Ease the fit off while tuning.
+ let xs=screen.map(p=>p.x),ys=screen.map(p=>p.y)
+ let l=Math.min(...xs),r=Math.max(...xs),t=Math.min(...ys),b=Math.max(...ys)
+ let target=Math.min((W-68)/Math.max(1,r-l),(H-106)/Math.max(1,b-t),7)
+ if(!fit||fit.w!==W||fit.h!==H)fit={w:W,h:H,k:target}
+ let factor=Math.max(target*.82,Math.min(target,fit.k))*zoom*cfg.gap/100
+ let cx=(l+r)/2,cy=(t+b)/2
+ for(let p of screen){p.x=(p.x-cx)*factor+W/2+panX;p.y=(p.y-cy)*factor+H/2-18+panY}
+ // Keep connected stars and their own members together during projected separation.
+ const spread=Math.max(0,Math.min(1,cfg.depth-3))*cfg.deep/100
+ if(spread){
+ const stars=screen.filter(p=>[0,5].includes(nodes[p.i].t))
+ let delta=screen.map(()=>({x:0,y:0}))
+ for(let pass=0;pass<9;pass++)for(let i=1;i<stars.length;i++){
+ let a=stars[i],u=delta[a.i]
+ for(let j=0;j<i;j++){
+ let b=stars[j],v=delta[b.i],x=a.x+u.x-b.x-v.x,y=a.y+u.y-b.y-v.y
+ let min=(a.r+b.r+Math.min(W,H)*.036*spread)*Math.min(1,zoom)
+ if(Math.abs(x)>min||Math.abs(y)>min)continue
+ let d=Math.hypot(x,y)||.01
+ if(d>=min)continue
+ let t=(min-d)/d*(b.i?.44:.9)
+ u.x+=x*t;u.y+=y*t;if(b.i){v.x-=x*t;v.y-=y*t}
+ }
+ }
+ for(let p of stars){
+ let v=delta[p.i],m=p.r+5
+ if(!p.i)continue
+ v.x=Math.max(Math.min(m-p.x,0),Math.min(Math.max(W-m-p.x,0),v.x))
+ v.y=Math.max(Math.min(m-p.y,0),Math.min(Math.max(H-m-p.y,0),v.y))
+ }
+ for(let [a,b] of edges){
+ if(nodes[a].xref.home===nodes[b].xref&&a)delta[a]=delta[b]
+ if(nodes[b].xref.home===nodes[a].xref&&b)delta[b]=delta[a]
+ }
+ for(let p of screen){let d=delta[nodes[p.i].anchor??p.i];p.x+=d.x;p.y+=d.y}
+ }
+ // Avoid hiding a satellite behind its own star in projection.
+ if(cfg.localPush||skew){
+ let families=new Map()
+ for(let p of screen){
+ let id=nodes[p.i].anchor
+ if(id==null)continue
+ if(!families.has(id))families.set(id,[])
+ families.get(id).push(p)
+ }
+ if(skew){
+ // Include shared members in the projected line check without duplicating a person.
+ let hubs=new Map()
+ for(let [a,b] of edges){
+ let i=nodes[a].t===2?a:b,j=i===a?b:a
+ if(i&&nodes[i].t===2&&[0,1,5].includes(nodes[j].t)){
+ if(!hubs.has(j))hubs.set(j,[])
+ hubs.get(j).push(screen[i])
+ }
+ }
+ for(let [id,kids] of hubs){
+ let c=screen[id],limit=Math.min(.38,2.3/kids.length)*skew
+ for(let pass=0;pass<5;pass++)for(let i=0;i<kids.length;i++){
+ let a=kids[i],ax=a.x-c.x,ay=a.y-c.y
+ for(let j=0;j<i;j++){
+ let b=kids[j],bx=b.x-c.x,by=b.y-c.y
+ let cross=ax*by-ay*bx,dot=ax*bx+ay*by
+ let angle=Math.atan2(cross,dot)
+ if(angle>Math.PI/2)angle-=Math.PI
+ if(angle< -Math.PI/2)angle+=Math.PI
+ if(Math.abs(angle)>=limit)continue
+ let delta=(angle<0?-1:1)*(limit-Math.abs(angle))*.42
+ let ca=Math.cos(delta),sa=Math.sin(delta)
+ a.x=c.x+ax*ca+ay*sa;a.y=c.y+ay*ca-ax*sa
+ b.x=c.x+bx*ca-by*sa;b.y=c.y+by*ca+bx*sa
+ ax=a.x-c.x;ay=a.y-c.y
+ }
+ }
+ }
+ }
+ for(let [id,children] of families){
+ let c=screen[id],gain=Math.min(1,cfg.localPush/165)
+ for(let pass=0;pass<6;pass++)for(let a of children){
+ for(let b of children){
+ if(a===b)continue
+ let x=a.x-b.x,y=a.y-b.y,d=Math.hypot(x,y)||.001
+ let t=gain*.45*Math.max(0,a.r+b.r+3-d)/d
+ a.x+=x*t;a.y+=y*t
+ }
+ let x=a.x-c.x,y=a.y-c.y,d=Math.hypot(x,y)||.001
+ let t=gain*Math.max(0,c.r+a.r+3-d)/d
+ a.x+=x*t;a.y+=y*t
+ }
+ }
+ }
+// Separate company markers from stars without changing network distances.
+ const solid=screen.filter(p=>nodes[p.i].t!==2)
+ for(let pass=0;pass<5;pass++)for(let a of solid){
+ if(!a.i||nodes[a.i].t!==3&&nodes[a.i].t!==4&&nodes[a.i].t!==1)continue
+ for(let b of solid){
+ if(a===b)continue
+ let x=a.x-b.x,y=a.y-b.y,m=a.r+b.r+5
+ if(Math.abs(x)>m||Math.abs(y)>m)continue
+ let d=Math.hypot(x,y)||.001
+ if(d<m){let k=(m-d)*(nodes[b.i].t===3?.52:.92)/d;a.x+=x*k;a.y+=y*k}
+ }
+ }
+ // Selected path is a separate 2D reading aid. Its lengths are proportional to the 3D links.
+ $('#straight').setAttribute('aria-pressed',!!cfg.straight)
+ if(cfg.straight&&sel>0&&nodes[sel].hop>1){
+ const path=pathTo(nodes,sel),dist=[0],reserved=new Set(path)
+ for(let k=1;k<path.length;k++){
+ let a=nodes[path[k-1]],b=nodes[path[k]]
+ dist.push(dist[k-1]+Math.hypot(a.x-b.x,a.y-b.y,a.z-b.z))
+ }
+ let a=screen[0],b=screen[sel],dx=b.x-a.x,dy=b.y-a.y
+ let len=Math.hypot(dx,dy),span=dist.at(-1)||1
+ if(len<1){dx=1;dy=0;len=1}
+ let ux=dx/len,uy=dy/len
+ let reach=Math.max(len,Math.min(span*factor,.72*Math.min(W,H)*zoom))
+ let mx=(a.x+b.x)/2,my=(a.y+b.y)/2
+ let changes=new Map()
+ for(let k=0;k<path.length;k++){
+ let id=path[k],p=screen[id],t=reach*(dist[k]/span-.5)
+ changes.set(id,{x:mx+t*ux-p.x,y:my+t*uy-p.y})
+ }
+ for(let p of screen){
+ let delta=changes.get(p.i)||changes.get(nodes[p.i].anchor)
+ if(delta){p.x+=delta.x;p.y+=delta.y}
+ }
+ for(let k=1;k<path.length-1;k++){
+ let mid=path[k],l=path[k-1],r=path[k+1]
+ if(nodes[mid].t!==2||![0,5].includes(nodes[l].t)||![0,5].includes(nodes[r].t))continue
+ let count=0
+ for(let q of screen){
+ let m=nodes[q.i]
+ if(m.t!==2||reserved.has(q.i)||!m.xref.links.has(nodes[l].xref)||!m.xref.links.has(nodes[r].xref))continue
+ let gap=(count%2?-1:1)*(1+Math.floor(count/2))*Math.max(13,16*scale)
+ q.x=screen[mid].x-uy*gap;q.y=screen[mid].y+ux*gap;count++;reserved.add(q.i)
+ }
+ }
+ for(let p of screen)if(!reserved.has(p.i)){
+ let x=p.x-a.x,y=p.y-a.y,t=x*ux+y*uy,d=y*ux-x*uy
+ let pad=p.r+(nodes[p.i].t===2?5:10)
+ if(t>0&&t<reach&&Math.abs(d)<pad){
+ let offset=(d<0?-pad:pad)-d;p.x-=uy*offset;p.y+=ux*offset
+ }
+ }
+ }
+ if(zoom<=1&&cfg.gap<=100&&panX===0&&panY===0){
+ const mx=screen.map(p=>p.x),my=screen.map(p=>p.y)
+ const x0=Math.min(...mx),x1=Math.max(...mx),y0=Math.min(...my),y1=Math.max(...my)
+ const k=Math.min(1,(W-48)/Math.max(1,x1-x0),(H-90)/Math.max(1,y1-y0))
+ for(let p of screen){p.x=(p.x-(x0+x1)/2)*k+W/2;p.y=(p.y-(y0+y1)/2)*k+H/2-18}
+ }
+ for(let i=1;i<=cfg.dust*3;i++){ctx.fillStyle='rgba(171,208,248,'+(.07+.26*(i%7)/7)+')';ctx.fillRect((W*((i*.61803399+10+yaw*.01)%1)+W)%W,(H*((i*i*.41421356+10+pitch*.01)%1)+H)%H,i%9?1:1.6,i%9?1:1.6)}
+ let captions=[];let route=sel<0?[]:pathTo(nodes,sel),near=new Set(route);edges.forEach(([a,b])=>{if(a===sel)near.add(b);if(b===sel)near.add(a)});edges.forEach(([a,b])=>{let A=screen[a],B=screen[b],onPath=route.includes(a)&&route.includes(b)&&Math.abs(nodes[a].hop-nodes[b].hop)===1,hi=a===sel||b===sel||onPath;ctx.strokeStyle=`rgba(190,205,220,${hi?Math.min(1,.85*cfg.alpha/100):Math.min(1,cfg.alpha/100*Math.max(.07,.52*Math.exp(-Math.hypot(A.x-B.x,A.y-B.y)*cfg.fade/38000)/Math.pow(Math.max(nodes[a].hop,nodes[b].hop),.74)))})`;if(onPath)ctx.strokeStyle="#96e3e6";ctx.lineWidth=(onPath?1.3:hi?1:.64)*cfg.line/100;if(previousAgency(nodes[a].xref,nodes[b].xref)){ctx.setLineDash([3,4]);if(!hi)ctx.globalAlpha=.26+.74*cfg.formerW/100}
+ let relation=nodes[a].xref.corp?.get(nodes[b].xref)
+ if(relation){ctx.strokeStyle=relation.plan?'#ffbc77bb':'#72bceca8';ctx.lineWidth=hi?1.8:1;if(relation.plan)ctx.setLineDash([4,4])}
+ ctx.beginPath();ctx.moveTo(A.x,A.y);ctx.lineTo(B.x,B.y);ctx.stroke();if(relation?.plan||previousAgency(nodes[a].xref,nodes[b].xref)){ctx.setLineDash([]);ctx.globalAlpha=1}});[...screen].sort((a,b)=>b.z-a.z).forEach(p=>{let n=nodes[p.i],r=p.r,col=n.xref.character?'#bca7ff':(n.xref.label||n.xref.dual&&!cfg.agencies)?paint[6]:paint[n.t];ctx.globalAlpha=Math.min(1,(sel<0||near.has(p.i)?1:.26)/(1+.145*Math.max(0,n.hop-1))*(near.has(p.i)?1:Math.exp(-p.z/extent*cfg.depthCue*.005)));if(n.t<3||n.t===5){ctx.save();ctx.globalAlpha*=cfg.glow/200*(n.t===2?cfg.personGlow/100:1);let g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r*2.4*cfg.halo/100);g.addColorStop(0,'#ffffff');g.addColorStop(.3,col);g.addColorStop(.6,col+'44');g.addColorStop(1,col+'00');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,r*2.4*cfg.halo/100,0,7);ctx.fill();ctx.restore();ctx.save();if(n.t===2)ctx.globalAlpha*=cfg.personLight/100;let core=ctx.createRadialGradient(p.x-r*.28,p.y-r*.34,0,p.x,p.y,r);core.addColorStop(0,'#fff');core.addColorStop(.55,col);core.addColorStop(1,col+'91');ctx.fillStyle=core;ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fill();ctx.restore()}else{ctx.fillStyle=col;ctx.beginPath();if(n.t===3){for(let a=0;a<6;a++)ctx.lineTo(p.x+r*Math.cos(a*Math.PI/3),p.y+r*Math.sin(a*Math.PI/3));ctx.closePath()}else{ctx.moveTo(p.x,p.y-r);ctx.lineTo(p.x+r,p.y);ctx.lineTo(p.x,p.y+r);ctx.lineTo(p.x-r,p.y);ctx.closePath()}ctx.fill()}if(near.has(p.i)||p.i===center||cfg.names&&(n.hop===1&&nodes.length<25||n.hop<=3&&n.t!==2||[0,5].includes(n.t)&&(nodes.length<120||zoom>1.45))){ctx.fillStyle='#e5e9ef';ctx.font=(11*cfg.label/100)+'px system-ui';let w=ctx.measureText(n.n).width,owner=screen[n.parent],member=n.t===2&&owner,ty=n.t===3?p.y-r-10:member&&Math.abs(p.x-owner.x)<9?p.y+(p.y>owner.y?16:-8):p.y+4,tx=n.t===3||n.hop===0||[0,5].includes(n.t)&&nodes.length<32?p.x-w/2:member?p.x+(p.x<owner.x?-w-r-4:r+4):p.x+w+r+5>W?p.x-w-r-4:p.x+r+4;if(n.hop===0||[0,5].includes(n.t)&&nodes.length<32){ty=p.y+r+15;if(n.hop>0)ty=p.y+r+11;}ctx.shadowBlur=4;ctx.shadowColor='#000';captions.push({p,n,w,tx,ty,alpha:ctx.globalAlpha,font:ctx.font,priority:p.i===sel?-3:!p.i?-2:route.includes(p.i)?-1.5:near.has(p.i)?-1:n.hop+(n.t===3?2:0)});ctx.shadowBlur=0}ctx.globalAlpha=1})
+ const taken=[{x:W-290,y:H-25,w:290},{x:W-290,y:H-12,w:290}]
+ for(let {p,n,w,tx,ty,alpha,font} of captions.sort((a,b)=>a.priority-b.priority)){
+ if(p.x<0||p.x>W||p.y<0||p.y>H)continue;let h=13*cfg.label/100
+ ctx.font=font;ctx.globalAlpha=alpha;ctx.fillStyle='#edf4fc';ctx.shadowColor='#020710';ctx.shadowBlur=4
+ for(let [x,y] of [[tx,ty],[p.x-w/2,p.y-p.r-5],[p.x-w/2,p.y+p.r+h],[p.x-w-p.r-6,p.y+4],[p.x+p.r+6,p.y+4]]){
+ x=Math.max(3,Math.min(W-w-3,x));y=Math.max(h,Math.min(H-3,y))
+ if(taken.some(b=>x<b.x+b.w+5&&x+w+5>b.x&&Math.abs(y-b.y)<h+2))continue
+ if(p.i&&!route.includes(p.i)&&screen.some(b=>b.i!==p.i&&nodes[b.i].t!==2&&b.x+b.r>x&&b.x-b.r<x+w&&b.y+b.r>y-h&&b.y-b.r<y))continue
+ ctx.fillText(n.n,x,y);taken.push({x,y,w});break
+ }
+ }
+ ctx.globalAlpha=1;ctx.shadowBlur=0
+ }function hit(ev){let b=cv.getBoundingClientRect();let found=-1,dist=Infinity;for(let p of screen){let d=Math.hypot(p.x-ev.clientX+b.left,p.y-ev.clientY+b.top);if(d<Math.max(10,p.r+5)&&d<dist){found=p.i;dist=d}}return found}function magnify(next,x=cv.clientWidth/2,y=cv.clientHeight/2-18){
+ let z=Math.min(7,Math.max(.68,next)),k=z/zoom
+ panX=panX*k+(x-cv.clientWidth/2)*(1-k);panY=panY*k+(y-cv.clientHeight/2+18)*(1-k);zoom=z
+ }
+ $('#sideView').onclick=()=>{if(savedView){[yaw,pitch,zoom,panX,panY]=savedView;savedView=null}else{savedView=[yaw,pitch,zoom,panX,panY];yaw+=Math.PI/2;pitch=0;zoom=1;panX=panY=0}fit=0;draw()}
+ $('#fitAll').onclick=()=>{panX=panY=0;zoom=1;fit=0;cfg.gap=100;e.querySelectorAll('[data-param="gap"]').forEach(r=>{r.value=100;r.nextElementSibling.textContent='100%'});persistGraph();draw()}
+ $('#minus').onclick=()=>{magnify(zoom/1.25);draw()}
+ $('#plus').onclick=()=>{magnify(zoom*1.25);draw()}
+ $('#panMode').onclick=()=>{panning=!panning;$('#panMode').setAttribute('aria-pressed',panning);cv.style.cursor=panning?'move':'grab'}
+ let pointers=new Map(),pinch=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);drag=[e.clientX,e.clientY,0]};cv.onpointermove=e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size===2){let [a,b]=[...pointers.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch){let box=cv.getBoundingClientRect();magnify(zoom*d/pinch,(a[0]+b[0])/2-box.left,(a[1]+b[1])/2-box.top)}pinch=d}else if(drag){let dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(panning||e.shiftKey){panX+=dx;panY+=dy}else{yaw+=dx*.008;pitch+=dy*.008}drag=[e.clientX,e.clientY,drag[2]+Math.abs(dx)+Math.abs(dy)]}draw()};cv.onpointercancel=()=>{drag=null;pinch=0;pointers.clear()};cv.onpointerup=e=>{pointers.delete(e.pointerId);if(drag&&drag[2]<5&&!pinch){sel=hit(e);$('#info').textContent=sel<0?'선택 해제':nodes[sel].n+' · 직접 연결 '+edges.filter(x=>x.includes(sel)).length+'개';describe(sel<0?center:sel);draw()}drag=null;if(!pointers.size)pinch=0};cv.ondblclick=e=>{let i=hit(e);if(i>=0){let id=nodes[i].xref.i;if(selector){focusId=id;analytics()}else{openItem(id);profile('관계망')}}};cv.onwheel=e=>{e.preventDefault();magnify(zoom*Math.exp(-e.deltaY*.001),e.offsetX,e.offsetY);draw()};describe(0);observer?.disconnect();observer=new ResizeObserver(()=>{if(cv.isConnected)draw()});observer.observe(cv);draw()}
 
 
+let observer;function openItem(id){const x=db[id];syncTitle(x);galaxy($('main'),x)}function profile(){};catalog(data);if(depth)cfg.depth=depth;let teams=[...lists[0],...lists[1].filter(x=>x.solo)];$('#groups').innerHTML=teams.map(x=>'<option value="'+esc(x.n)+'">'+esc(x.aliases.join(' '))+'</option>').join('');$('form').onsubmit=e=>{e.preventDefault();let q=norm($('#find').value),x=teams.find(t=>t.aliases.some(v=>norm(v)===q))||teams.find(t=>t.aliases.some(v=>norm(v).includes(q)));if(x){openItem(x.i);$('#find').value=''}else alert('그룹을 찾을 수 없습니다.')};for(let id of ['tuide','loona','kep1er','izone','unchild','illit']){let x=ids.get('g:'+id);if(x){let b=document.createElement('button');b.textContent=x.n;b.onclick=()=>openItem(x.i);$('#quick').append(b,' ')}}const queendom=document.createElement('button')
+queendom.textContent='LOONA → 퀸덤 2 → Kep1er'
+queendom.onclick=()=>{
+ cfg.depth=3;cfg.straight=1;openItem(ids.get('g:loona').i)
+ const pick=$('#routeSelect'),option=Array.from(pick.options).find(o=>o.text.endsWith('· Kep1er'))
+ if(option){pick.value=option.value;pick.dispatchEvent(new Event('change'))}
+}
+$('#quick').append(queendom,' ')
+const demo=document.createElement('button');demo.textContent='TUIDE → VIVIZ';demo.onclick=()=>{cfg.agencies=cfg.labels=cfg.straight=1;cfg.depth=6;openItem(ids.get('g:tuide').i);const pick=$('#routeSelect');const target=Array.from(pick.options).find(o=>o.text.endsWith('· VIVIZ'));if(target){pick.value=target.value;pick.dispatchEvent(new Event('change'))}};$('#quick').append(demo);openItem((ids.get(key)||ids.get('g:izone')||lists[0][0]).i)
+return ()=>observer?.disconnect()
+}
 const sid=id=>document.getElementById(id), levelsColor=['#344554','#82A8C5','#83C9B0','#E9B968','#F16B73'], names=['NO SIGNAL','QUIET','STEADY','ACTIVE','SURGE'];
 const paths={radar:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><path d="M12 12 20 4"/>',contents:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',artists:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',music:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/>',analytics:'<path d="M4 20V4M4 20h16M8 16v-5M13 16V7M18 16V3"/>',heart:'<path d="M12 20 4 12C-2 5 8 0 12 7c4-7 14-2 8 5z"/>',star:'<path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>',sprout:'<path d="M12 22V12M12 15C3 15 2 8 3 5c7 0 9 4 9 10ZM12 12c0-7 5-9 10-9 0 6-4 9-10 9Z"/>',activity:'<path d="M2 12h5l3-8 4 16 3-8h5"/>'};
 function icon(n,c='#a9d9e3',s=20){return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${paths[n]||paths.artists}</svg>`}function signal(l,s=26){let a=[14,24].map((r,i)=>`<path d="M${30-r*.608761} ${49-r*.793353} A${r} ${r} 0 0 1 ${30+r*.608761} ${49-r*.793353}" stroke="${l>=i+2?levelsColor[l]:levelsColor[0]}" stroke-width="5" stroke-linecap="round" fill="none"/>`).join('');a+=`<circle cx="30" cy="49" r="3.5" fill="${levelsColor[l]}"/>`;if(l===4)a+='<g transform="translate(33 15) scale(1.3)"><path d="M12 0 L1 12 H9 L6 23 L20 8 H11 Z" fill="#F16B73" stroke="#111F2E" stroke-width="2" stroke-linejoin="round"/></g>';if(l===0)for(const d of ['M13 20 L47 54','M47 20 L13 54'])a+=`<path d="${d}" stroke="#111F2E" stroke-width="9" stroke-linecap="round"/><path d="${d}" stroke="#344554" stroke-width="4.5" stroke-linecap="round"/>`;return `<svg width="${s}" height="${s}" viewBox="0 0 65 65" aria-label="${names[l]}">${a}</svg>`}
@@ -385,5 +929,5 @@ const cc={heart:'#F09BAF',star:'#E9C578',sprout:'#83C9B0'};let tab='전체',cat=
 function save(){try{localStorage.setItem('sonar-on-demo-tab',tab);localStorage.setItem('sonar-on-demo-categories',JSON.stringify(Object.fromEntries(pool.map(g=>[g[0],g[3]]))))}catch{}}
 function sidebar(){let my=pool.filter(g=>cc[g[3]]),active=pool.filter(g=>g[1]>0&&g[3]!=='off');sid('tabs').innerHTML=[['전체','artists',pool.length],['활동 그룹','activity',active.length],['마이 그룹','heart',my.length]].map(t=>`<button class="${tab===t[0]?'selected':''}" data-tab="${t[0]}">${t[0]}<small>${t[2]}</small></button>`).join('');sid('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;cat='';lv=-1;newOnly=false;save();sidebar()});sid('cats').style.display=tab==='마이 그룹'?'grid':'none';sid('cats').innerHTML=['','heart','star','sprout'].map(c=>`<button data-cat="${c}" class="${cat===c?'selected':''}">${icon(c||'artists',cc[c]||'#a9d9e3',17)}<small>${my.filter(g=>!c||g[3]===c).length}</small></button>`).join('');sid('cats').querySelectorAll('button').forEach(b=>b.onclick=()=>{cat=b.dataset.cat;sidebar()});let base=(tab==='전체'?pool:tab==='활동 그룹'?active:my).filter(g=>tab!=='마이 그룹'||!cat||g[3]===cat);sid('levels').innerHTML=[4,3,2,1].map(l=>`<button data-level="${l}" title="${names[l]}" class="${lv===l?'selected':''}">${signal(l,32)}<span style="color:${levelsColor[l]}">${base.filter(g=>g[1]===l).length}</span></button>`).join('');sid('levels').querySelectorAll('button').forEach(b=>b.onclick=()=>{let l=+b.dataset.level;lv=lv===l?-1:l;sidebar()});let shown=base.filter(g=>(lv===-1||g[1]===lv)&&db[g[4]].search.includes(norm(sid('search').value)));sid('summary').innerHTML=tab==='마이 그룹'?`<button class="summary ${newOnly?'selected':''}" id="updates" style="width:100%;text-align:left"><div class="row">지난 방문 이후<span class="spacer"></span><b>+${shown.reduce((s,g)=>s+g[2],0)}</b></div><small>${shown.filter(g=>g[2]>0).length}개 그룹 업데이트</small></button>`:'';if(sid('updates'))sid('updates').onclick=()=>{newOnly=!newOnly;sidebar()};shown=shown.filter(g=>!newOnly||g[2]>0).sort((a,b)=>tab==='전체'?a[0].localeCompare(b[0]):tab==='활동 그룹'?b[1]-a[1]:b[2]-a[2]);sid('list').innerHTML=shown.map(g=>`<button class="group ${expanded===db[g[4]]?'selected':''}" data-group="${g[4]}">${signal(g[1])}<span>${esc(g[0])}</span>${cc[g[3]]?icon(g[3],cc[g[3]],13):''}<span class="count">${g[3]&&g[2]?'+'+g[2]:''}</span></button>`).join('')||'<small>해당 그룹 없음</small>';sid('list').querySelectorAll('button').forEach(b=>b.onclick=()=>{openGroup(b.dataset.group)});}
 sid('nav').innerHTML=['Contents','Calendar','Artists','Music','Analytics'].map(p=>`<button title="${p}" data-page="${p}">${icon(p.toLowerCase())}<span>${p}</span></button>`).join('');sid('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.page));sid('settings').onclick=()=>go('Settings');sid('collapse').onclick=()=>{toggleSide();sid('liveDetail').hidden=true};sid('live').onclick=()=>{sid('liveDetail').hidden=!sid('liveDetail').hidden};sid('search').oninput=searchAll;sid('fold').onclick=()=>{fold=!fold;sid('groupControls').style.display=fold?'none':'';sid('list').style.display=fold?'none':'';sid('fold').textContent=fold?'⌄':'⌃'};sidebar();render();
-fetch('/data/catalog.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(c=>{catalog(c);sidebar();render();let opts=new URLSearchParams(location.search);if(/^[1-6]$/.test(opts.get('depth')))cfg.depth=+opts.get('depth');let key=opts.get('network'),target=ids.get('g:'+key);if(key==='industry'){page='Analytics';sub='산업 관계망';render()}else if(target){openItem(target.i);profile('관계망')}}).catch(err=>{failed=true;console.error(err);render()})
+fetch('/data/catalog.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(c=>{catalog(c);sidebar();render();let opts=new URLSearchParams(location.search);if(/^[1-6]$/.test(opts.get('depth')))graphDepth=+opts.get('depth');let key=opts.get('network'),target=ids.get('g:'+key);if(key==='industry'){page='Analytics';sub='산업 관계망';render()}else if(target){openItem(target.i);profile('관계망')}}).catch(err=>{failed=true;console.error(err);render()})
 </script></html>
